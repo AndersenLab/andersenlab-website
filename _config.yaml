@@ -1,7 +1,7 @@
 # site properties and page defaults
-title: AndersenLab
-subtitle: 
-description: An engaging 1-3 sentence description of your lab.
+title: Andersen Lab
+subtitle: Johns Hopkins University
+description: Natural variation, quantitative genetics and anthelmintic resistance in Caenorhabditis nematodes.
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
