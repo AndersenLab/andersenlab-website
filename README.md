@@ -1,10 +1,7 @@
+# Andersen Lab website
 
-  ![on-push](../../actions/workflows/on-push.yaml/badge.svg)
-  ![on-pull-request](../../actions/workflows/on-pull-request.yaml/badge.svg)
-  ![on-schedule](../../actions/workflows/on-schedule.yaml/badge.svg)
+Source for the Andersen Lab website, built with the [Greene Lab website template](https://github.com/greenelab/lab-website-template).
 
-  # AndersenLab's Website
-
-  Visit **[website URL](#)** 🚀
-
-  _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
+- **Papers** are pulled from ORCID (`_data/orcid.yaml`) on a schedule; `_data/sources.yaml` adds per-paper thumbnails and any papers missing from ORCID.
+- **People**: one file per person in `_members/`; alumni in `_data/alumni.yaml`.
+- **News**: one file per post in `_posts/`.
