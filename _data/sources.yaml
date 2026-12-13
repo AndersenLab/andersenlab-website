@@ -221,7 +221,7 @@
   image: images/papers/thumb_2016MashockPLOSONE.png
 - id: doi:10.1534/g3.116.035162
   image: images/papers/thumb_2016EvansG3.png
-- id: doi:['10.1093/nar/gkw893']
+- id: doi:10.1093/nar/gkw893
   image: images/papers/thumb_2016CookOxford.png
 - id: doi:10.1534/genetics.116.191148
   image: images/papers/thumb_Cooketal.png
@@ -229,45 +229,45 @@
   image: images/papers/thumb_2016FarhadifarGenetics.png
 - id: doi:10.1371/journal.pgen.1006219
   image: images/papers/thumb_2016LargePLOS.png
-- id: doi:['10.1111/febs.13781']
+- id: doi:10.1111/febs.13781
   image: images/papers/thumb_2016ZamanianFEBS.png
-- id: doi:['10.1534/genetics.115.175950']
+- id: doi:10.1534/genetics.115.175950
   image: images/papers/thumb_2015genetics_v2.png
-- id: doi:['10.1016/j.tig.2015.02.009']
+- id: doi:10.1016/j.tig.2015.02.009
   image: images/papers/thumb_2015Trendsingenetics.png
-- id: doi:['10.1534/g3.115.017178']
+- id: doi:10.1534/g3.115.017178
   image: images/papers/thumb_2015AndersenG3.png
-- id: doi:['10.1016/j.cub.2014.12.060']
+- id: doi:10.1016/j.cub.2014.12.060
   image: images/papers/thumb_2015currbio.png
-- id: doi:['10.1111/evo.12585']
+- id: doi:10.1111/evo.12585
   image: images/papers/thumb_2015Evolution.png
-- id: doi:['10.1371/journal.ppat.1004583']
+- id: doi:10.1371/journal.ppat.1004583
   image: images/papers/thumb_2015PLOSPATHOG.png
-- id: doi:['10.1371/journal.pone.0111090']
+- id: doi:10.1371/journal.pone.0111090
   image: images/papers/thumb_2014journal.pone.0111090.png
-- id: doi:['10.1371/journal.pgen.1004156']
+- id: doi:10.1371/journal.pgen.1004156
   image: images/papers/thumb_2014PLOSGenetics.png
-- id: doi:['10.1186/1471-2148-13-10']
+- id: doi:10.1186/1471-2148-13-10
   image: images/papers/thumb_2013FelixBMC-EvolBio.png
-- id: doi:['10.1126/science.1214318']
+- id: doi:10.1126/science.1214318
   image: images/papers/thumb_2012GhoshScience.png
-- id: doi:['10.1038/ng.1050']
+- id: doi:10.1038/ng.1050
   image: images/papers/thumb_2012AndersenNatureGenetics.png
-- id: doi:['10.1007/978-1-61779-228-1_24']
+- id: doi:10.1007/978-1-61779-228-1_24
   image: images/papers/thumb_2011AndersenMethods-Mol-Biol.png
-- id: doi:['10.1371/journal.pgen.1000830']
+- id: doi:10.1371/journal.pgen.1000830
   image: images/papers/thumb_2010BesslerPLoS-Genet.png
-- id: doi:['10.1038/nature08781']
+- id: doi:10.1038/nature08781
   image: images/papers/thumb_2010RajNature.png
-- id: doi:['10.1126/science.1166527']
+- id: doi:10.1126/science.1166527
   image: images/papers/thumb_2009ReddyScience.png
-- id: doi:['10.1534/genetics.108.092197']
+- id: doi:10.1534/genetics.108.092197
   image: images/papers/thumb_2008AndersenGenetics.png
-- id: doi:['10.1242/dev.009373']
+- id: doi:10.1242/dev.009373
   image: images/papers/thumb_2007AndersenDevelopment.png
-- id: doi:['10.1534/genetics.106.068148']
+- id: doi:10.1534/genetics.106.068148
   image: images/papers/thumb_2007ReddienGenetics.png
-- id: doi:['10.1242/dev.02444']
+- id: doi:10.1242/dev.02444
   image: images/papers/thumb_2006AndersenDevelopment.png
-- id: doi:['10.1126/science.1062660']
+- id: doi:10.1126/science.1062660
   image: images/papers/thumb_2001FurlongScience.png
