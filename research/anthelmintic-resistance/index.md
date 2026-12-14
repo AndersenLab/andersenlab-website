@@ -20,6 +20,7 @@ We test how three *Caenorhabditis* species respond to anti-nematode drugs to fin
 
 Papers from our publication list whose titles match this theme. The list updates on its own as new papers appear.
 
-{% include list.html data="citations" component="citation" style="rich" filter="!id.to_s.include?('protocols.io') && title.to_s =~ /anthelmintic|benzimidazole|bendazole|ivermectin|abamectin|emodepside|macrocyclic|monepantel|levamisole|praziquantel|cyprocide|nematicid|ben-1|glc-1|resistan|parasit|ascari|haemonchus|xenobiotic|toxic/i" %}
+{% assign project = site.data.projects | where: "slug", "anthelmintic-resistance" | first %}
+{% include list.html data="citations" component="citation" style="rich" filter=project.filter %}
 
 {% include button.html link="research" text="Back to research" icon="fa-solid fa-arrow-left" style="bare" %}

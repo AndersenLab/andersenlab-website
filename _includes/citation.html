@@ -9,7 +9,7 @@
 {% endif %}
 
 <div class="citation-container">
-  <div class="citation">
+  <div class="citation" data-search="{{ citation.authors | join: ', ' | xml_escape }}">
     {% if include.style == "rich" %}
       <a
         {% if citation.link %}

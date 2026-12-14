@@ -9,11 +9,15 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-book" %}Publications
 
-Papers are pulled from Erik Andersen's ORCID record each week. For a short list, see our [key publications]({{ 'publications/key/' | relative_url }}).
-
 {% include section.html %}
 
 {% include search-box.html %}
+
+<div class="pub-links">
+  <a href="{{ 'publications/key/' | relative_url }}">10 key publications</a>
+  <a href="{{ 'publications/projects/' | relative_url }}">By project</a>
+  <a href="{{ 'publications/collaborations/' | relative_url }}">Collaborations</a>
+</div>
 
 {% include search-info.html %}
 

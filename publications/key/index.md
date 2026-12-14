@@ -1,6 +1,7 @@
 ---
 title: Key publications
 nav:
+  title: 10 key publications
   parent: /publications/
   order: 1
 ---

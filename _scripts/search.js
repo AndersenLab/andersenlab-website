@@ -36,6 +36,15 @@
     return { terms, phrases, tags };
   };
 
+  // lowercase, drop accents and unify apostrophes and periods, so that
+  // "felix" finds "Félix" and "oconnor" or "o'connor" finds "O’Connor"
+  const fold = (text) =>
+    text
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[\u2018\u2019'`.]/g, "")
+      .toLowerCase();
+
   // normalize tag string for comparison
   window.normalizeTag = (tag) =>
     tag.trim().toLowerCase().replaceAll(/\s+/g, "-");
@@ -53,13 +62,13 @@
 
     // check if text content exists in element
     const hasText = (string) =>
-      (
+      fold(
         element.innerText +
+        " " +
         getAttr(element, "tooltip") +
+        " " +
         getAttr(element, "search")
-      )
-        .toLowerCase()
-        .includes(string);
+      ).includes(fold(string));
     // check if text matches a tag in element
     const hasTag = (string) =>
       tagElements.some((tag) => normalizeTag(tag.innerText) === string);

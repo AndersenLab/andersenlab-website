@@ -20,6 +20,7 @@ We build telomere-to-telomere reference genomes and curated gene models for the 
 
 Papers from our publication list whose titles match this theme. The list updates on its own as new papers appear.
 
-{% include list.html data="citations" component="citation" style="rich" filter="!id.to_s.include?('protocols.io') && title.to_s =~ /genom|assembl|hyper-?divergent|telomere|structural variation|transposon|copy.number|gene model|cendr|caendr|natural diversity resource|duplication|variant/i" %}
+{% assign project = site.data.projects | where: "slug", "genome-evolution" | first %}
+{% include list.html data="citations" component="citation" style="rich" filter=project.filter %}
 
 {% include button.html link="research" text="Back to research" icon="fa-solid fa-arrow-left" style="bare" %}

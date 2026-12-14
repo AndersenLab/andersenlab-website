@@ -190,3 +190,23 @@
   color: var(--dark-gray);
   font-style: italic;
 }
+
+// Quick links under the Publications search bar
+
+.pub-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+  margin: 20px 0 10px;
+  font-family: var(--heading);
+  text-transform: uppercase;
+}
+
+.pub-links a {
+  text-decoration: none;
+}
+
+.pub-links a:hover {
+  color: var(--primary);
+}
