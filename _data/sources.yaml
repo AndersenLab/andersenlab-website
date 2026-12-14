@@ -105,7 +105,7 @@
   image: images/papers/thumb_2022NyaangaG3.png
 - id: doi:10.1038/s41586-022-04951-3
   image: images/papers/thumb_2022FoxNature.png
-- id: doi:10.7554/eLife.80204
+- id: doi:10.7554/elife.80204
   image: images/papers/thumb_2022WebstereLife.png
 - id: doi:10.1038/s41467-022-31208-4
   image: images/papers/thumb_2022ZhangNatureCommunications.png
@@ -157,7 +157,7 @@
   image: images/papers/thumb_2021HartmanToxin.png
 - id: doi:10.1016/j.ijpddr.2021.04.001
   image: images/papers/thumb_2021WitIJPDDR.png
-- id: doi:10.7554/eLife.62587
+- id: doi:10.7554/elife.62587
   image: images/papers/thumb_2021Nobleelife.png
 - id: doi:10.1016/j.pt.2020.11.008
   image: images/papers/thumb_2020WitTiPs.png
@@ -185,13 +185,13 @@
   image: images/papers/thumb_2019LeeNatureEE.png
 - id: doi:10.1080/00219266.2019.1703784
   image: images/papers/thumb_2019BradyJBE.png
-- id: doi:10.7554/eLife.50465
+- id: doi:10.7554/elife.50465
   image: images/papers/thumb_2019Crombieelife.png
 - id: doi:10.1534/g3.119.400617
   image: images/papers/thumb_2019BaughG3.png
 - id: doi:10.1101/gr.246082.118
   image: images/papers/thumb_2019Kim.png
-- id: doi:10.7554/eLife.40260
+- id: doi:10.7554/elife.40260
   image: images/papers/thumb_2019ZdraljeviceLife.png
 - id: doi:10.1534/genetics.119.302286
   image: images/papers/thumb_2019BradyGenetics.png
@@ -271,3 +271,25 @@
   image: images/papers/thumb_2006AndersenDevelopment.png
 - id: doi:10.1126/science.1062660
   image: images/papers/thumb_2001FurlongScience.png
+- id: doi:10.1126/sciadv.ado9461
+  image: images/papers/thumb_2024ZhangScienceAdvances.png
+- id: doi:10.1371/journal.pone.0278424
+  image: images/papers/thumb_2022LesackPLoSONE.png
+- id: doi:10.1101/gr.277067.122
+  image: images/papers/thumb_2022ZhangGenomeResearch.png
+- id: doi:10.1201/9781315100999-5
+  image: images/papers/thumb_2019Daulchapter.png
+- id: doi:10.1016/j.psj.2025.105808
+  image: images/papers/thumb_2025CollinsPS.png
+- id: doi:10.17504/protocols.io.eq2ly4xzplx9/v2
+  image: images/papers/tile_10-17504-protocols-io-eq2ly4xzplx9-v2.png
+- id: doi:10.17504/protocols.io.ewov114q7vr2/v2
+  image: images/papers/tile_10-17504-protocols-io-ewov114q7vr2-v2.png
+- id: doi:10.17504/protocols.io.kqdg3nxepv25/v1
+  image: images/papers/tile_10-17504-protocols-io-kqdg3nxepv25-v1.png
+- id: doi:10.17504/protocols.io.x54v9bpepl3e/v1
+  image: images/papers/tile_10-17504-protocols-io-x54v9bpepl3e-v1.png
+- id: doi:10.1101/2025.09.14.676146
+  image: images/papers/tile_10-1101-2025-09-14-676146.png
+- id: doi:10.1101/2025.03.13.643047
+  image: images/papers/tile_10-1101-2025-03-13-643047.png
