@@ -6,7 +6,7 @@ description: Natural variation, quantitative genetics and anthelmintic resistanc
 header: images/campus/homewood-aerial.jpg
 footer: images/campus/homewood-aerial.jpg
 proofer: false
-member_pages: false
+member_pages: true
 
 # site social media and other links
 links:
@@ -36,7 +36,8 @@ defaults:
 collections:
   # generate page for each member
   members:
-    output: false
+    output: true
+    permalink: /team/:name/
   # generate page for each post
   posts:
     output: true

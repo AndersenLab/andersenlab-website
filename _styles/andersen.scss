@@ -1,0 +1,88 @@
+---
+---
+
+// Andersen Lab additions: team, member and alumni pages
+
+.lab-photo {
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.lab-photo-caption {
+  text-align: center;
+  color: var(--dark-gray);
+  margin-top: 10px;
+}
+
+.pi-block {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.pi-block .portrait {
+  width: 240px;
+  margin: 0;
+}
+
+.pi-block .pi-text {
+  flex: 1 1 360px;
+}
+
+.member-profile {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.member-photo {
+  width: 320px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: var(--shadow);
+}
+
+.member-info {
+  flex: 1 1 320px;
+}
+
+.member-info .member-name {
+  text-align: left;
+  margin-top: 0;
+}
+
+.member-role {
+  font-weight: var(--semi-bold);
+  margin: 0;
+}
+
+.member-years {
+  color: var(--dark-gray);
+  margin: 4px 0 12px;
+}
+
+.member-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.member-subhead {
+  text-align: left;
+  margin-top: 25px;
+}
+
+.alumni-table td:nth-child(2) {
+  white-space: nowrap;
+}

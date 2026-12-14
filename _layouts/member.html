@@ -2,50 +2,49 @@
 layout: default
 ---
 
-{% capture floatcontent %}
+{% assign type = site.data.types[page.role] %}
 
-{% include portrait.html lookup=page.slug %}
-
-<div>
-  {% for link in page.links %}
-    {% assign key = link[0] %}
-    {% assign value = link[1] %}
-    {% include button.html type=key link=value style="bare" %}<br>
-  {% endfor %}
+<div class="member-profile">
+  <img
+    class="member-photo"
+    src="{{ page.image | relative_url | uri_escape }}"
+    alt="{{ page.name }}"
+    {% include fallback.html %}
+  >
+  <div class="member-info">
+    <h1 class="member-name">{{ page.name }}</h1>
+    <p class="member-role">{{ page.description | default: type.description }}</p>
+    {% if page.years and page.years != "" %}
+      <p class="member-years">In the lab {{ page.years }}</p>
+    {% endif %}
+    <div class="member-links">
+      {% for link in page.links %}
+        {% assign key = link[0] %}
+        {% assign value = link[1] %}
+        {% include button.html type=key link=value style="bare" %}
+      {% endfor %}
+      {% if page.cv %}
+        {% include button.html link=page.cv text="CV" icon="fa-solid fa-file-lines" style="bare" %}
+      {% endif %}
+    </div>
+    {% if page.training and page.training.size > 0 %}
+      <h3 class="member-subhead">Training</h3>
+      <ul class="member-training">
+        {% for t in page.training %}<li>{{ t }}</li>{% endfor %}
+      </ul>
+    {% endif %}
+  </div>
 </div>
-
-{% endcapture %}
-
-{% include float.html content=floatcontent %}
 
 {{ content }}
 
-{% assign aliases = page.aliases
-  | default: page.name
-  | default: page.title
-  | join: ","
-  | split: ","
-  | array_filter
-%}
-
+{% assign aliases = page.aliases | default: page.name | join: "," | split: "," | array_filter %}
 {% capture search -%}
-  research/?search={% for alias in aliases %}"{{ alias }}" {% endfor %}
+  publications/?search={% for alias in aliases %}"{{ alias }}" {% endfor %}
 {%- endcapture %}
 
 <p class="center">
-  <a href="{{ search | relative_url | uri_escape }}">
-    Search for {{ page.name | default: page.title }}'s papers on the Research page
-  </a>
+  <a href="{{ search | relative_url | uri_escape }}">See {{ page.name }}'s papers</a>
+  &nbsp;·&nbsp;
+  <a href="{{ '/team/' | relative_url }}">Back to the team</a>
 </p>
-
-{% capture search -%}
-  blog/?search={{ page.name }}
-{%- endcapture %}
-
-<!--
-<p class="center">
-  <a href="{{ search | relative_url | uri_escape }}">
-    See {{ page.name | default: page.title }}'s posts on the Blog page
-  </a>
-</p>
--->

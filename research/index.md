@@ -30,4 +30,4 @@ We sample wild nematodes around the world, with a focus on the Hawaiian Islands,
 
 We share the methods we use, from phenotyping assays to DNA and RNA preparation.
 
-{% include button.html link="research/protocols" text="See our protocols" icon="fa-solid fa-arrow-right" flip=true style="bare" %}
+{% include button.html link="research/protocols/" text="See our protocols" icon="fa-solid fa-arrow-right" flip=true style="bare" %}
