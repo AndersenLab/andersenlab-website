@@ -196,4 +196,8 @@
   color: var(--primary);
 }
 
+.software-list li {
+  margin-bottom: 0.6em;
+}
+
 /*# sourceMappingURL=andersen.css.map */
