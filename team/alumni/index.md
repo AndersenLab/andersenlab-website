@@ -8,7 +8,7 @@ Where the people who trained in the Andersen Lab are now.
 
 {% assign order = "Postdoctoral researchers,Graduate students,Masters and visiting students,Research staff,Visiting scientists,Undergraduates" | split: "," %}
 {% for g in order %}
-{% assign people = site.data.alumni | where: "group", g %}
+{% assign people = site.data.alumni | where: "group", g | sort: "years" | reverse %}
 {% if people.size > 0 %}
 {% include section.html %}
 
