@@ -5,6 +5,8 @@ nav:
   tooltip: About our team
 ---
 
+{% include section.html full=true background="images/campus/hopkins-entrance.jpg" dark=true %}
+
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
 {% include section.html %}

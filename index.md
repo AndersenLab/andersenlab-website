@@ -2,7 +2,7 @@
 ---
 
 
-{% include section.html full=true background="images/banner.jpg" dark=true %}
+{% include section.html full=true background="images/campus/bascom-sunset.jpg" dark=true %}
 
 # Discovering the molecular mechanisms of evolutionary change
 
