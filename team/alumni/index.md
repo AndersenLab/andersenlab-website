@@ -1,4 +1,7 @@
 ---
+nav:
+  parent: /team/
+  order: 2
 title: Alumni
 ---
 

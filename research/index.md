@@ -1,28 +1,26 @@
 ---
+redirect_from:
+  - /Research/
 title: Research
 nav:
   order: 1
   tooltip: Research themes
 ---
 
-# Research
+{% include section.html full=true background="images/campus/homewood-aerial.jpg" dark=true %}
 
+# {% include icon.html icon="fa-solid fa-microscope" %}Research
 
-## Natural variation and gene-by-environment interactions {#natural-variation}
+We use natural variation in *Caenorhabditis* nematodes to find the genes and molecular mechanisms that make individuals differ.
 
-We measure how wild strains of *C. elegans*, *C. briggsae* and *C. tropicalis* respond to chemicals and environments, scoring fecundity, growth, behavior and feeding in high-throughput assays. We map the differences with genome-wide association (NemaScan) and linkage mapping, then validate causal genes. Measuring mRNAs, small RNAs, proteins and metabolites across hundreds of wild strains helps us connect variants to organismal traits.
+{% include section.html %}
 
-## Anthelmintic resistance {#anthelmintic-resistance}
+<p class="placeholder-note">An overview paragraph goes here: the big question the lab asks and how the four themes fit together.</p>
 
-We test how three *Caenorhabditis* species respond to anti-nematode drugs to find resistance mechanisms shared with parasitic roundworms. Our work focuses on macrocyclic lactone and benzimidazole resistance, where we have found several loci beyond *glc-1*, and now extends to parasites such as the turkey ascarid *Ascaridia dissimilis*.
-
-## Genome evolution and pangenomes {#genome-evolution}
-
-We build telomere-to-telomere reference genomes and curated gene models for the selfing species, and deep-sequence wild strains to catalog insertions, deletions, transposons, rearrangements and copy-number variants. Our *C. elegans* pangenome of 140 de novo assemblies reveals the gene content of hyper-divergent regions.
-
-## Wild sampling, ecology and life history {#wild-sampling}
-
-We sample wild nematodes around the world, with a focus on the Hawaiian Islands, where we find the most genetically diverse strains. We also study how natural populations differ in entering the dauer stage and in producing the pheromone cue that triggers it, in collaboration with the Schroeder lab.
+{% include card.html image="images/research/worm_variation1.png" link="research/natural-variation/" title="Natural variation and gene-by-environment interactions" subtitle="QTL and genome-wide mapping across wild strains" %}
+{% include card.html image="images/research/anthelmintics.jpg" link="research/anthelmintic-resistance/" title="Anthelmintic resistance" subtitle="From C. elegans to parasitic nematodes" %}
+{% include card.html image="images/research/variant-calling.png" link="research/genome-evolution/" title="Genome evolution and pangenomes" subtitle="Telomere-to-telomere genomes for selfing species" %}
+{% include card.html image="images/research/HawaiiSampling.jpg" link="research/wild-sampling/" title="Wild sampling, ecology and life history" subtitle="Collecting nematodes around the world" %}
 
 {% include section.html %}
 

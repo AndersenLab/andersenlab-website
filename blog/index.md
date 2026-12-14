@@ -1,14 +1,13 @@
 ---
-title: Blog
+title: News
 nav:
   order: 5
-  tooltip: Musings and miscellany
+  tooltip: Lab news and press
 ---
 
-# {% include icon.html icon="fa-solid fa-feather-pointed" %}Blog
+# {% include icon.html icon="fa-solid fa-newspaper" %}News
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Arrivals, departures, awards, defenses and other news from the lab.
 
 {% include section.html %}
 
@@ -19,3 +18,9 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliqu
 {% include search-info.html %}
 
 {% include list.html data="posts" component="post-excerpt" %}
+
+{% include section.html %}
+
+## In the press
+
+<p class="placeholder-note">Press coverage of the lab goes here: the outlet, the headline, the date and a link.</p>

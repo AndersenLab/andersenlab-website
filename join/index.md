@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /Join-Us/
 title: Join
 nav:
   order: 4

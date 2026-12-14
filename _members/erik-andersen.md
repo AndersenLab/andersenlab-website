@@ -1,4 +1,8 @@
 ---
+nav:
+  parent: /team/
+  order: 1
+  title: Erik Andersen
 name: Erik Andersen
 image: images/team/20250203_Erik.jpg
 role: principal-investigator

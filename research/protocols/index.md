@@ -1,4 +1,7 @@
 ---
+nav:
+  parent: /research/
+  order: 9
 title: Protocols
 redirect_from:
   - /Research/Protocols/

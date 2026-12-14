@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /Publications/
 title: Publications
 nav:
   order: 2
@@ -7,7 +9,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-book" %}Publications
 
-Papers are pulled from Erik Andersen's ORCID record each week.
+Papers are pulled from Erik Andersen's ORCID record each week. For a short list, see our [key publications]({{ 'publications/key/' | relative_url }}).
 
 {% include section.html %}
 
