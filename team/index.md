@@ -7,7 +7,7 @@ nav:
   tooltip: About our team
 ---
 
-{% include section.html full=true background="images/campus/hopkins-entrance.jpg" dark=true %}
+{% include section.html full=true background="images/campus/bascom-walk.jpg" dark=true %}
 
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
@@ -35,15 +35,18 @@ Erik Andersen leads the lab's work on natural genetic variation in *Caenorhabdit
 
 ### Postdoctoral researchers
 
-{% include list.html data="members" component="portrait" filter="role == 'postdoc'" %}
+{% assign people = site.members | where: "role", "postdoc" | sort: "sort_name" %}
+{% for person in people %}{% include portrait.html lookup=person.slug %}{% endfor %}
 
 ### Research staff
 
-{% include list.html data="members" component="portrait" filter="role == 'staff'" %}
+{% assign people = site.members | where: "role", "staff" | sort: "sort_name" %}
+{% for person in people %}{% include portrait.html lookup=person.slug %}{% endfor %}
 
 ### Graduate students
 
-{% include list.html data="members" component="portrait" filter="role == 'phd'" %}
+{% assign people = site.members | where: "role", "phd" | sort: "sort_name" %}
+{% for person in people %}{% include portrait.html lookup=person.slug %}{% endfor %}
 
 {% include section.html %}
 

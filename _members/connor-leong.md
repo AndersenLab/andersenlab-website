@@ -1,5 +1,6 @@
 ---
 name: Connor Leong
+sort_name: leong connor
 image: images/team/ConnorLeong.jpg
 role: postdoc
 description: Postdoctoral Researcher

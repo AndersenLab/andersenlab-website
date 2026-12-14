@@ -1,5 +1,6 @@
 ---
 name: Marc Borchert
+sort_name: borchert marc
 image: images/team/MarcBorchert.jpg
 role: postdoc
 description: Postdoctoral Researcher

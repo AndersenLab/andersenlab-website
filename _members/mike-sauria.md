@@ -1,5 +1,6 @@
 ---
 name: Mike Sauria
+sort_name: sauria mike
 image: images/team/MikeSauria.jpg
 role: staff
 description: Research Associate Professor

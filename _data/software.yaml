@@ -1,0 +1,29 @@
+# Lab software shown on the Resources page.
+# To add a tool, copy an entry and change the name, link and blurb.
+- name: NemaScan
+  link: https://github.com/AndersenLab/NemaScan
+  blurb: Genome-wide association mapping and simulations for Caenorhabditis, built around GCTA. CaeNDR runs its GWAS with it.
+- name: easyXpress
+  link: https://github.com/AndersenLab/easyXpress
+  blurb: R package to process and plot high-throughput imaging data from the Molecular Devices ImageXpress.
+- name: easyFulcrum
+  link: https://github.com/AndersenLab/easyfulcrum
+  blurb: R package to read, check and plot wild nematode sampling data collected with Fulcrum.
+- name: VCF-kit
+  link: https://github.com/AndersenLab/VCF-kit
+  blurb: Command-line tools for VCF files, including genotype summaries, filtering, primer design, Tajima's D and phylogenies.
+- name: linkagemapping
+  link: https://github.com/AndersenLab/linkagemapping
+  blurb: R package with the data and functions to map traits in the N2 x CB4856 RIAILs (Andersen et al. 2015, G3).
+- name: easysorter
+  link: https://github.com/AndersenLab/easysorter
+  blurb: R package for worm phenotypes from the COPAS BIOSORT, including stage calls and control regression.
+- name: COPASutils
+  link: https://cran.r-project.org/package=COPASutils
+  blurb: CRAN package to read, process and plot data from COPAS large-particle flow cytometers.
+- name: cegwas
+  link: https://github.com/AndersenLab/cegwas
+  blurb: Earlier R functions for C. elegans GWAS and post-mapping analysis, now superseded by NemaScan.
+- name: liftover-utils
+  link: https://github.com/AndersenLab/liftover-utils
+  blurb: Python wrapper to move VCF, GFF, BED and custom coordinates between WormBase releases.

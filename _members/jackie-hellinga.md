@@ -1,5 +1,6 @@
 ---
 name: Jackie Hellinga
+sort_name: hellinga jackie
 image: images/team/JackieHellinga.jpg
 role: staff
 description: Research Technologist

@@ -7,7 +7,6 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-newspaper" %}News
 
-Arrivals, departures, awards, defenses and other news from the lab.
 
 {% include section.html %}
 

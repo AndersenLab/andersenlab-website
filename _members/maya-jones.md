@@ -1,5 +1,6 @@
 ---
 name: Maya Jones
+sort_name: jones maya
 image: images/team/MayaMastronardo.jpg
 role: phd
 description: Graduate Student

@@ -1,5 +1,6 @@
 ---
 name: Etta Schaye
+sort_name: schaye etta
 image: images/team/EttaSchaye2.jpg
 role: phd
 description: Graduate Student

@@ -1,5 +1,6 @@
 ---
 name: Rose Runyan
+sort_name: runyan rose
 image: images/team/RoseRunyan.jpg
 role: phd
 description: Graduate Student

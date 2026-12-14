@@ -1,5 +1,6 @@
 ---
 name: Lance O'Connor
+sort_name: oconnor lance
 image: images/team/LanceOConnor2.jpg
 role: phd
 description: Graduate Student

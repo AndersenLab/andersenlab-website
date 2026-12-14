@@ -4,6 +4,7 @@ nav:
   order: 1
   title: Erik Andersen
 name: Erik Andersen
+sort_name: andersen erik
 image: images/team/20250203_Erik.jpg
 role: principal-investigator
 description: Principal Investigator

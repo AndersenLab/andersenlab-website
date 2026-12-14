@@ -1,5 +1,6 @@
 ---
 name: Lynn Shambles
+sort_name: shambles lynn
 image: images/team/LynnShambles.jpg
 role: staff
 description: Technician

@@ -1,5 +1,6 @@
 ---
 name: Joy Mompi
+sort_name: mompi joy
 image: images/team/JoyMompi.jpg
 role: phd
 description: Graduate Student

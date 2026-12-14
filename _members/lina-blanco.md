@@ -1,5 +1,6 @@
 ---
 name: Lina Blanco
+sort_name: blanco lina
 image: images/team/LinaBlanco.jpg
 role: phd
 description: Graduate Student

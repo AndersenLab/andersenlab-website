@@ -7,7 +7,7 @@ nav:
   tooltip: Join the lab
 ---
 
-{% include section.html full=true background="images/campus/bascom-walk.jpg" dark=true %}
+{% include section.html full=true background="images/campus/hopkins-entrance.jpg" dark=true %}
 
 # {% include icon.html icon="fa-solid fa-handshake" %}Join the lab
 

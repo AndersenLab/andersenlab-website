@@ -1,5 +1,6 @@
 ---
 name: Robyn Tanny
+sort_name: tanny robyn
 image: images/team/Robyn.jpg
 role: staff
 description: Research Associate Professor
