@@ -15,4 +15,4 @@ Papers are pulled from Erik Andersen's ORCID record each week.
 
 {% include search-info.html %}
 
-{% include list.html data="citations" component="citation" style="rich" %}
+{% include list.html data="citations" component="citation" style="rich" filter="!id.to_s.include?('protocols.io')" %}

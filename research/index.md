@@ -23,3 +23,11 @@ We build telomere-to-telomere reference genomes and curated gene models for the 
 ## Wild sampling, ecology and life history {#wild-sampling}
 
 We sample wild nematodes around the world, with a focus on the Hawaiian Islands, where we find the most genetically diverse strains. We also study how natural populations differ in entering the dauer stage and in producing the pheromone cue that triggers it, in collaboration with the Schroeder lab.
+
+{% include section.html %}
+
+## Protocols {#protocols}
+
+We share the methods we use, from phenotyping assays to DNA and RNA preparation.
+
+{% include button.html link="research/protocols" text="See our protocols" icon="fa-solid fa-arrow-right" flip=true style="bare" %}

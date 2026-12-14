@@ -25,7 +25,7 @@ We use natural variation in *Caenorhabditis* nematodes to find the genes and mol
 
 ## Recent papers
 
-{% include list.html data="citations" component="citation" style="rich" filter="date >= '2025-06-01'" %}
+{% include list.html data="citations" component="citation" style="rich" filter="date >= '2025-06-01' && !id.to_s.include?('protocols.io')" %}
 
 {% include button.html link="publications" text="All publications" %}
 
