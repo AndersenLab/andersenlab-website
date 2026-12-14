@@ -58,7 +58,7 @@
       <div class="nav-item{% if sub != "" %} has-sub{% endif %}">
         <a
           href="{{ top_url | uri_escape }}"
-          data-tooltip="{{ top.nav.tooltip | xml_escape }}"
+          {% if sub == "" %}data-tooltip="{{ top.nav.tooltip | xml_escape }}"{% endif %}
         >
           {{ top.nav.title | default: top.title }}
         </a>
