@@ -92,14 +92,14 @@
   file: sources.yaml
   image: images/papers/thumb_2026PolkG3.png
 - id: doi:10.64898/2026.09.22.753446
-  title: Selfing-aware demographic inference highlights local population structure
-    and bottlenecks in Hawaiian Caenorhabditis elegans
+  title: "Selfing-aware demographic inference highlights local population structure\
+    \ and bottlenecks in Hawaiian\n                  <i>Caenorhabditis elegans</i>"
   authors:
   - Chenxi Wang
-  - Robyn E Tanny
+  - Robyn E. Tanny
   - Michael E.G. Sauria
   - Konrad Lohse
-  - Erik Andersen
+  - Erik C. Andersen
   - Matthew Hartfield
   publisher: openRxiv
   date: '2026-09-24'
