@@ -452,6 +452,8 @@ h2[id] {
   margin: 0;
   padding: 16px 20px 18px 36px;
   font-size: 0.95rem;
+  line-height: 1.5;
+  text-align: left;
 }
 
 .funding-card li {
