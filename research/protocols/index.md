@@ -1,7 +1,7 @@
 ---
 nav:
-  parent: /research/
-  order: 9
+  order: 5
+  tooltip: Lab protocols
 title: Protocols
 redirect_from:
   - /Research/Protocols/

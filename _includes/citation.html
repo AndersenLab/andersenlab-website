@@ -11,19 +11,21 @@
 <div class="citation-container">
   <div class="citation" data-search="{{ citation.authors | join: ', ' | xml_escape }}">
     {% if include.style == "rich" %}
+      {% assign citation_pub = citation.publisher | default: "" | downcase %}
+      {% if citation_pub contains "rxiv" %}
+        {% assign citation_kind = "preprint" %}
+      {% else %}
+        {% assign citation_kind = "paper" %}
+      {% endif %}
       <a
         {% if citation.link %}
           href="{{ citation.link | relative_url | uri_escape }}"
         {% endif %}
-        class="citation-image"
+        class="citation-icon citation-icon-{{ citation_kind }}"
         aria-label="{{ citation.title | default: "citation link" | regex_strip }}"
       >
-        <img
-          src="{{ citation.image | relative_url | uri_escape }}"
-          alt="{{ citation.title | default: "citation image" | regex_strip }}"
-          loading="lazy"
-          {% include fallback.html %}
-        >
+        {% include art/{{ citation_kind }}.svg %}
+        <span class="citation-icon-label">{% if citation_kind == "preprint" %}Preprint{% else %}Paper{% endif %}</span>
       </a>
     {% endif %}
 

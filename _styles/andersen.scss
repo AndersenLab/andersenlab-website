@@ -333,14 +333,25 @@ footer.background a {
   width: 100%;
   aspect-ratio: 1;
   max-width: 220px;
-  background: $lab-navy;
-  color: #fff;
-  font-size: 5rem;
-  transition: background var(--transition);
+  border-radius: 12px;
+  background: rgba(31, 58, 122, 0.08);
+  color: $lab-navy;
+  transition: background var(--transition), color var(--transition);
+}
+
+.area-icon svg {
+  width: 72%;
+  height: 72%;
+}
+
+[data-dark="true"] .area-icon {
+  background: rgba(255, 255, 255, 0.08);
+  color: #c9d8f0;
 }
 
 .area:hover .area-icon {
-  background: #2b6e8f;
+  background: $lab-navy;
+  color: #fff;
 }
 
 .area-title {
@@ -492,4 +503,79 @@ h2[id] {
 .funding-past {
   max-width: 800px;
   margin: 0 auto;
+}
+
+// Publications: a simple icon for papers and a different one for preprints
+.citation .citation-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  width: 110px;
+  flex-shrink: 0;
+  text-decoration: none;
+  background: rgba(31, 58, 122, 0.07);
+  color: $lab-navy;
+}
+
+.citation .citation-icon svg {
+  width: 56px;
+  height: 56px;
+}
+
+.citation .citation-icon-preprint {
+  background: rgba(196, 122, 0, 0.12);
+  color: #9a5b00;
+}
+
+.citation-icon-label {
+  font-family: var(--heading);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+[data-dark="true"] .citation .citation-icon {
+  color: #c9d8f0;
+}
+
+[data-dark="true"] .citation .citation-icon-preprint {
+  color: #f0c27a;
+}
+
+@container (max-width: 800px) {
+  .citation .citation-icon {
+    width: unset;
+    flex-direction: row;
+    padding: 10px;
+  }
+
+  .citation .citation-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+// Publications: research topic drop-down
+.topic-filter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0 20px;
+  font-family: var(--heading);
+}
+
+.topic-filter label {
+  text-transform: uppercase;
+}
+
+.topic-filter select {
+  padding: 6px 10px;
+  border: 1px solid var(--light-gray, #ccc);
+  border-radius: var(--rounded);
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
 }

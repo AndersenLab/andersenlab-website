@@ -1,8 +1,8 @@
 ---
 title: Funding
 nav:
-  parent: /research/
-  order: 8
+  order: 6
+  tooltip: Our funders
   title: Funding
 redirect_from:
   - /Funding/

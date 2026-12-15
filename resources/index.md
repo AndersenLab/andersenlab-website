@@ -1,7 +1,7 @@
 ---
 title: Resources
 nav:
-  order: 6
+  order: 4
   tooltip: Strains, protocols, software and data
 redirect_from:
   - /Research/Reagents/

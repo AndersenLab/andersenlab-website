@@ -3,7 +3,7 @@ redirect_from:
   - /Contact/
 title: Contact
 nav:
-  order: 7
+  order: 9
   tooltip: Address and location
 ---
 

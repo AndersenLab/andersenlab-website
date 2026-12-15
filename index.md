@@ -33,19 +33,19 @@ We use natural variation in *Caenorhabditis* nematodes to find the genes and mol
 
 <div class="area-grid">
   <a class="area" href="{{ 'research/natural-variation/' | relative_url }}">
-    <span class="area-icon"><i class="fa-solid fa-chart-line"></i></span>
+    <span class="area-icon">{% include art/area-qtl.svg %}</span>
     <span class="area-title">Quantitative genetics of nematodes</span>
   </a>
   <a class="area" href="{{ 'research/genome-evolution/' | relative_url }}">
-    <span class="area-icon"><i class="fa-solid fa-dna"></i></span>
+    <span class="area-icon">{% include art/area-genome.svg %}</span>
     <span class="area-title">Genomics of natural populations</span>
   </a>
   <a class="area" href="{{ 'research/anthelmintic-resistance/' | relative_url }}">
-    <span class="area-icon"><i class="fa-solid fa-capsules"></i></span>
+    <span class="area-icon">{% include art/area-drug.svg %}</span>
     <span class="area-title">Parasitology and drug resistance</span>
   </a>
   <a class="area" href="{{ 'research/wild-sampling/' | relative_url }}">
-    <span class="area-icon"><i class="fa-solid fa-earth-americas"></i></span>
+    <span class="area-icon">{% include art/area-ecology.svg %}</span>
     <span class="area-title">Ecology and evolution of nematodes</span>
   </a>
 </div>
