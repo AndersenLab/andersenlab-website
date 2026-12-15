@@ -579,3 +579,7 @@ h2[id] {
   color: var(--text);
   font: inherit;
 }
+
+.topic-hidden {
+  display: none !important;
+}
