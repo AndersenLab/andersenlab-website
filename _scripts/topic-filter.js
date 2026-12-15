@@ -14,7 +14,7 @@
       document.querySelectorAll(".citation-container").forEach((el) => {
         const idEl = el.querySelector(".citation-id");
         const id = idEl ? idEl.textContent.trim() : "";
-        el.classList.toggle("topic-hidden", !!ids && !ids.has(id));
+        el.style.display = ids && !ids.has(id) ? "none" : "";
       });
       document.querySelectorAll("main h3").forEach((h) => {
         let el = h.nextElementSibling;
@@ -22,12 +22,12 @@
         while (el && el.tagName !== "H3") {
           if (
             el.classList.contains("citation-container") &&
-            !el.classList.contains("topic-hidden")
+            el.style.display !== "none"
           )
             any = true;
           el = el.nextElementSibling;
         }
-        h.classList.toggle("topic-hidden", !any);
+        h.style.display = any ? "" : "none";
       });
       const url = new URL(window.location);
       if (select.value) url.searchParams.set("topic", select.value);
