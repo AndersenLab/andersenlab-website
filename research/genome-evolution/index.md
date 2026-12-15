@@ -1,12 +1,12 @@
 ---
-title: Genome evolution and pangenomes
+title: Genomics of natural populations
 nav:
   parent: /research/
-  order: 3
-  title: Genome evolution
+  order: 2
+  title: Genomics of natural populations
 ---
 
-# Genome evolution and pangenomes
+# Genomics of natural populations
 
 <img class="research-hero-image" src="{{ 'images/research/variant-calling.png' | relative_url }}" alt="Genome evolution and pangenomes">
 

@@ -9,14 +9,6 @@ redirect_from:
 
 # {% include icon.html icon="fa-solid fa-flask" %}Protocols
 
-Methods we use in the lab, shared for anyone to use. New protocols we post on protocols.io appear here automatically from Erik Andersen's ORCID record.
-
-{% include section.html %}
-
-## On protocols.io
-
-{% include list.html data="citations" component="citation" style="rich" filter="id.to_s.include?('protocols.io')" %}
-
 {% include section.html %}
 
 ## Lab protocol PDFs
@@ -32,3 +24,9 @@ Methods we use in the lab, shared for anyone to use. New protocols we post on pr
 {% endfor %}
 </ul>
 {% endfor %}
+
+{% include section.html %}
+
+## On protocols.io
+
+{% include list.html data="citations" component="citation" style="rich" filter="id.to_s.include?('protocols.io')" %}

@@ -33,14 +33,14 @@ Erik Andersen leads the lab's work on natural genetic variation in *Caenorhabdit
 
 ## Current members
 
-### Postdoctoral researchers
-
-{% assign people = site.members | where: "role", "postdoc" | sort: "sort_name" %}
-{% for person in people %}{% include portrait.html lookup=person.slug %}{% endfor %}
-
 ### Research staff
 
 {% assign people = site.members | where: "role", "staff" | sort: "sort_name" %}
+{% for person in people %}{% include portrait.html lookup=person.slug %}{% endfor %}
+
+### Postdoctoral researchers
+
+{% assign people = site.members | where: "role", "postdoc" | sort: "sort_name" %}
 {% for person in people %}{% include portrait.html lookup=person.slug %}{% endfor %}
 
 ### Graduate students

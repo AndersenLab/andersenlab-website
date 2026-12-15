@@ -7,31 +7,45 @@ nav:
   tooltip: Join the lab
 ---
 
-{% include section.html full=true background="images/campus/hopkins-entrance.jpg" dark=true %}
+{% include section.html size="full" %}
 
-# {% include icon.html icon="fa-solid fa-handshake" %}Join the lab
+<div class="join-title">
+  <h1>Join the lab</h1>
+</div>
 
-We are always interested in hearing from curious, motivated people who want to study natural variation, genome evolution and anthelmintic resistance in nematodes.
+<div class="join-hero" style="--join-image: url('{{ 'images/campus/homewood-aerial.jpg' | relative_url }}')">
+  <div class="join-card">
+    <h2>Interested in joining our lab?</h2>
+    <p>The Andersen Lab in the Department of Biology at Johns Hopkins University studies how natural genetic variation shapes the traits of nematodes, from evolution in wild populations to resistance against the drugs used to treat parasitic worms. We combine quantitative genetics, genomics, parasitology and fieldwork, and we train people who go on to careers in academia, industry and medicine. The lab is on the Homewood campus in Baltimore.</p>
+    <p class="placeholder-note">Erik to edit this summary.</p>
+    <div class="join-buttons">
+      <a class="home-button" href="#postdocs">Postdocs</a>
+      <a class="home-button" href="#grad">Graduate students</a>
+      <a class="home-button" href="#masters">Master's students</a>
+      <a class="home-button" href="#undergrad">Undergraduates</a>
+    </div>
+  </div>
+</div>
 
 {% include section.html %}
 
-<p class="placeholder-note">A short paragraph on what it is like to work in the lab goes here: mentoring, lab values, training and where alumni go next.</p>
-
-<img class="lab-photo" src="{{ 'images/team/lab-photo.jpg' | relative_url }}" alt="The Andersen Lab">
-
-{% include section.html %}
-
-## Postdoctoral researchers
+## Postdoctoral researchers {#postdocs}
 
 Please email Erik a current CV, a short summary of your graduate research and future plans, and the names of at least three references.
 
-## Graduate students
+## Graduate students {#grad}
 
 Please apply to the Program in Cell, Molecular, Developmental Biology, and Biophysics (CMDB) at Johns Hopkins.
 
 First-year students rotate in labs each quarter. Rotation projects run about 10 weeks and can be tailored to your interests and skills. Please email Erik to talk about projects and plans.
 
-## Undergraduates
+## Master's students {#masters}
+
+Master's students at Johns Hopkins who want hands-on research experience are welcome to email Erik about projects in the lab.
+
+<p class="placeholder-note">Details for master's students, such as programs, time commitment and how to apply, go here.</p>
+
+## Undergraduates {#undergrad}
 
 Positions are available for undergraduates to work part-time and learn what it is like to do science. Most research experiences in the lab end in an independent project before graduation. We look for students who:
 

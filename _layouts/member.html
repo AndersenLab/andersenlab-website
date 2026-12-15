@@ -15,7 +15,7 @@ layout: default
     <h1 class="member-name">{{ page.name }}</h1>
     <p class="member-role">{{ page.description | default: type.description }}</p>
     {% if page.years and page.years != "" %}
-      <p class="member-years">In the lab {{ page.years }}</p>
+      <p class="member-years">{{ page.years }}</p>
     {% endif %}
     <div class="member-links">
       {% for link in page.links %}

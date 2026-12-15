@@ -1,12 +1,12 @@
 ---
-title: Natural variation and gene-by-environment interactions
+title: Quantitative genetics of nematodes
 nav:
   parent: /research/
   order: 1
-  title: Natural variation
+  title: Quantitative genetics of nematodes
 ---
 
-# Natural variation and gene-by-environment interactions
+# Quantitative genetics of nematodes
 
 <img class="research-hero-image" src="{{ 'images/research/worm_variation1.png' | relative_url }}" alt="Natural variation and gene-by-environment interactions">
 

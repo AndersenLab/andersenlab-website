@@ -1,12 +1,12 @@
 ---
-title: Anthelmintic resistance
+title: Parasitology and drug resistance
 nav:
   parent: /research/
-  order: 2
-  title: Anthelmintic resistance
+  order: 3
+  title: Parasitology and drug resistance
 ---
 
-# Anthelmintic resistance
+# Parasitology and drug resistance
 
 <img class="research-hero-image" src="{{ 'images/research/anthelmintics.jpg' | relative_url }}" alt="Anthelmintic resistance">
 

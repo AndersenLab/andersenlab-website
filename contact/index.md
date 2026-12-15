@@ -28,13 +28,13 @@ Baltimore, MD 21218
   include button.html
   type="address"
   text="Map"
-  tooltip="Our building on Google Maps"
-  link="https://www.google.com/maps/search/?api=1&query=3400+N+Charles+St+Baltimore+MD+21218"
+  tooltip="Bascom UTL on Google Maps"
+  link="https://www.google.com/maps/search/?api=1&query=Undergraduate+Teaching+Laboratories+Johns+Hopkins+University+Baltimore"
 %}
 
 ### Parking
 
-Visitor parking on the Homewood campus is described on the [Johns Hopkins parking page](https://ts.jhu.edu/Parking/Visitors/).
+Visitor parking is in the San Martin Garage.
 
 ### Joining the lab
 
@@ -53,5 +53,19 @@ If you are interested in joining us, see [Join the lab]({{ 'join' | relative_url
 {% endcapture %}
 
 {% include cols.html col1=col1 col2=col2 %}
+
+{% include section.html %}
+
+## Finding Bascom UTL
+
+<div class="map-embed">
+  <iframe
+    title="Map of Bascom UTL at Johns Hopkins"
+    src="https://maps.google.com/maps?q=Undergraduate+Teaching+Laboratories,+Johns+Hopkins+University,+Baltimore,+MD&z=17&output=embed"
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    allowfullscreen
+  ></iframe>
+</div>
 
 <p class="placeholder-note">An email address and phone number for the lab go here once Erik picks which ones to list.</p>

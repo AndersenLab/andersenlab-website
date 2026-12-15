@@ -1,12 +1,12 @@
 ---
-title: Wild sampling, ecology and life history
+title: Ecology and evolution of nematodes
 nav:
   parent: /research/
   order: 4
-  title: Wild sampling and ecology
+  title: Ecology and evolution of nematodes
 ---
 
-# Wild sampling, ecology and life history
+# Ecology and evolution of nematodes
 
 <img class="research-hero-image" src="{{ 'images/research/HawaiiSampling.jpg' | relative_url }}" alt="Wild sampling, ecology and life history">
 

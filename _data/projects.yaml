@@ -3,14 +3,14 @@
 # paper (fields: id, title, authors, publisher, date). Papers are matched by
 # words in their titles, so new papers sort themselves.
 - slug: natural-variation
-  title: Natural variation and gene-by-environment interactions
+  title: Quantitative genetics of nematodes
   filter: '!id.to_s.include?(''protocols.io'') && title.to_s =~ /natural (genetic )?variation|variation in|quantitative|qtl|gwa|genome-wide association|mapping|expression|heritab|gene-by-environment|metabolom|metabolism|small rna|trait|polygenic|underlies|chemotherap|bleomycin|mutation/i'
-- slug: anthelmintic-resistance
-  title: Anthelmintic resistance
-  filter: '!id.to_s.include?(''protocols.io'') && title.to_s =~ /anthelmintic|benzimidazole|bendazole|ivermectin|abamectin|emodepside|macrocyclic|monepantel|levamisole|praziquantel|cyprocide|nematicid|ben-1|glc-1|resistan|parasit|ascari|haemonchus|xenobiotic|toxic/i'
 - slug: genome-evolution
-  title: Genome evolution and pangenomes
+  title: Genomics of natural populations
   filter: '!id.to_s.include?(''protocols.io'') && title.to_s =~ /genom|assembl|hyper-?divergent|telomere|structural variation|transposon|copy.number|gene model|cendr|caendr|natural diversity resource|duplication|variant/i'
+- slug: anthelmintic-resistance
+  title: Parasitology and drug resistance
+  filter: '!id.to_s.include?(''protocols.io'') && title.to_s =~ /anthelmintic|benzimidazole|bendazole|ivermectin|abamectin|emodepside|macrocyclic|monepantel|levamisole|praziquantel|cyprocide|nematicid|ben-1|glc-1|resistan|parasit|ascari|haemonchus|xenobiotic|toxic/i'
 - slug: wild-sampling
-  title: Wild sampling, ecology and life history
+  title: Ecology and evolution of nematodes
   filter: '!id.to_s.include?(''protocols.io'') && title.to_s =~ /hawai|wild|sampling|ecolog|dauer|pheromone|isolat|habitat|niche|population|life history|outcross|selfing|diversity|rainforest|domestication|isopod/i'
