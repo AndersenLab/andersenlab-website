@@ -11,7 +11,7 @@ Where the people who trained in the Andersen Lab are now.
 
 {% assign order = "Postdoctoral researchers,Graduate students,Masters and visiting students,Research staff,Visiting scientists,Undergraduates" | split: "," %}
 {% for g in order %}
-{% assign people = site.data.alumni | where: "group", g | sort: "years" | reverse %}
+{% assign people = site.data.alumni | where: "group", g %}
 {% if people.size > 0 %}
 {% include section.html %}
 
@@ -26,7 +26,7 @@ Where the people who trained in the Andersen Lab are now.
       <td>{{ a.years }}</td>
       <td>{{ a.role }}</td>
       <td>{{ a.now }}</td>
-      <td>{% if a.linkedin and a.linkedin != "" %}<a href="https://www.linkedin.com/in/{{ a.linkedin }}" aria-label="{{ a.name }} on LinkedIn">{% include icon.html icon="fa-brands fa-linkedin" %}</a>{% endif %}</td>
+      <td>{% if a.linkedin and a.linkedin != "" %}<a href="{{ a.linkedin }}" aria-label="{{ a.name }} on LinkedIn">{% include icon.html icon="fa-brands fa-linkedin" %}</a>{% endif %}</td>
     </tr>
   {% endfor %}
   </tbody>

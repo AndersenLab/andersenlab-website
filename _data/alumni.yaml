@@ -1,216 +1,55 @@
-# Lab alumni, shown on the Alumni page grouped by `group`.
-# years: start–end. Years that came from the old site's history are estimates.
-# linkedin: the part of the profile address after linkedin.com/in/ (leave blank if unknown).
+# Lab alumni, shown on the Alumni page grouped by `group`, newest first.
+# Built from Erik's Andersen Lab alumni sheet (Dec 15, 2026).
+# Order in this file is the order on the page: latest end year first, then latest start year.
+# linkedin: full profile address (leave blank if unknown).
 
+- name: Alejandra Zarate Potes
+  group: Visiting scientists
+  role: Visiting Professor
+  years: '2026'
+  now: Senior Lecturer, Edge Hill University
+  linkedin: https://www.linkedin.com/in/alejandra-zarate-potes/
+- name: Nora Ewis
+  group: Undergraduates
+  role: Summer REU Undergraduate
+  years: '2026'
+  now: ''
+  linkedin: https://www.linkedin.com/in/nora-ewis-5ba065239/
+- name: Olivia Jonathan
+  group: Undergraduates
+  role: Summer REU Undergraduate
+  years: '2026'
+  now: ''
+  linkedin: https://www.linkedin.com/in/olivia-jonathan-586368296/
+- name: Grayson Benson
+  group: Undergraduates
+  role: Undergraduate
+  years: 2025–2026
+  now: ''
+  linkedin: https://www.linkedin.com/in/grayson-benson-333ba0323/
+- name: Jack Weinstein
+  group: Undergraduates
+  role: Summer REU Undergraduate
+  years: 2025–2026
+  now: ''
+  linkedin: https://www.linkedin.com/in/jack-weinstein-006509288/
 - name: Nikita Jhaveri
   group: Postdoctoral researchers
   role: Postdoctoral Researcher
   years: 2024–2026
   now: Pharmaron
-  linkedin: ''
-- name: Steffen Hahnel
-  group: Postdoctoral researchers
-  role: Postdoctoral Researcher
-  years: 2017–2018
-  now: Senior Principal Expert (Parasitology), Boehringer Ingelheim
-  linkedin: ''
-- name: Briana Rodriguez
-  group: Research staff
-  role: Research Associate
-  years: 2016–2018
-  now: Research technician, clinical psychology
-  linkedin: ''
-- name: Daniel Cook
-  group: Graduate students
-  role: Graduate Student
-  years: 2014–2018
-  now: Programmer, Google
-  linkedin: ''
-- name: Mostafa Zamanian
-  group: Postdoctoral researchers
-  role: Postdoctoral Researcher
-  years: 2015–2017
-  now: Associate Professor, UW-Madison
-  linkedin: ''
-- name: Kreena Patel
-  group: Undergraduates
-  role: Undergraduate and Research Technician
-  years: 2013–2016
-  now: Medical resident, Arizona
-  linkedin: ''
-- name: Kristen Laricchia
-  group: Research staff
-  role: Computational Specialist
-  years: 2014–2016
-  now: Associate computational biologist, MacArthur Lab
-  linkedin: ''
-- name: Joshua Roberts
-  group: Undergraduates
-  role: Undergraduate Developer
-  years: 2015–2016
-  now: Motivate International
-  linkedin: ''
-- name: Tyler Shimko
+  linkedin: https://www.linkedin.com/in/nikita-jhaveri/
+- name: Rachel Choo
   group: Undergraduates
   role: Undergraduate
-  years: 2013–2015 (summers)
-  now: CEO, Trident Bioscience
-  linkedin: ''
-- name: Sarah Giuliani
-  group: Research staff
-  role: Laboratory Manager
-  years: 2013–2015
-  now: Assistant Lab Manager, Ball Horticultural Company
-  linkedin: ''
-- name: Sam Rosenberg
-  group: Research staff
-  role: Research Technician
-  years: 2013–2015
-  now: AP Biology teacher, Valor College Prep
-  linkedin: ''
-- name: Bryn Gaertner
-  group: Postdoctoral researchers
-  role: Postdoctoral Researcher
-  years: '2014'
-  now: Prescott Medical Communications Group
-  linkedin: ''
-- name: Shannon Brady
+  years: 2023–2026
+  now: Veterinary student, University of Pennsylvania
+  linkedin: https://www.linkedin.com/in/rchoo037/
+- name: Ryan McKeown
   group: Graduate students
   role: Graduate Student
-  years: 2015–2019
-  now: Consultant, Boston Consulting Group
-  linkedin: ''
-- name: Stefan Zdraljevic
-  group: Graduate students
-  role: Graduate Student
-  years: 2014–2019
-  now: Postdoctoral researcher, Kruglyak lab, UCLA
-  linkedin: ''
-- name: Heechul (Ryan) Chung
-  group: Masters and visiting students
-  role: QSB Masters Student
-  years: '2019'
-  now: Computational biologist, Asan Medical Center
-  linkedin: ''
-- name: Daehan Lee
-  group: Postdoctoral researchers
-  role: Postdoctoral Researcher
-  years: 2018–2020
-  now: Assistant Professor, Sungkyunkwan University
-  linkedin: ''
-- name: Ye Wang
-  group: Graduate students
-  role: Graduate Student
-  years: 2017–2019
-  now: Assistant Research Fellow, Chengdu Research Base of Giant Panda Breeding
-  linkedin: ''
-- name: Lewis Stevens
-  group: Postdoctoral researchers
-  role: Postdoctoral Researcher
-  years: 2019–2020
-  now: Senior Bioinformatician, Blaxter lab, Sanger Institute
-  linkedin: ''
-- name: Dan Lu
-  group: Research staff
-  role: Staff Bioinformaticist
-  years: 2019–2020
+  years: 2022–2026
   now: ''
-  linkedin: ''
-- name: Nicole Roberto
-  group: Research staff
-  role: Research Technician
-  years: 2018–2021
-  now: Nexus Pharmaceuticals
-  linkedin: ''
-- name: Claire Buchanan
-  group: Research staff
-  role: Research Technician
-  years: 2019–2021
-  now: Technician, Loyola University
-  linkedin: ''
-- name: Clay Dilks
-  group: Graduate students
-  role: Graduate Student
-  years: 2018–2021
-  now: Scientist I, Evozyne
-  linkedin: ''
-- name: Kathryn Evans
-  group: Research staff
-  role: Bioinformaticist
-  years: 2016–2022
-  now: Bioinformaticist, Precision Biosciences
-  linkedin: ''
-- name: Shriram Bhat
-  group: Masters and visiting students
-  role: Visiting Masters Student
-  years: 2021–2022
-  now: Graduate student, UIUC
-  linkedin: ''
-- name: Sam Widmayer
-  group: Postdoctoral researchers
-  role: Postdoctoral Researcher
-  years: 2019–2022
-  now: Associate Computational Scientist, The Jackson Laboratory
-  linkedin: ''
-- name: Caroline Bond
-  group: Masters and visiting students
-  role: QSB Masters Student
-  years: 2021–2022
-  now: IBiS graduate student
-  linkedin: ''
-- name: Sophia Gibson
-  group: Research staff
-  role: Research Technician
-  years: 2020–2022
-  now: Graduate student, Genome Sciences, University of Washington
-  linkedin: ''
-- name: Joy Nyaanga
-  group: Research staff
-  role: Bioinformaticist
-  years: 2019–2022
-  now: Bioinformaticist, Lurie Children's Hospital
-  linkedin: ''
-- name: Gaotian Zhang
-  group: Postdoctoral researchers
-  role: Postdoctoral Researcher
-  years: 2018–2023
-  now: Postdoctoral researcher, Felix lab, ENS Paris
-  linkedin: ''
-- name: Lizzie Trzupek
-  group: Research staff
-  role: Research Technician
-  years: 2022–2023
-  now: Technician, Wignall lab, Northwestern
-  linkedin: ''
-- name: Lauren Seeley
-  group: Research staff
-  role: Research Technician
-  years: 2022–2023
-  now: High school biology and chemistry teacher
-  linkedin: ''
-- name: Faruk Dube
-  group: Masters and visiting students
-  role: Visiting Graduate Student
-  years: '2023'
-  now: Graduate student, Swedish University of Agricultural Sciences (check)
-  linkedin: ''
-- name: Emily Koury
-  group: Research staff
-  role: Lab Manager
-  years: 2021–2023
-  now: Lab manager, Wignall lab
-  linkedin: ''
-- name: Tim Crombie
-  group: Postdoctoral researchers
-  role: Postdoctoral Researcher
-  years: 2017–2023
-  now: Assistant Professor, Florida Institute of Technology
-  linkedin: ''
-- name: Tom Volpe
-  group: Research staff
-  role: Senior Research Scientist
-  years: 2023–2024
-  now: Morimoto lab (check)
   linkedin: ''
 - name: JB Collins
   group: Postdoctoral researchers
@@ -218,64 +57,16 @@
   years: 2021–2026
   now: Assistant Professor, Utah State University
   linkedin: ''
-- name: Logan Eckhoff
-  group: Research staff
-  role: Research Technician
-  years: '2019'
-  now: ''
-  linkedin: ''
-- name: Anita Huang
-  group: Masters and visiting students
-  role: Biotechnology Masters Student
-  years: 2019–2020
-  now: ''
-  linkedin: ''
 - name: Ayeh Khorshidian
   group: Research staff
   role: Research Technician
   years: 2024–2025
-  now: ''
-  linkedin: ''
-- name: Ryan McKeown
-  group: Graduate students
-  role: Graduate Student
-  years: '2021'
-  now: ''
-  linkedin: ''
-- name: Nicolas Moya
-  group: Graduate students
-  role: Graduate Student
-  years: 2020–2026
-  now: ''
-  linkedin: ''
-- name: Sol Retamales
-  group: Masters and visiting students
-  role: Visiting Graduate Student
-  years: 2022–2024
-  now: ''
-  linkedin: ''
-- name: Loraina Stinson
-  group: Graduate students
-  role: Graduate Student
-  years: 2019–2021
-  now: ''
-  linkedin: ''
-- name: Jose Luis Tellez
-  group: Postdoctoral researchers
-  role: Postdoctoral Researcher
-  years: '2022'
-  now: ''
-  linkedin: ''
+  now: Technician Mason Lab, Univ. of Pittsburgh
+  linkedin: https://www.linkedin.com/in/ayeh-khorshidian-638370b8/
 - name: Bowen Wang
   group: Postdoctoral researchers
   role: Postdoctoral Researcher
-  years: 2024–2026
-  now: ''
-  linkedin: ''
-- name: Janneke Wit
-  group: Postdoctoral researchers
-  role: Postdoctoral Researcher
-  years: 2019–2021
+  years: 2024–2025
   now: ''
   linkedin: ''
 - name: Cassia Yeo
@@ -283,10 +74,532 @@
   role: Research Technician
   years: 2024–2025
   now: ''
-  linkedin: ''
-- name: Alejandra Zarate Potes
-  group: Visiting scientists
-  role: Visiting Professor
-  years: '2026'
+  linkedin: https://www.linkedin.com/in/cassia-yeo-a6566b1a6/
+- name: Nicolas Moya
+  group: Graduate students
+  role: Graduate Student
+  years: 2020–2025
+  now: Post-doctoral researcher Webster Lab, Florida State University
+  linkedin: https://www.linkedin.com/in/nicolas-moya-222b611b4/
+- name: Joyce Reyes-Otero
+  group: Undergraduates
+  role: Summer REU Undergraduate
+  years: '2024'
+  now: ''
+  linkedin: https://www.linkedin.com/in/joyce-reyes-otero-a44b3931b/
+- name: Alyssa Blanco
+  group: Undergraduates
+  role: Summer REU Undergraduate
+  years: 2023–2024
+  now: ''
+  linkedin: https://www.linkedin.com/in/alyssa-blanco-8219281b0/
+- name: Tom Volpe
+  group: Research staff
+  role: Senior Research Scientist
+  years: 2023–2024
   now: ''
   linkedin: ''
+- name: Skyler Stone
+  group: Undergraduates
+  role: Undergraduate
+  years: 2022–2024
+  now: Technical Solutions Engineer, Epic Systems
+  linkedin: https://www.linkedin.com/in/skyler-allison-stone/
+- name: Sol Retamales
+  group: Masters and visiting students
+  role: Visiting Graduate Student
+  years: 2022–2024
+  now: ''
+  linkedin: https://www.linkedin.com/in/esteban-retamales-70a2051b0/
+- name: Andrea Phung
+  group: Undergraduates
+  role: Undergraduate
+  years: 2021–2024
+  now: ''
+  linkedin: ''
+- name: Faruk Dube
+  group: Masters and visiting students
+  role: Visiting Graduate Student
+  years: '2023'
+  now: Bioinformatician, SciLifeLab
+  linkedin: https://www.linkedin.com/in/farukdube/
+- name: Fiona Shao
+  group: Undergraduates
+  role: Undergraduate
+  years: 2022–2023
+  now: ''
+  linkedin: https://www.linkedin.com/in/fiona-shao-40738a22b/
+- name: Gracie Paredas
+  group: Undergraduates
+  role: Undergraduate
+  years: 2022–2023
+  now: Data and AI Consultant, Kubrick Group Wells Fargo Bank
+  linkedin: https://www.linkedin.com/in/gracie-paredes/
+- name: Lauren Seeley
+  group: Research staff
+  role: Research Technician
+  years: 2022–2023
+  now: High school biology and chemistry teacher
+  linkedin: https://www.linkedin.com/in/seeleylauren/
+- name: Lizzie Trzupek
+  group: Research staff
+  role: Research Technician
+  years: 2022–2023
+  now: Technician, Wignall lab, Northwestern
+  linkedin: ''
+- name: Sharik Khan
+  group: Undergraduates
+  role: Undergraduate
+  years: 2022–2023
+  now: ''
+  linkedin: ''
+- name: Emily Koury
+  group: Research staff
+  role: Lab Manager
+  years: 2021–2023
+  now: Lab manager, Wignall lab
+  linkedin: ''
+- name: Gaotian Zhang
+  group: Postdoctoral researchers
+  role: Postdoctoral Researcher
+  years: 2018–2023
+  now: CNRS Fellow, Felix lab, ENS Paris
+  linkedin: ''
+- name: Tim Crombie
+  group: Postdoctoral researchers
+  role: Postdoctoral Researcher
+  years: 2017–2023
+  now: Assistant Professor, Florida Institute of Technology
+  linkedin: https://www.linkedin.com/in/tim-crombie-a5802b233/
+- name: Andrew Yang
+  group: Undergraduates
+  role: Undergraduate
+  years: '2022'
+  now: Medical student, Brown University
+  linkedin: https://www.linkedin.com/in/ajy25/
+- name: Crystal Lovato
+  group: Undergraduates
+  role: Undergraduate
+  years: '2022'
+  now: ''
+  linkedin: ''
+- name: Jose Luis Tellez Arreola
+  group: Postdoctoral researchers
+  role: Postdoctoral Researcher
+  years: '2022'
+  now: Investigator, UNAM
+  linkedin: https://www.linkedin.com/in/jose-luis-tellez-arreola-ph-d-a39271161/
+- name: Michael Chen
+  group: Undergraduates
+  role: Undergraduate
+  years: '2022'
+  now: ''
+  linkedin: ''
+- name: Caroline Bond
+  group: Masters and visiting students
+  role: QSB Masters Student
+  years: 2021–2022
+  now: IBiS graduate student Meade Lab, Northwestern University
+  linkedin: https://www.linkedin.com/in/carolineebond/
+- name: Chloe Sokol
+  group: Undergraduates
+  role: Undergraduate
+  years: 2021–2022
+  now: Analyst, Brooks Brothers
+  linkedin: https://www.linkedin.com/in/chloe-sokol-2a7701227/
+- name: Nicole Banks
+  group: Undergraduates
+  role: Undergraduate
+  years: 2021–2022
+  now: ''
+  linkedin: ''
+- name: Shriram Bhat
+  group: Masters and visiting students
+  role: Visiting Masters Student
+  years: 2021–2022
+  now: Graduate student, UIUC
+  linkedin: https://www.linkedin.com/in/shriram-bhat-387985165/
+- name: Isabella Miller
+  group: Undergraduates
+  role: Undergraduate
+  years: 2020–2022
+  now: Medical Student, Loyola University of Chicago
+  linkedin: https://www.linkedin.com/in/isabella-miller-052180204/
+- name: Sophia Gibson
+  group: Research staff
+  role: Research Technician
+  years: 2020–2022
+  now: Graduate student, Genome Sciences, University of Washington
+  linkedin: https://www.linkedin.com/in/sophia-gibson-7a501a134/
+- name: Joy Nyaanga
+  group: Research staff
+  role: Graduate Student
+  years: 2019–2022
+  now: Data scientist II, AbbVie
+  linkedin: https://www.linkedin.com/in/joy-mcilvaine/
+- name: Sam Widmayer
+  group: Postdoctoral researchers
+  role: Postdoctoral Researcher
+  years: 2019–2022
+  now: Computational Scientist, The Jackson Laboratory
+  linkedin: https://www.linkedin.com/in/samwidmayer/
+- name: Katie Introcaso
+  group: Undergraduates
+  role: Undergraduate
+  years: 2018–2022
+  now: Masters student, Columbia School of Public Health
+  linkedin: https://www.linkedin.com/in/katieintrocaso/
+- name: Kathryn Evans
+  group: Graduate students
+  role: Bioinformaticist
+  years: 2016–2022
+  now: Data Scientist, Precision Biosciences
+  linkedin: https://www.linkedin.com/in/kathryn-evans-phd-3b121513a/
+- name: Joey Gallindo
+  group: Undergraduates
+  role: Undergraduate
+  years: '2021'
+  now: Graduate student, Princeton University
+  linkedin: https://www.linkedin.com/in/joeygalindo/
+- name: Iris Swarthout
+  group: Undergraduates
+  role: Undergraduate
+  years: 2020–2021
+  now: ''
+  linkedin: ''
+- name: Jordan Vaughn
+  group: Undergraduates
+  role: Undergraduate
+  years: 2020–2021
+  now: Library Assistant, Rush University Medical Center
+  linkedin: https://www.linkedin.com/in/jordan-vaughn-777724220/
+- name: Karan Gowda
+  group: Undergraduates
+  role: Undergraduate
+  years: 2020–2021
+  now: Medical student, Rosalind Franklin University
+  linkedin: https://www.linkedin.com/in/karangowda/
+- name: Claire Buchanan
+  group: Research staff
+  role: Research Technician
+  years: 2019–2021
+  now: Research and Development Scientist, Evozyne
+  linkedin: https://www.linkedin.com/in/claire-buchanan-77977489/
+- name: Janneke Wit
+  group: Postdoctoral researchers
+  role: Postdoctoral Researcher
+  years: 2019–2021
+  now: Marie Curie Fellow, Aalborg University
+  linkedin: https://www.linkedin.com/in/janneke-wit/
+- name: Kailyn Parham
+  group: Undergraduates
+  role: Undergraduate
+  years: 2019–2021
+  now: Data Engineer, Delta Dental of Missouri
+  linkedin: https://www.linkedin.com/in/kailyn-parham/
+- name: Loraina Stinson
+  group: Graduate students
+  role: Graduate Student
+  years: 2019–2021
+  now: Lab manager Neal Lab, UCSD
+  linkedin: https://www.linkedin.com/in/lorainastinson/
+- name: Clay Dilks
+  group: Graduate students
+  role: Graduate Student
+  years: 2018–2021
+  now: Researcher, Lancaster University
+  linkedin: https://www.linkedin.com/in/clayton-dilks-88012b14a/
+- name: Ellen Chao
+  group: Undergraduates
+  role: Undergraduate
+  years: 2018–2021
+  now: ''
+  linkedin: https://www.linkedin.com/in/ellen-chao-330350155/
+- name: Nicole Roberto
+  group: Research staff
+  role: Research Technician
+  years: 2018–2021
+  now: Nexus Pharmaceuticals
+  linkedin: https://www.linkedin.com/in/nicole-roberto-596518184/
+- name: Raghav Gupta
+  group: Undergraduates
+  role: Undergraduate
+  years: '2020'
+  now: ''
+  linkedin: ''
+- name: Anna Derrick
+  group: Undergraduates
+  role: Undergraduate
+  years: 2019–2020
+  now: Senior Sustainability Consultant
+  linkedin: https://www.linkedin.com/in/annaoderrick/
+- name: Dan Lu
+  group: Research staff
+  role: Staff Bioinformaticist
+  years: 2019–2020
+  now: Life coach
+  linkedin: https://www.linkedin.com/in/danlu-coach/
+- name: Emily Jahn
+  group: Undergraduates
+  role: Undergraduate
+  years: 2019–2020
+  now: MFA student, University of Minnesota
+  linkedin: https://www.linkedin.com/in/emily-jahn-44b234141/
+- name: Lewis Stevens
+  group: Postdoctoral researchers
+  role: Postdoctoral Researcher
+  years: 2019–2020
+  now: Post-doctoral researcher, Blaxter lab, Sanger Institute
+  linkedin: https://www.linkedin.com/in/lewis-stevens-2b033a292/
+- name: Anita Huang
+  group: Masters and visiting students
+  role: Biotechnology Masters Student
+  years: 2018–2020
+  now: ''
+  linkedin: ''
+- name: Jake Mostad
+  group: Undergraduates
+  role: Undergraduate
+  years: 2018–2020
+  now: Senior Scientist, Eli Lilly and Company
+  linkedin: https://www.linkedin.com/in/jake-mostad-a7a068136/
+- name: Daehan Lee
+  group: Postdoctoral researchers
+  role: Postdoctoral Researcher
+  years: 2017–2020
+  now: Assistant Professor, Sungkyunkwan University
+  linkedin: https://www.linkedin.com/in/daehan-lee-82a03817b/
+- name: Logan Eckhoff
+  group: Research staff
+  role: Research Technician
+  years: '2019'
+  now: ''
+  linkedin: ''
+- name: Heechul (Ryan) Chung
+  group: Masters and visiting students
+  role: QSB Masters Student
+  years: 2018–2019
+  now: Graduate student, Univ. of British Columbia
+  linkedin: https://www.linkedin.com/in/ryanheechulchung/
+- name: Tim Sheng
+  group: Undergraduates
+  role: Undergraduate
+  years: 2018–2019
+  now: ''
+  linkedin: ''
+- name: Yihong Hu
+  group: Undergraduates
+  role: Undergraduate
+  years: 2018–2019
+  now: Software Engineer, Meta
+  linkedin: https://www.linkedin.com/in/yihong-hu-982204b4/
+- name: Karol Bisaga
+  group: Undergraduates
+  role: Undergraduate
+  years: 2017–2019
+  now: DO candidate, Chicago College of Osteopathic Medicine
+  linkedin: https://www.linkedin.com/in/bisagakarol/
+- name: Ye Wang
+  group: Graduate students
+  role: Graduate Student
+  years: 2017–2019
+  now: Assistant Research Fellow, Chengdu Research Base of Giant Panda Breeding
+  linkedin: ''
+- name: Grace Park
+  group: Undergraduates
+  role: Undergraduate
+  years: 2016–2019
+  now: ''
+  linkedin: https://www.linkedin.com/in/grace-park-76ab2a161/
+- name: Shannon Brady
+  group: Graduate students
+  role: Graduate Student
+  years: 2015–2019
+  now: Partner, Boston Consulting Group
+  linkedin: https://www.linkedin.com/in/shannon-brady-mcdonald-354130b1/
+- name: Stefan Zdraljevic
+  group: Graduate students
+  role: Graduate Student
+  years: 2014–2019
+  now: Postdoctoral researcher, Kruglyak lab, UCLA
+  linkedin: https://www.linkedin.com/in/stefan-zdraljevic-88a0742b/
+- name: Zyneb Adewusi
+  group: Undergraduates
+  role: Undergraduate
+  years: '2018'
+  now: ''
+  linkedin: ''
+- name: Chido Chikuturudzi
+  group: Undergraduates
+  role: Undergraduate
+  years: 2017–2018
+  now: ''
+  linkedin: https://www.linkedin.com/in/chido-chikuturudzi-7155b113b/
+- name: Peter Finnegan
+  group: Undergraduates
+  role: Undergraduate
+  years: 2017–2018
+  now: Graduate student, University of Wisconsin - Madison
+  linkedin: https://www.linkedin.com/in/peter-finnegan-46725111a/
+- name: Steffen Hahnel
+  group: Postdoctoral researchers
+  role: Postdoctoral Researcher
+  years: 2017–2018
+  now: Senior Principal Expert (Parasitology), Boehringer Ingelheim
+  linkedin: https://www.linkedin.com/in/steffen-hahnel-68a1801a1/
+- name: Briana Rodriguez
+  group: Research staff
+  role: Research Associate
+  years: 2016–2018
+  now: Counselor, Wellington Counseling Group
+  linkedin: ''
+- name: Kimberly Collins
+  group: Undergraduates
+  role: Undergraduate
+  years: 2016–2018
+  now: Clinical Researcher, Northwestern University
+  linkedin: https://www.linkedin.com/in/kimberlycollins2020/
+- name: Selina Deiparine
+  group: Undergraduates
+  role: Undergraduate
+  years: 2016–2018
+  now: Orthopaedic Surgery Resident Physician, University of Miami
+  linkedin: https://www.linkedin.com/in/selina-deiparine-16830093/
+- name: Daniel Cook
+  group: Graduate students
+  role: Graduate Student
+  years: 2014–2018
+  now: Software Engineer, Google
+  linkedin: https://www.linkedin.com/in/danielecook/
+- name: Mattlyn Cordova
+  group: Undergraduates
+  role: Undergraduate
+  years: 2016–2017
+  now: ''
+  linkedin: https://www.linkedin.com/in/mattlyn-cordova-356a8512b/
+- name: Rohit Rastogi
+  group: Undergraduates
+  role: Undergraduate
+  years: 2016–2017
+  now: Engineering Contractor, Paper Instruments
+  linkedin: https://www.linkedin.com/in/rohitrastogi1/
+- name: Sarah Bier
+  group: Undergraduates
+  role: Undergraduate
+  years: 2016–2017
+  now: Post-doctoral researcher, University of Montreal
+  linkedin: https://www.linkedin.com/in/sarah-bier-701980204/
+- name: Suma Aldakeel
+  group: Masters and visiting students
+  role: Visiting Masters Student
+  years: 2016–2017
+  now: ''
+  linkedin: ''
+- name: Stevie Hippleheuser
+  group: Undergraduates
+  role: Undergraduate
+  years: 2014–2017
+  now: Senior Research Associate, Argonne National Laboratory
+  linkedin: https://www.linkedin.com/in/stephen-hippleheuser/
+- name: Joshua Roberts
+  group: Undergraduates
+  role: Undergraduate Developer
+  years: 2015–2016
+  now: Senior Software Engineer, Lyft
+  linkedin: https://www.linkedin.com/in/joshua-r-75645968/
+- name: Kristen Laricchia
+  group: Research staff
+  role: Computational Specialist
+  years: 2014–2016
+  now: Data Scientist, Broad Institute
+  linkedin: https://www.linkedin.com/in/kristenlaricchia/
+- name: Mostafa Zamanian
+  group: Postdoctoral researchers
+  role: Postdoctoral Researcher
+  years: 2014–2016
+  now: Associate Professor, UW-Madison
+  linkedin: https://www.linkedin.com/in/zamanianm/
+- name: Hillary Tsang
+  group: Undergraduates
+  role: Undergraduate
+  years: 2013–2016
+  now: Solution Architect, Tempus AI
+  linkedin: https://www.linkedin.com/in/hillary-tsang/
+- name: Kreena Patel
+  group: Research staff
+  role: Lab Manager
+  years: 2013–2016
+  now: Family Medicine Physician
+  linkedin: https://www.linkedin.com/in/kreena-patel-b4345423a/
+- name: Nicholas Irons
+  group: Undergraduates
+  role: Undergraduate
+  years: '2015'
+  now: ''
+  linkedin: https://www.linkedin.com/in/nicholas-jon-irons/
+- name: Annika Zhang
+  group: Undergraduates
+  role: Undergraduate
+  years: 2014–2015
+  now: Senior Associate for AI Product Management, Amgen
+  linkedin: https://www.linkedin.com/in/annika-zhang/
+- name: Zifan Xiang
+  group: Undergraduates
+  role: Undergraduate
+  years: 2014–2015
+  now: Senior Associate, Jeffries
+  linkedin: ''
+- name: Lautaro Clienti
+  group: Undergraduates
+  role: Undergraduate
+  years: 2013–2015
+  now: ''
+  linkedin: https://www.linkedin.com/in/lautarocilenti/
+- name: Sam Rosenberg
+  group: Research staff
+  role: Research Technician
+  years: 2013–2015
+  now: AP Biology teacher, Valor College Prep
+  linkedin: ''
+- name: Sarah Giuliani
+  group: Research staff
+  role: Laboratory Manager
+  years: 2013–2015
+  now: Assistant Lab Manager, Ball Horticultural Company
+  linkedin: https://www.linkedin.com/in/sarah-giuliani-09329a12/
+- name: Tyler Shimko
+  group: Undergraduates
+  role: Undergraduate
+  years: 2013–2015 (summers)
+  now: Applied AI Scientist, NVIDIA
+  linkedin: https://www.linkedin.com/in/tyler-shimko/
+- name: Bryn Gaertner
+  group: Postdoctoral researchers
+  role: Postdoctoral Researcher
+  years: '2014'
+  now: Senior Director Medical Communications, uniQuire
+  linkedin: https://www.linkedin.com/in/bryngaertner/
+- name: Camille Calvin
+  group: Undergraduates
+  role: Undergraduate
+  years: '2014'
+  now: Clinical Engineer, Intuitive
+  linkedin: https://www.linkedin.com/in/camillecalvin/
+- name: Lucie Bastin-Heline
+  group: Masters and visiting students
+  role: Masters Exchange Student
+  years: '2014'
+  now: ''
+  linkedin: ''
+- name: Mazeed Aro-Lambo
+  group: Undergraduates
+  role: Undergraduate
+  years: '2014'
+  now: ''
+  linkedin: ''
+- name: Stephen Chan
+  group: Undergraduates
+  role: Undergraduate
+  years: 2013–2014
+  now: Engineering Manager, Temporal Technologies
+  linkedin: https://www.linkedin.com/in/stephenyehengchan/
