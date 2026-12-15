@@ -79,4 +79,4 @@ redirect_from:
 
 <h2 class="funding-heading">Past support</h2>
 
-<p class="funding-past">We also thank the organizations that supported the lab in earlier years: the National Institutes of Health (NIAID, NIEHS, NIDDK, NIA and the Office of the Director), the National Science Foundation, the Simons Foundation, the Human Frontier Science Program, the American Cancer Society, the Pew Charitable Trusts, the March of Dimes, the Chicago Biomedical Consortium, the Les Turner ALS Center, the US Poultry and Egg Association, and the Johns Hopkins Genetic Resources Core Facility.</p>
+<p class="funding-past">We also thank the organizations that supported the lab previously: the National Institutes of Health (NIAID, NIEHS, NIDDK, NIA, and the Office of the Director), the National Science Foundation, the Simons Foundation, the Human Frontier Science Program, the American Cancer Society, the Pew Charitable Trusts, the March of Dimes, the Chicago Biomedical Consortium, the Les Turner ALS Center, and the US Poultry and Egg Association.</p>
