@@ -458,6 +458,9 @@ h2[id] {
 
 .funding-card li {
   margin: 6px 0;
+  padding-left: 4px;
+  text-align: left;
+  line-height: 1.5;
 }
 
 .funding-past {
