@@ -1,5 +1,5 @@
 # One entry per paper from the current site. image = thumbnail shown beside the paper.
-- id: doi:10.64898/2026.07.12.738008
+- id: doi:10.1371/journal.pcbi.1014998
   image: images/papers/thumb_2026LiPLoSCompBio.png
 - id: doi:10.64898/2026.11.17.767430
   image: images/papers/thumb_2026OConnorbioRxiv2.png
@@ -39,8 +39,6 @@
   image: images/papers/thumb_2026CrombieEST.png
 - id: doi:10.1093/g3journal/jkaf243
   image: images/papers/thumb_2025PolkG3.png
-- id: doi:10.1101/2025.08.12.669876
-  image: images/papers/thumb_2025CollinsPS.png
 - id: doi:10.1371/journal.pone.0318143
   image: images/papers/thumb_2025JhaveriPLoSONE.png
 - id: doi:10.1371/journal.ppat.1012602
@@ -55,8 +53,6 @@
   image: images/papers/thumb_2024ClitesbioRxiv.png
 - id: doi:10.1093/genetics/iyae136
   image: images/papers/thumb_2024CrombieGenetics.png
-- id: doi:10.1101/2024.01.15.575659
-  image: images/papers/thumb_2024ZhangScienceAdvances.png
 - id: doi:10.17912/micropub.biology.001197
   image: images/papers/thumb_2024CollinsMicropub.png
 - id: doi:10.1016/j.ijpddr.2024.100556
@@ -89,16 +85,12 @@
   image: images/papers/thumb_2023VenkatesanPLoSPathogens.png
 - id: doi:10.1016/j.ijpara.2022.10.005
   image: images/papers/thumb_2022CollinsIJP.png
-- id: doi:10.1101/2022.03.11.483485
-  image: images/papers/thumb_2022LesackPLoSONE.png
 - id: doi:10.3389/fmolb.2022.930204
   image: images/papers/thumb_2022ShaverFrontiers.png
 - id: doi:10.17912/micropub.biology.000662
   image: images/papers/thumb_2022NyaangamicroPub.png
 - id: doi:10.1016/j.ijpddr.2022.10.004
   image: images/papers/thumb_2022GibsonIJPDDR.png
-- id: doi:10.1101/2022.06.25.497600
-  image: images/papers/thumb_2022ZhangGenomeResearch.png
 - id: doi:10.1016/j.tox.2022.153292
   image: images/papers/thumb_2022WidmayerToxicology.png
 - id: doi:10.1093/g3journal/jkac207
@@ -295,7 +287,5 @@
   image: images/papers/tile_10-17504-protocols-io-kqdg3nxepv25-v1.png
 - id: doi:10.17504/protocols.io.x54v9bpepl3e/v1
   image: images/papers/tile_10-17504-protocols-io-x54v9bpepl3e-v1.png
-- id: doi:10.1101/2025.09.14.676146
-  image: images/papers/tile_10-1101-2025-09-14-676146.png
-- id: doi:10.1101/2025.03.13.643047
-  image: images/papers/tile_10-1101-2025-03-13-643047.png
+- id: doi:10.17912/micropub.biology.001850
+  image: images/papers/tile_10-17912-micropub-biology-001850.png

@@ -206,6 +206,80 @@ citations = [
 ]
 
 
+# drop preprints that were later published, so only the journal version shows.
+# _data/preprints-published.yaml maps a preprint doi to its published doi (for
+# papers whose title changed); otherwise a preprint is dropped when a later
+# non-preprint citation has nearly the same title, or the same authors and a
+# similar title. doi:10.1101/gr.* (Genome Research) is a journal, not a preprint.
+import re
+from difflib import SequenceMatcher
+
+_PREPRINT = re.compile(r"^doi:10\.(1101/\d{4}\.\d{2}\.\d{2}\.|64898/)", re.I)
+
+
+def _is_preprint(entry):
+    return bool(_PREPRINT.match(str(get_safe(entry, "id", "") or "")))
+
+
+def _norm_title(entry):
+    title = str(get_safe(entry, "title", "") or "").lower()
+    return " ".join("".join(ch if ch.isalnum() else " " for ch in title).split())
+
+
+def _surnames(entry):
+    names = get_safe(entry, "authors", []) or []
+    out = set()
+    for name in names:
+        parts = str(name).replace(",", " ").split()
+        if parts:
+            out.add(parts[-1].lower())
+    return out
+
+
+try:
+    _pub_map = {
+        str(get_safe(row, "preprint", "")).lower(): str(get_safe(row, "published", "")).lower()
+        for row in load_data("_data/preprints-published.yaml")
+    }
+except Exception:
+    _pub_map = {}
+
+_present = {str(get_safe(c, "id", "") or "").lower() for c in citations}
+_journal = [c for c in citations if get_safe(c, "id", "") and not _is_preprint(c)]
+
+
+def _published_as(pre):
+    mapped = _pub_map.get(str(get_safe(pre, "id", "")).lower())
+    if mapped:
+        return mapped if mapped in _present else None
+    title = _norm_title(pre)
+    authors = _surnames(pre)
+    date = str(get_safe(pre, "date", "") or "")
+    for c in _journal:
+        if str(get_safe(c, "date", "") or "") < date:
+            continue
+        ratio = SequenceMatcher(None, title, _norm_title(c)).ratio()
+        if ratio >= 0.9:
+            return get_safe(c, "id", "")
+        other = _surnames(c)
+        if authors and other and ratio >= 0.5:
+            overlap = len(authors & other) / len(authors | other)
+            if overlap >= 0.8:
+                return get_safe(c, "id", "")
+    return None
+
+
+_kept = []
+for c in citations:
+    if _is_preprint(c):
+        published = _published_as(c)
+        if published:
+            log(f"Dropping preprint {get_safe(c, 'id', '')}, published as {published}", indent=1)
+            continue
+    _kept.append(c)
+citations = _kept
+
+
 log()
 
 log("Saving updated citations")

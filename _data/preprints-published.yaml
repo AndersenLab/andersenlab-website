@@ -1,0 +1,19 @@
+# Preprints that were later published under a different title. The citations
+# step drops the preprint when the published paper is on the site. Preprints
+# with the same title as their journal version are matched automatically.
+- preprint: doi:10.1101/2022.03.11.483485
+  published: doi:10.1371/journal.pone.0278424
+- preprint: doi:10.1101/2025.03.13.643047
+  published: doi:10.1371/journal.ppat.1014306
+- preprint: doi:10.1101/2025.08.12.669876
+  published: doi:10.1016/j.psj.2025.105808
+- preprint: doi:10.1101/2025.09.14.676146
+  published: doi:10.17912/micropub.biology.001850
+- preprint: doi:10.64898/2026.07.12.738008
+  published: doi:10.1371/journal.pcbi.1014998
+- preprint: doi:10.64898/2025.12.08.693002
+  published: doi:10.1093/molbev/msag202
+- preprint: doi:10.1101/2024.01.15.575659
+  published: doi:10.1126/sciadv.ado9461
+- preprint: doi:10.1101/2022.06.25.497600
+  published: doi:10.1101/gr.277067.122
