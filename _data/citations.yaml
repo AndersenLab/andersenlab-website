@@ -437,21 +437,6 @@
   plugin: sources.py
   file: sources.yaml
   image: images/papers/thumb_2025PolkG3.png
-- id: doi:10.1101/2025.09.14.676146
-  title: "High-throughput developmental assay of cold tolerance in\n             \
-    \     <i>Caenorhabditis elegans</i>"
-  authors:
-  - Amanda L. Peake
-  - Nikita S. Jhaveri
-  - Erik C. Andersen
-  - John R. Stinchcombe
-  publisher: openRxiv
-  date: '2025-09-16'
-  link: https://doi.org/hcw7n4
-  orcid: 0000-0003-0229-9651
-  plugin: sources.py
-  file: sources.yaml
-  image: images/papers/tile_10-1101-2025-09-14-676146.png
 - id: doi:10.1016/j.psj.2025.105808
   title: A small-scale survey of fenbendazole resistance in Ascaridia galli and Heterakis
     gallinarum, two common ascarid parasites of poultry
@@ -503,21 +488,6 @@
   plugin: sources.py
   file: sources.yaml
   image: images/papers/thumb_2024MoyaTiGs.png
-- id: doi:10.1101/2025.03.13.643047
-  title: "Independent mechanisms of benzimidazole resistance across\n            \
-    \      <i>Caenorhabditis</i>\n                  nematodes"
-  authors:
-  - Amanda O. Shaver
-  - Ryan McKeown
-  - Joyce M. Reyes Otero
-  - Erik C. Andersen
-  publisher: openRxiv
-  date: '2025-03-15'
-  link: https://doi.org/hcw7n7
-  orcid: 0000-0003-0229-9651
-  plugin: sources.py
-  file: sources.yaml
-  image: images/papers/tile_10-1101-2025-03-13-643047.png
 - id: doi:10.17912/micropub.biology.001356
   title: Fecundities of Hawaiian Caenorhabditis briggsae wild strains are not correlated
     with natural niche temperatures
@@ -2538,17 +2508,17 @@
   plugin: sources.py
   file: sources.yaml
   image: images/papers/thumb_2001FurlongScience.png
-- id: doi:10.64898/2026.07.12.738008
+- id: doi:10.1371/journal.pcbi.1014998
   title: Multiscale learning and topological analysis across complex postures enable
     robust nematode size quantification in pharmacological assays
   authors:
-  - Zihao (John) Li
+  - Zihao John Li
   - Amanda O. Shaver
-  - Michael E.G. Sauria
+  - Michael E. G. Sauria
   - Jack Weinstein
-  - Maya K. Mastronardo
+  - Maya M. Jones
   - Nikita S. Jhaveri
-  - Kate Stone
+  - Katherine Stone
   - Rachel Choo
   - Colin Lilley
   - Esha Sharma
@@ -2557,9 +2527,9 @@
   - Ariel Shi
   - Cecilia Soko
   - Erik C. Andersen
-  publisher: openRxiv
-  date: '2026-07-17'
-  link: https://doi.org/hcw7q9
+  publisher: PLOS Computational Biology
+  date: '2026-11-30'
+  link: https://doi.org/hcxj6p
   image: images/papers/thumb_2026LiPLoSCompBio.png
   plugin: sources.py
   file: sources.yaml
@@ -2577,66 +2547,6 @@
   date: '2026-11-05'
   link: https://doi.org/hcw7rb
   image: images/papers/thumb_2026WeymerbioRxiv.png
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1101/2025.08.12.669876
-  title: Survey of benzimidazole resistance in ascarid parasites of poultry
-  authors:
-  - JB Collins
-  - Rachel Choo
-  - Amanda O. Shaver
-  - Etta S. Schaye
-  - Tom Volpe
-  - Lenny Nunn
-  - Megan E. Lighty
-  - Kayla R. Niel
-  - Emily M. Frye
-  - Mostafa Zamanian
-  - Erik C. Andersen
-  publisher: openRxiv
-  date: '2025-08-12'
-  link: https://doi.org/hcw7rc
-  image: images/papers/thumb_2025CollinsPS.png
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1101/2024.01.15.575659
-  title: Transposon-mediated genic rearrangements underlie variation in small RNA
-    pathways
-  authors:
-  - Gaotian Zhang
-  - "Marie-Anne F\xE9lix"
-  - Erik C. Andersen
-  publisher: openRxiv
-  date: '2024-01-15'
-  link: https://doi.org/hcw7rd
-  image: images/papers/thumb_2024ZhangScienceAdvances.png
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1101/2022.03.11.483485
-  title: "Different structural variant prediction tools yield considerably different\
-    \ results in\n                  <i>Caenorhabditis elegans</i>"
-  authors:
-  - Kyle Lesack
-  - Grace M. Mariene
-  - Erik C. Andersen
-  - James D. Wasmuth
-  publisher: openRxiv
-  date: '2022-03-12'
-  link: https://doi.org/gpn323
-  image: images/papers/thumb_2022LesackPLoSONE.png
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1101/2022.06.25.497600
-  title: "Natural variation in\n                  <i>C. elegans</i>\n            \
-    \      short tandem repeats"
-  authors:
-  - Gaotian Zhang
-  - Ye Wang
-  - Erik C. Andersen
-  publisher: openRxiv
-  date: '2022-06-26'
-  link: https://doi.org/gsz8z6
-  image: images/papers/thumb_2022ZhangGenomeResearch.png
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.7554/elife.40260
@@ -2668,5 +2578,18 @@
   date: '2011-07-08'
   link: https://doi.org/bp5tgr
   image: images/papers/thumb_2011AndersenMethods-Mol-Biol.png
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.17912/micropub.biology.001850
+  title: High-throughput developmental assay of cold tolerance in Caenorhabditis elegans
+  authors:
+  - Amanda L. Peake
+  - Nikita S. Jhaveri
+  - Erik C. Andersen
+  - John R. Stinchcombe
+  publisher: microPublication Biology
+  date: '2025-11-05'
+  link: https://doi.org/hcxj6q
+  image: images/papers/tile_10-17912-micropub-biology-001850.png
   plugin: sources.py
   file: sources.yaml
