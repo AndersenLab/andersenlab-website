@@ -1953,26 +1953,6 @@
   plugin: sources.py
   file: sources.yaml
   image: images/papers/thumb_2019Kim.png
-- id: doi:10.7554/eLife.40260
-  title: Natural variation in C. elegans arsenic toxicity is explained by differences
-    in branched chain amino acid metabolism
-  authors:
-  - Stefan Zdraljevic
-  - Bennett William Fox
-  - Christine Strand
-  - Oishika Panda
-  - Francisco J Tenjo
-  - Shannon C Brady
-  - Tim A Crombie
-  - John G Doench
-  - Frank C Schroeder
-  - Erik C Andersen
-  publisher: eLife
-  date: '2019-04-08'
-  link: https://doi.org/ghxx6r
-  orcid: 0000-0003-0229-9651
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1534/genetics.118.301311
   title: Shared Genomic Regions Underlie Natural Variation in Diverse Toxin Responses
   authors:

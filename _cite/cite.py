@@ -184,6 +184,27 @@ citations = [
     c for c in citations if get_safe(c, "id", "") or _title_key(c) not in _id_titles
 ]
 
+# DOIs are not case-sensitive, so ORCID's doi:10.7554/eLife.40260 and
+# sources.yaml's doi:10.7554/elife.40260 are the same paper; keep one,
+# preferring the sources.yaml entry (it carries the image)
+_by_id = {}
+for c in citations:
+    key = str(get_safe(c, "id", "") or "").lower()
+    if not key:
+        continue
+    kept = _by_id.get(key)
+    if kept is None or (
+        get_safe(c, "plugin", "") == "sources.py"
+        and get_safe(kept, "plugin", "") != "sources.py"
+    ):
+        _by_id[key] = c
+citations = [
+    c
+    for c in citations
+    if not get_safe(c, "id", "")
+    or _by_id[str(get_safe(c, "id", "")).lower()] is c
+]
+
 
 log()
 
