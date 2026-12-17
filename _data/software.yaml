@@ -4,8 +4,8 @@
   link: https://github.com/AndersenLab/nemascan-nf
   blurb: Nextflow pipeline for genome-wide association mapping in Caenorhabditis, with fine-mapping, eQTL mediation, and an interactive report for each trait.
 - name: easyXpress
-  link: https://github.com/AndersenLab/easyXpress
-  blurb: R package (version 2) to read, check, and plot nematode size and shape data measured from high-throughput images with CellProfiler.
+  link: https://github.com/AndersenLab/easyXpress/tree/easyXpress3_inprogress
+  blurb: R package to read, check, and plot nematode size data from NemaSize, alongside your experimental design.
 - name: NemaSize
   link: https://github.com/AndersenLab/NemaSize
   blurb: AI-aided pipeline that measures nematode length and width from well images, across complex body postures (Li et al. 2026, PLOS Computational Biology).
