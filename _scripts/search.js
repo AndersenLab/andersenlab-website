@@ -36,13 +36,16 @@
     return { terms, phrases, tags };
   };
 
-  // lowercase, drop accents and unify apostrophes and periods, so that
-  // "felix" finds "Félix" and "oconnor" or "o'connor" finds "O’Connor"
+  // lowercase, drop accents, unify apostrophes and periods, and treat any run
+  // of spaces (including non-breaking ones) as one space, so that "felix"
+  // finds "Félix", "oconnor" finds "O’Connor" and "Erik C. Andersen" finds
+  // "Erik  C. Andersen"
   const fold = (text) =>
     text
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
       .replace(/[\u2018\u2019'`.]/g, "")
+      .replace(/\s+/g, " ")
       .toLowerCase();
 
   // normalize tag string for comparison
