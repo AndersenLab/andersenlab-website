@@ -3,7 +3,7 @@ name: Mike Sauria
 sort_name: sauria mike
 image: images/team/MikeSauria.jpg
 role: staff
-description: Research Associate Professor
+description: Associate Research Scientist
 aliases:
 - MEG Sauria
 - Michael E G Sauria

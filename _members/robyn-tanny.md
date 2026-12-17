@@ -3,7 +3,7 @@ name: Robyn Tanny
 sort_name: tanny robyn
 image: images/team/RobynTanny.jpg
 role: staff
-description: Research Associate Professor
+description: Associate Research Scientist
 aliases:
 - RE Tanny
 links: {}
