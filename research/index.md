@@ -27,7 +27,7 @@ In our anthelmintic resistance work, we find the genes and mechanisms behind ben
 ## Current projects
 
 - **Drug resistance mechanisms:** discovering new benzimidazole and ivermectin resistance mechanisms, and combining *Bacillus thuringiensis* crystal proteins with small-molecule anthelmintics to combat resistance.
-- **Parasite genetics and genomics:** building tools to find drug resistance loci in parasitic roundworms, including the ascarid *Heterakis spumosa* as a new parasite model.
+- **Parasite genetics and genomics:** building tools to find drug resistance loci in parasitic roundworms.
 - **Microtubule structure and function:** cryo-EM structures of microtubules from *C. elegans* and parasitic nematodes, with in vitro polymerization assays using TIRF microscopy.
 - **Genomes and gene-by-environment interactions:** telomere-to-telomere assemblies and pangenomes of *Caenorhabditis* species, and the roles of hyper-divergent regions in gene-by-environment interactions.
 - **Natural variation in complex traits:** the genetic basis of differences in behavior and in telomere length across wild strains.

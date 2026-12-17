@@ -48,30 +48,12 @@ redirect_from:
   </div>
 
   <div class="funding-card">
-    <div class="funding-logo">
-      <img src="{{ 'images/funding/moore.png' | relative_url }}" alt="Gordon and Betty Moore Foundation">
-    </div>
-    <ul>
-      <li>Gordon and Betty Moore Foundation Award</li>
-    </ul>
-  </div>
-
-  <div class="funding-card">
     <div class="funding-logo funding-logo-dark">
       <img src="{{ 'images/funding/jhu.png' | relative_url }}" alt="Johns Hopkins University">
     </div>
     <ul>
       <li>Life Sciences Research Initiative High-Impact Individual Award: Discovering the genetic basis of ivermectin resistance</li>
       <li>Discovery Award: Enabling parasitic roundworm genetics and genomics for discovery of drug resistance loci (with the Timp and Carlton labs)</li>
-    </ul>
-  </div>
-
-  <div class="funding-card">
-    <div class="funding-logo funding-text-logo">
-      <span class="funding-org">Boehringer Ingelheim</span>
-    </div>
-    <ul>
-      <li>Research support: <i>Heterakis spumosa</i>, a novel ascarid parasite model</li>
     </ul>
   </div>
 
