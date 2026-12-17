@@ -109,6 +109,20 @@ for a in range(0, len(sources)):
             sources[b] = {}
 sources = [entry for entry in sources if entry]
 
+# drop entries with no id (e.g. ORCID works that only have a Scopus link) whose
+# title matches an entry that does have an id, so a paper listed in sources.yaml
+# by its doi replaces the bare ORCID record instead of showing up twice
+def _title_key(entry):
+    title = str(get_safe(entry, "title", "") or "").lower()
+    return "".join(ch for ch in title if ch.isalnum())
+
+_id_titles = {_title_key(entry) for entry in sources if get_safe(entry, "id", "")}
+sources = [
+    entry
+    for entry in sources
+    if get_safe(entry, "id", "") or _title_key(entry) not in _id_titles
+]
+
 
 log(f"{len(sources)} total source(s) to cite")
 

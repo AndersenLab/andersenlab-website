@@ -8,8 +8,21 @@
   {% assign citation = include %}
 {% endif %}
 
+{% comment %}
+  papers list Erik's name in several ways (Erik C. Andersen, Erik Andersen,
+  E.C. Andersen), so add every form to the search text, so that a search
+  for any form of his name finds all of his papers
+{% endcomment %}
+{% assign erik_alias = "" %}
+{% for author in citation.authors %}
+  {% assign author_key = author | remove: "." | remove: " " | remove: " " | downcase %}
+  {% if author_key == "erikcandersen" or author_key == "erikandersen" or author_key == "ecandersen" or author_key == "andersenec" %}
+    {% assign erik_alias = ", Erik C. Andersen, Erik Andersen, E.C. Andersen, EC Andersen, Andersen EC, Andersen E, Andersen, Erik C., Andersen, Erik" %}
+  {% endif %}
+{% endfor %}
+
 <div class="citation-container">
-  <div class="citation" data-search="{{ citation.authors | join: ', ' | xml_escape }}">
+  <div class="citation" data-search="{{ citation.authors | join: ', ' | append: erik_alias | xml_escape }}">
     {% if include.style == "rich" %}
       {% assign citation_pub = citation.publisher | default: "" | downcase %}
       {% if citation_pub contains "rxiv" %}
