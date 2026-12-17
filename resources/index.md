@@ -66,14 +66,6 @@ For field sampling we use two Fulcrum apps: [Nematode Field Sampling](http://www
 
 Genome sequences and variant calls for wild strains are released through [CaeNDR](https://caendr.org/). Data for each paper are with the paper on its journal site, or in the lab's [GitHub](https://github.com/AndersenLab).
 
-Data files from a few older papers:
-
-- [Andersen et al. 2012, Nature Genetics](https://doi.org/10.1038/ng.1050): [RAD-seq SNP calls](https://github.com/AndersenLab/Rad-Seq/raw/master/data/41188.SNP.WS210.txt), [supplementary methods](https://github.com/AndersenLab/Rad-Seq/raw/master/supporting%20materials/FullMethods.pdf)
-- [Andersen et al. 2015, G3](https://doi.org/10.1534/g3.115.017178): RIAIL genotypes and phenotypes in the journal supplement
-- [Cook et al. 2016, Genetics](https://doi.org/10.1534/genetics.116.191148): [imputed variants](https://storage.googleapis.com/andersenlab.org/publications/2016Cooketal/WI.20160408.impute.vcf.gz), [annotated variants](https://storage.googleapis.com/andersenlab.org/publications/20160408/WI.20160408.snpeff.vcf.gz)
-- [Evans et al. 2016, G3](https://doi.org/10.1534/g3.116.035162): [supplementary figures](https://storage.googleapis.com/andersenlab.org/publications/2016EvansG3/Supp_Figures.zip)
-- [Laricchia et al. 2017, Molecular Biology and Evolution](https://doi.org/10.1093/molbev/msx155): supplement on the journal site
-
 {% include section.html %}
 
 ## Collect nematodes as a citizen scientist {#collect}
