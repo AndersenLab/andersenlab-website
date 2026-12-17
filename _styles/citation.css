@@ -93,5 +93,35 @@
     height: 180px;
   }
 }
+.lab-postdoc {
+  font-weight: var(--bold);
+  color: inherit;
+}
+
+.lab-grad {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.lab-key {
+  margin: 10px auto;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.lab-key-sep {
+  margin: 0 8px;
+}
+
+@media (max-width: 600px) {
+  .lab-key-sep {
+    display: block;
+    height: 0;
+    overflow: hidden;
+  }
+}
 
 /*# sourceMappingURL=citation.css.map */
