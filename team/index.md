@@ -21,9 +21,7 @@ nav:
 
 <div class="pi-block">
 {% include portrait.html lookup="erik-andersen" %}
-<div class="pi-text" markdown="1">
-Erik Andersen leads the lab's work on natural genetic variation in *Caenorhabditis* nematodes, from quantitative genetics and genome evolution to anthelmintic resistance.
-
+<div class="pi-buttons">
 {% include button.html link="team/erik-andersen/" text="Full bio" icon="fa-solid fa-arrow-right" flip=true %}
 {% include button.html link="https://github.com/AndersenLab/cv/blob/master/Andersen_CV.pdf?raw=true" text="CV" icon="fa-solid fa-file-lines" %}
 </div>

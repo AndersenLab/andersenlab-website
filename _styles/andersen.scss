@@ -35,6 +35,17 @@
   flex: 1 1 360px;
 }
 
+.pi-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pi-buttons .button {
+  min-width: 180px;
+  margin: 0;
+}
+
 .member-profile {
   display: flex;
   gap: 40px;
@@ -713,6 +724,17 @@ h2[id] {
 
   .pi-block .pi-text {
     flex-basis: 100%;
+  }
+
+  .pi-buttons {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-basis: 100%;
+  }
+
+  .pi-buttons .button {
+    min-width: 140px;
   }
 
   .member-profile {
