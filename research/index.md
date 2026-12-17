@@ -11,11 +11,9 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
-We use natural variation in *Caenorhabditis* nematodes to find the genes and molecular mechanisms that make individuals differ.
-
 {% include section.html %}
 
-Our lab works at the intersection of evolutionary, quantitative, and molecular genetics, parasitology, and drug resistance. We collect wild nematodes, build high-quality genomes, measure how strains differ in traits and drug responses, map those differences to genes and variants, and validate the causes. Through CaeNDR, the *Caenorhabditis* Natural Diversity Resource, we share wild strains, genomes, and mapping tools with the research community.
+We use natural variation in *Caenorhabditis* nematodes to find the genes and molecular mechanisms that make individuals differ. Our work sits at the intersection of evolutionary, quantitative, and molecular genetics, parasitology, and drug resistance. We collect wild nematodes, build high-quality genomes, measure how strains differ in traits and drug responses, map those differences to genes and variants, and validate the causes. Through CaeNDR, the *Caenorhabditis* Natural Diversity Resource, we share wild strains, genomes, and mapping tools with the research community.
 
 In our anthelmintic resistance work, we find the genes and mechanisms behind benzimidazole and ivermectin resistance in *Caenorhabditis* species, then carry those findings into parasitic roundworms, where we are building the genetic and genomic tools needed to find resistance loci directly.
 
