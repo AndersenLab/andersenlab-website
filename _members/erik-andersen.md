@@ -50,6 +50,7 @@ Erik has been named a Pew Scholar in the Biomedical Sciences, an American Cancer
 
 - Johns Hopkins Life Sciences Research Initiative High-Impact Individual Award, 2026
 - Johns Hopkins Discovery Award, 2026
+- Fulbright Global Scholar (Chile, New Zealand, and Taiwan), 2022–2024, declined
 - Distinguished Teaching Award, Weinberg College of Arts and Sciences, Northwestern University, 2021
 - Human Frontier Science Program Research Grant, 2019–2022
 - National Science Foundation CAREER Award, 2018–2023
