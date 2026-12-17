@@ -52,6 +52,6 @@ Erik Andersen leads the lab's work on natural genetic variation in *Caenorhabdit
 
 ## Alumni
 
-More than 45 people have trained in the lab and gone on to faculty positions, industry, medicine and more.
+More than 45 people have trained in the lab and gone on to faculty positions, industry, medicine, and more.
 
 {% include button.html link="team/alumni/" text="Meet our alumni" icon="fa-solid fa-arrow-right" flip=true %}

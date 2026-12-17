@@ -1,9 +1,5 @@
 ---
 title: Publications by project
-nav:
-  parent: /publications/
-  order: 2
-  title: By project
 ---
 
 # {% include icon.html icon="fa-solid fa-layer-group" %}Publications by project

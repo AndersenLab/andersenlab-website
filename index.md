@@ -17,9 +17,7 @@
 
 ## Our research
 
-We use natural variation in *Caenorhabditis* nematodes to find the genes and molecular mechanisms that make individuals differ, including how parasitic worms resist the drugs used to treat them.
-
-<p class="placeholder-note">Erik's research blurb goes here.</p>
+We use nematode natural variation to find the genes and molecular mechanisms that underlie individual differences, including how parasites resist the drugs used to treat them.
 
 <div class="home-buttons">
   <a class="home-button primary" href="{{ 'research/' | relative_url }}">Learn more</a>

@@ -24,21 +24,9 @@ Bascom UTL 383
 3400 N. Charles St.  
 Baltimore, MD 21218
 
-{%
-  include button.html
-  type="address"
-  text="Map"
-  tooltip="Bascom UTL on Google Maps"
-  link="https://www.google.com/maps/search/?api=1&query=Undergraduate+Teaching+Laboratories+Johns+Hopkins+University+Baltimore"
-%}
-
 ### Parking
 
 Visitor parking is in the San Martin Garage.
-
-### Joining the lab
-
-If you are interested in joining us, see [Join the lab]({{ 'join' | relative_url }}).
 
 {% endcapture %}
 
@@ -67,5 +55,3 @@ If you are interested in joining us, see [Join the lab]({{ 'join' | relative_url
     allowfullscreen
   ></iframe>
 </div>
-
-<p class="placeholder-note">An email address and phone number for the lab go here once Erik picks which ones to list.</p>

@@ -7,8 +7,6 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-people-arrows" %}Collaborations
 
-Papers we contributed to with colleagues in other labs, where another group led the work.
-
 {% include section.html %}
 
 {% include search-box.html %}

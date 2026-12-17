@@ -15,7 +15,6 @@ nav:
 
 <div class="pub-links">
   <a href="{{ 'publications/key/' | relative_url }}">10 key publications</a>
-  <a href="{{ 'publications/projects/' | relative_url }}">By project</a>
   <a href="{{ 'publications/collaborations/' | relative_url }}">Collaborations</a>
 </div>
 
