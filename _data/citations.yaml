@@ -1241,7 +1241,7 @@
   file: sources.yaml
   image: images/papers/thumb_2022BarlowCommBio.png
 - id: doi:10.3791/63486
-  title: A Highly Scalable Approach to Perform Ecological Surveys of Selfing &lt;em&gt;Caenorhabditis&lt;/em&gt;
+  title: A Highly Scalable Approach to Perform Ecological Surveys of Selfing <i>Caenorhabditis</i>
     Nematodes
   authors:
   - Timothy A. Crombie
@@ -1499,7 +1499,7 @@
   file: sources.yaml
   image: images/papers/thumb_2021AnalChemGoncalo.png
 - id: doi:10.3791/61453
-  title: Culture and Assay of Large-Scale Mixed-Stage &lt;em&gt;Caenorhabditis elegans&lt;/em&gt;
+  title: Culture and Assay of Large-Scale Mixed-Stage <i>Caenorhabditis elegans</i>
     Populations
   authors:
   - Amanda  O. Shaver
