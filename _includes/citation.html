@@ -9,20 +9,24 @@
 {% endif %}
 
 {% comment %}
-  papers list Erik's name in several ways (Erik C. Andersen, Erik Andersen,
-  E.C. Andersen), so add every form to the search text, so that a search
-  for any form of his name finds all of his papers
+  clean up each author name (non-breaking and double spaces become one space),
+  and write Erik's name the same way on every paper, whichever way the
+  publisher's record spells it (Erik Andersen, Erik C Andersen, E.C. Andersen)
 {% endcomment %}
+{% assign author_list = "" | split: "" %}
 {% assign erik_alias = "" %}
 {% for author in citation.authors %}
-  {% assign author_key = author | remove: "." | remove: " " | remove: " " | downcase %}
+  {% assign author_clean = author | replace: " ", " " | split: " " | join: " " %}
+  {% assign author_key = author_clean | remove: "." | remove: " " | downcase %}
   {% if author_key == "erikcandersen" or author_key == "erikandersen" or author_key == "ecandersen" or author_key == "andersenec" %}
-    {% assign erik_alias = ", Erik C. Andersen, Erik Andersen, E.C. Andersen, EC Andersen, Andersen EC, Andersen E, Andersen, Erik C., Andersen, Erik" %}
+    {% assign author_clean = "Erik C. Andersen" %}
+    {% assign erik_alias = ", Erik Andersen, E.C. Andersen, EC Andersen, Andersen EC, Andersen E, Andersen, Erik C., Andersen, Erik" %}
   {% endif %}
+  {% assign author_list = author_list | push: author_clean %}
 {% endfor %}
 
 <div class="citation-container">
-  <div class="citation" data-search="{{ citation.authors | join: ', ' | append: erik_alias | xml_escape }}">
+  <div class="citation" data-search="{{ author_list | join: ', ' | append: erik_alias | xml_escape }}">
     {% if include.style == "rich" %}
       {% assign citation_pub = citation.publisher | default: "" | downcase %}
       {% if citation_pub contains "rxiv" %}
@@ -55,18 +59,9 @@
         {{ citation.title | default: "[no title info]" }}
       </a>
 
-      <div
-        class="citation-authors"
-        {% if citation.authors.size > 10 %}
-          data-tooltip="{{ citation.authors | join: ", " | xml_escape }}"
-        {% endif %}
-        tabindex="0"
-      >
+      <div class="citation-authors">
         {{
-          citation.authors
-          | join: ","
-          | split: ","
-          | array_carve: 5
+          author_list
           | join: ", "
           | markdownify
           | remove: "<p>" | remove: "</p>"
