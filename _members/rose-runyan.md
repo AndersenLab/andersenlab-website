@@ -7,6 +7,7 @@ description: Graduate Student
 aliases: []
 links: {}
 years: 2026 – now
+cv: files/cv/Runyan_CV_2026-12.pdf
 training:
 - BS, Biology, Wilson College, 2023
 # training: one line per degree or position, e.g. "PhD, Biology, University X, 2020"

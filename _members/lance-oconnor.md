@@ -8,6 +8,7 @@ aliases:
 - LM O'Connor
 links: {}
 years: 2024 – now
+cv: files/cv/OConnor_CV_2026-12.pdf
 training:
 - BS, Cellular and Organismal Physiology, University of Minnesota Twin Cities, 2023
 # training: one line per degree or position, e.g. "PhD, Biology, University X, 2020"
