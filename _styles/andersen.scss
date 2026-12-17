@@ -589,6 +589,17 @@ h2[id] {
 
 // Phones and narrow windows
 @media (max-width: 640px) {
+  // Justified text leaves wide gaps on a narrow screen
+  p,
+  ul,
+  ol {
+    text-align: left;
+  }
+
+  .home-hero-tagline {
+    text-align: center;
+  }
+
   .home-hero {
     min-height: 280px;
     padding: 40px 16px;
@@ -689,6 +700,7 @@ h2[id] {
     grid-column: 1 / -1;
     padding: 2px 0;
     border: none;
+    text-align: left;
   }
 
   .alumni-table td:nth-child(1) {
