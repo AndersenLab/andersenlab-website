@@ -560,7 +560,8 @@ h2[id] {
 @media (max-width: 640px) {
   p,
   ul,
-  ol {
+  ol,
+  li {
     text-align: left;
   }
   .home-hero-tagline {
