@@ -1,0 +1,13 @@
+{% comment %}
+One resource per row: image on the left, title and description on the right.
+Use size="large" for a logo that should show whole and bigger (CaeNDR).
+{% endcomment %}
+<div class="resource-row" data-size="{{ include.size | default: 'small' }}">
+  <a class="resource-row-image" href="{{ include.link | relative_url | uri_escape }}" aria-label="{{ include.title | regex_strip }}">
+    <img src="{{ include.image | relative_url | uri_escape }}" alt="{{ include.title | regex_strip }}" loading="lazy">
+  </a>
+  <div class="resource-row-text">
+    <a class="resource-row-title" href="{{ include.link | relative_url | uri_escape }}">{{ include.title }}</a>
+    <span>{{ include.description | markdownify | remove: "<p>" | remove: "</p>" }}</span>
+  </div>
+</div>

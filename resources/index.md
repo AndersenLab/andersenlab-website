@@ -28,11 +28,11 @@ Strains, protocols, software, and data from the lab, free for the community to u
 
 ## Strains and reagents {#strains}
 
-{% include card.html image="images/resources/caendr.png" link="https://caendr.org/" title="CaeNDR" subtitle="Wild Caenorhabditis strains, whole-genome data, and genetic mapping tools for C. elegans, C. briggsae, and C. tropicalis" %}
-{% include card.html image="images/resources/riails-n2-cb4856.png" link="https://doi.org/10.1371/journal.pgen.1000419" title="N2 x CB4856 RIAILs (QX1 to QX239)" subtitle="From Rockman et al. Contact Erik with a short description of your assay. We usually send 20 RIAILs, the N2 and CB4856 parents, and npr-1 near-isogenic lines." %}
-{% include card.html image="images/resources/riails-qx1430-cb4856.jpg" link="https://doi.org/10.1534/g3.115.017178" title="QX1430 x CB4856 RIAILs (QX240 to QX598)" subtitle="From Andersen et al. 2015. Contact Erik with a short description of your assay. We usually send 20 RIAILs and the QX1430 and CB4856 parents." %}
-{% include card.html image="images/resources/nils.png" link="https://andersenlab.org/NILs/" title="Near-isogenic lines" subtitle="Search our NILs by genomic interval. Available on request." %}
-{% include card.html image="images/resources/fosmids.png" link="https://andersenlab.org/fosmid/" title="Fosmids" subtitle="Search N2 and CB4856 fosmids by genomic interval. Available on request." %}
+{% include resource-row.html size="large" image="images/resources/caendr.png" link="https://caendr.org/" title="CaeNDR" description="The *Caenorhabditis* Natural Diversity Resource: wild strains, whole-genome data, and genetic mapping tools for *C. elegans*, *C. briggsae*, and *C. tropicalis*." %}
+{% include resource-row.html image="images/resources/riails-n2-cb4856.png" link="https://doi.org/10.1371/journal.pgen.1000419" title="N2 x CB4856 RIAILs (QX1 to QX239)" description="From Rockman et al. Contact Erik with a short description of your assay. We usually send 20 RIAILs, the N2 and CB4856 parents, and *npr-1* near-isogenic lines." %}
+{% include resource-row.html image="images/resources/riails-qx1430-cb4856.jpg" link="https://doi.org/10.1534/g3.115.017178" title="QX1430 x CB4856 RIAILs (QX240 to QX598)" description="From Andersen et al. 2015. Contact Erik with a short description of your assay. We usually send 20 RIAILs and the QX1430 and CB4856 parents." %}
+{% include resource-row.html image="images/resources/nils.png" link="https://andersenlab.org/NILs/" title="Near-isogenic lines" description="Search our NILs by genomic interval. Available on request." %}
+{% include resource-row.html image="images/resources/fosmids.png" link="https://andersenlab.org/fosmid/" title="Fosmids" description="Search N2 and CB4856 fosmids by genomic interval. Available on request." %}
 
 {% include button.html link="contact/" text="Request strains" icon="fa-solid fa-envelope" %}
 
@@ -40,7 +40,7 @@ Strains, protocols, software, and data from the lab, free for the community to u
 
 ## Protocols {#protocols}
 
-Our newest protocols are on protocols.io and appear here automatically. Older lab protocols are PDFs on the [Protocols page]({{ 'research/protocols/' | relative_url }}).
+Protocols.io published protocols are below. Other lab protocols are on the [Protocols page]({{ 'research/protocols/' | relative_url }}).
 
 {% include list.html data="citations" component="citation" style="rich" filter="id.to_s.include?('protocols.io')" %}
 

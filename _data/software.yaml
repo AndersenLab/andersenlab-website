@@ -1,11 +1,14 @@
 # Lab software shown on the Resources page.
 # To add a tool, copy an entry and change the name, link, and blurb.
 - name: NemaScan
-  link: https://github.com/AndersenLab/NemaScan
-  blurb: Genome-wide association mapping and simulations for Caenorhabditis, built around GCTA. CaeNDR runs its GWAS with it.
+  link: https://github.com/AndersenLab/nemascan-nf
+  blurb: Nextflow pipeline for genome-wide association mapping in Caenorhabditis, with fine-mapping, eQTL mediation, and an interactive report for each trait.
 - name: easyXpress
   link: https://github.com/AndersenLab/easyXpress
-  blurb: R package to process and plot high-throughput imaging data from the Molecular Devices ImageXpress.
+  blurb: R package (version 2) to read, check, and plot nematode size and shape data measured from high-throughput images with CellProfiler.
+- name: NemaSize
+  link: https://github.com/AndersenLab/NemaSize
+  blurb: AI-aided pipeline that measures nematode length and width from well images, across complex body postures (Li et al. 2026, PLOS Computational Biology).
 - name: easyFulcrum
   link: https://github.com/AndersenLab/easyfulcrum
   blurb: R package to read, check, and plot wild nematode sampling data collected with Fulcrum.
@@ -14,7 +17,7 @@
   blurb: Command-line tools for VCF files, including genotype summaries, filtering, primer design, Tajima's D, and phylogenies.
 - name: linkagemapping
   link: https://github.com/AndersenLab/linkagemapping
-  blurb: R package with the data and functions to map traits in the N2 x CB4856 RIAILs (Andersen et al. 2015, G3).
+  blurb: R package with the data and functions to map traits in lab RIAILs and RILs, including N2 x CB4856, N2 x LSJ2, N2 x CX11314, CB4856 x ECA36, and C. briggsae AF16 x HK104.
 - name: easysorter
   link: https://github.com/AndersenLab/easysorter
   blurb: R package for worm phenotypes from the COPAS BIOSORT, including stage calls and control regression.
