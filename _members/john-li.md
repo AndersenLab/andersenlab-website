@@ -9,6 +9,7 @@ aliases:
 - Zihao John Li
 links: {}
 years: 2026 – now
+cv: files/cv/Li_CV_2026-12.pdf
 training:
   - "PhD, Bioengineering, University of Pennsylvania, 2023"
   - "BS, Biomedical Engineering, The Hong Kong Polytechnic University, 2019"
