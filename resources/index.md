@@ -82,4 +82,3 @@ We are always looking for new wild *Caenorhabditis* strains from around the worl
 
 Step-by-step instructions are in our [protocol for collecting nematodes from the wild]({{ '/Protocols/20151206_WormCollectingProtocol.pdf' | relative_url }}).
 
-<p class="placeholder-note">Shipping permits: the current site links two older APHIS permits. Send the current ones if you want them posted here.</p>
