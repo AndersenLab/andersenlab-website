@@ -23,6 +23,10 @@ layout: default
         {% assign value = link[1] %}
         {% include button.html type=key link=value style="bare" %}
       {% endfor %}
+      {% if page.email_button %}
+        {% capture mailto %}mailto:{{ page.email_button.address }}{% endcapture %}
+        {% include button.html link=mailto text=page.email_button.text icon="fa-solid fa-envelope" %}
+      {% endif %}
       {% if page.cv %}
         {% include button.html link=page.cv text="CV" icon="fa-solid fa-file-lines" style="bare" %}
       {% endif %}

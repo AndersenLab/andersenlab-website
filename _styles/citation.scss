@@ -101,3 +101,36 @@ $wrap: 800px;
     height: $thumb-size;
   }
 }
+
+// Andersen Lab members in author lists: postdocs bold, graduate students
+// underlined. Both keep the text color so they never look like links.
+.lab-postdoc {
+  font-weight: var(--bold);
+  color: inherit;
+}
+
+.lab-grad {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.lab-key {
+  margin: 10px auto;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.lab-key-sep {
+  margin: 0 8px;
+}
+
+@media (max-width: 600px) {
+  .lab-key-sep {
+    display: block;
+    height: 0;
+    overflow: hidden;
+  }
+}

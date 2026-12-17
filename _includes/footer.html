@@ -15,6 +15,12 @@
     </div>
   -->
 
+  {% if page.last_updated %}
+    <div class="last-updated">
+      Last updated {{ page.last_updated | date: "%B %-d, %Y" }}
+    </div>
+  {% endif %}
+
   <div>
     {% for link in site.links %}
       {% assign key = link[0] %}

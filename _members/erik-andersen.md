@@ -18,6 +18,9 @@ links:
   github: AndersenLab
 years: ''
 cv: https://github.com/AndersenLab/cv/blob/master/Andersen_CV.pdf?raw=true
+email_button:
+  text: Email Erik
+  address: erik.andersen@gmail.com
 training:
 - PhD, Biology, Massachusetts Institute of Technology, 2008
 - BS, Biological Sciences, with departmental honors, Stanford University, 2000
@@ -26,11 +29,13 @@ training:
 
 ## Biography
 
-Erik Andersen is a Professor and Vice Chair of the Department of Biology at Johns Hopkins University. The lab's research spans evolutionary genetics, quantitative genetics, molecular genetics, parasitology, and drug resistance.
+Erik Andersen is a Professor and Vice Chair of the Department of Biology at Johns Hopkins University. He is a geneticist with extensive experience in molecular, quantitative, and population genetics and genomics, and the lab's research spans evolutionary genetics, quantitative genetics, molecular genetics, parasitology, and drug resistance.
 
-Erik earned a BS in Biological Sciences with departmental honors from Stanford University, studying *Drosophila* heart-tube formation with Matthew Scott. Erik then earned a PhD in Biology at MIT with H. Robert Horvitz, with a dissertation on how the synthetic Multivulva genes and their suppressors regulate opposing cell fates through chromatin remodeling, and trained as a postdoctoral fellow with Leonid Kruglyak at Princeton University.
+Erik earned a BS in Biological Sciences with departmental honors from Stanford University, where he studied *Drosophila* heart-tube formation with Matthew Scott and received the Firestone Medal for Excellence in Undergraduate Research. He earned a PhD in Biology at MIT as an Anna Fuller Cancer Research Fellow, studying the developmental genetics of chromatin remodeling in *Caenorhabditis elegans* with H. Robert Horvitz. His dissertation showed how the synthetic Multivulva genes and their suppressors regulate opposing cell fates. His interests then shifted to quantitative genetics and genomics as an NIH NRSA postdoctoral fellow and a Howard Hughes Medical Institute fellow with Leonid Kruglyak at Princeton University.
 
-Erik started the lab at Northwestern University in 2013 and moved it to Johns Hopkins in 2023.
+Erik started the lab at Northwestern University in 2013, in the Departments of Molecular Biosciences and of Cell and Developmental Biology, and moved it to Johns Hopkins in 2023 to further pursue genetics and genomics in *Caenorhabditis* and other nematode species. The lab asks a central question in evolutionary genetics: what are the genes and molecular mechanisms that underlie phenotypic differences? Nematodes make possible large-scale genetics and genomics studies that other animal systems can't, and the lab has built species-wide collections of wild strains for several nematode species to answer questions of evolutionary relevance, from drug resistance to niche preferences in nature. Over the years, Erik and the lab have contributed discoveries from genetic, genomic, physiological, systems, and ecological perspectives.
+
+Erik has been named a Pew Scholar in the Biomedical Sciences, an American Cancer Society Research Scholar, and a March of Dimes Basil O'Connor Research Scholar, and he has received a National Science Foundation CAREER Award and a Human Frontier Science Program Research Grant.
 
 ## Positions
 

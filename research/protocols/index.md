@@ -29,4 +29,6 @@ redirect_from:
 
 ## On protocols.io
 
+{% include lab-key.html %}
+
 {% include list.html data="citations" component="citation" style="rich" filter="id.to_s.include?('protocols.io')" %}

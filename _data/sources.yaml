@@ -157,6 +157,12 @@
   image: images/papers/thumb_2021HartmanToxin.png
 - id: doi:10.1016/j.ijpddr.2021.04.001
   image: images/papers/thumb_2021WitIJPDDR.png
+  # the publisher's record leaves out Steffen Hahnel; author list from Erik's CV
+  authors:
+    - Janneke Wit
+    - Steffen R. Hahnel
+    - Briana C. Rodriguez
+    - Erik C. Andersen
 - id: doi:10.7554/elife.62587
   image: images/papers/thumb_2021Nobleelife.png
 - id: doi:10.1016/j.pt.2020.11.008

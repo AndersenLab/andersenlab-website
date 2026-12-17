@@ -59,14 +59,23 @@
         {{ citation.title | default: "[no title info]" }}
       </a>
 
+      {% comment %}
+        lab postdocs in bold, lab graduate students underlined
+        (see _plugins/andersen.rb and the key on each publications page)
+      {% endcomment %}
+      {% assign marked_list = "" | split: "" %}
+      {% for author in author_list %}
+        {% assign mark = author | lab_mark: citation.date %}
+        {% assign safe = author | xml_escape %}
+        {% if mark == "postdoc" %}
+          {% capture safe %}<strong class="lab-postdoc">{{ safe }}</strong>{% endcapture %}
+        {% elsif mark == "grad" %}
+          {% capture safe %}<span class="lab-grad">{{ safe }}</span>{% endcapture %}
+        {% endif %}
+        {% assign marked_list = marked_list | push: safe %}
+      {% endfor %}
       <div class="citation-authors">
-        {{
-          author_list
-          | join: ", "
-          | markdownify
-          | remove: "<p>" | remove: "</p>"
-          | default: "[no author info]"
-        }}
+        {{ marked_list | join: ", " | default: "[no author info]" }}
       </div>
 
       <div class="citation-details">

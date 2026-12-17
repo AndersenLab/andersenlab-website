@@ -1,0 +1,6 @@
+# Names that the alumni list and team pages don't cover, for the bold and
+# underline marks on the publications pages. mark is postdoc (bold) or grad
+# (underline); from is the first year to mark (leave out to mark every paper).
+- name: Maya K. Mastronardo
+  mark: grad
+  from: 2025   # marked as an Andersen Lab graduate student in Erik's CV from 2025

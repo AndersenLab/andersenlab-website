@@ -11,6 +11,8 @@ nav:
 
 {% include search-box.html %}
 
+{% include lab-key.html %}
+
 {% include search-info.html %}
 
 {% include list.html data="citations" component="citation" style="rich" filter="!id.to_s.include?('protocols.io') && authors.is_a?(Array) && !authors.last.to_s.include?('Andersen')" %}

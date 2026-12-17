@@ -10,6 +10,8 @@ Our papers sorted by research project. A paper can appear under more than one pr
 
 {% include search-box.html %}
 
+{% include lab-key.html %}
+
 {% include search-info.html %}
 
 {% for project in site.data.projects %}

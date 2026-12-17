@@ -21,6 +21,8 @@ We sample wild nematodes around the world, with a focus on the Hawaiian Islands,
 Papers from our publication list whose titles match this theme. The list updates on its own as new papers appear.
 
 {% assign project = site.data.projects | where: "slug", "wild-sampling" | first %}
+{% include lab-key.html %}
+
 {% include list.html data="citations" component="citation" style="rich" filter=project.filter %}
 
 {% include button.html link="research" text="Back to research" icon="fa-solid fa-arrow-left" style="bare" %}
