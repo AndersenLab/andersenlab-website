@@ -9,6 +9,7 @@ aliases:
 - Maya Mastronardo
 links: {}
 years: 2024 – now
+cv: files/cv/Jones_CV_2026-12.pdf
 training:
 - BS, Molecular Biology, Biochemistry, and Bioinformatics, Towson University, 2021
 # training: one line per degree or position, e.g. "PhD, Biology, University X, 2020"
