@@ -592,7 +592,8 @@ h2[id] {
   // Justified text leaves wide gaps on a narrow screen
   p,
   ul,
-  ol {
+  ol,
+  li {
     text-align: left;
   }
 

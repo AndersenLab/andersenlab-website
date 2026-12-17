@@ -2,7 +2,7 @@
 title: Resources
 nav:
   order: 4
-  tooltip: Strains, protocols, software and data
+  tooltip: Strains, protocols, software, and data
 redirect_from:
   - /Research/Reagents/
   - /Tools/Software/
@@ -14,7 +14,7 @@ redirect_from:
 
 # {% include icon.html icon="fa-solid fa-toolbox" %}Resources
 
-Strains, protocols, software and data from the lab, free for the community to use.
+Strains, protocols, software, and data from the lab, free for the community to use.
 
 {% include section.html %}
 
@@ -28,8 +28,8 @@ Strains, protocols, software and data from the lab, free for the community to us
 
 ## Strains and reagents {#strains}
 
-{% include card.html image="images/resources/caendr.png" link="https://caendr.org/" title="CaeNDR" subtitle="Wild Caenorhabditis strains, whole-genome data and genetic mapping tools for C. elegans, C. briggsae and C. tropicalis" %}
-{% include card.html image="images/resources/riails-n2-cb4856.png" link="https://doi.org/10.1371/journal.pgen.1000419" title="N2 x CB4856 RIAILs (QX1 to QX239)" subtitle="From Rockman et al. Contact Erik with a short description of your assay. We usually send 20 RIAILs, the N2 and CB4856 parents and npr-1 near-isogenic lines." %}
+{% include card.html image="images/resources/caendr.png" link="https://caendr.org/" title="CaeNDR" subtitle="Wild Caenorhabditis strains, whole-genome data, and genetic mapping tools for C. elegans, C. briggsae, and C. tropicalis" %}
+{% include card.html image="images/resources/riails-n2-cb4856.png" link="https://doi.org/10.1371/journal.pgen.1000419" title="N2 x CB4856 RIAILs (QX1 to QX239)" subtitle="From Rockman et al. Contact Erik with a short description of your assay. We usually send 20 RIAILs, the N2 and CB4856 parents, and npr-1 near-isogenic lines." %}
 {% include card.html image="images/resources/riails-qx1430-cb4856.jpg" link="https://doi.org/10.1534/g3.115.017178" title="QX1430 x CB4856 RIAILs (QX240 to QX598)" subtitle="From Andersen et al. 2015. Contact Erik with a short description of your assay. We usually send 20 RIAILs and the QX1430 and CB4856 parents." %}
 {% include card.html image="images/resources/nils.png" link="https://andersenlab.org/NILs/" title="Near-isogenic lines" subtitle="Search our NILs by genomic interval. Available on request." %}
 {% include card.html image="images/resources/fosmids.png" link="https://andersenlab.org/fosmid/" title="Fosmids" subtitle="Search N2 and CB4856 fosmids by genomic interval. Available on request." %}
@@ -82,7 +82,7 @@ Data files from a few older papers:
 
 We are always looking for new wild *Caenorhabditis* strains from around the world. If you'd like to help, [contact us]({{ 'contact/' | relative_url }}) and we will send you everything you need. Mail the plates back, and we'll tell you what species you found.
 
-1. Collect rotting fruits, flowers, seeds, nuts, bark or other plant material.
+1. Collect rotting fruits, flowers, seeds, nuts, bark, or other plant material.
 2. Put the samples on the agar plates we send.
 3. Wait a couple of days.
 4. Seal the plates with the parafilm provided.
