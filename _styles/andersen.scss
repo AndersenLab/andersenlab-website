@@ -590,14 +590,15 @@ h2[id] {
 // Phones and narrow windows
 @media (max-width: 640px) {
   // Justified text leaves wide gaps on a narrow screen
-  p,
-  ul,
-  ol,
-  li {
+  // (this file loads before paragraph and list styles, so the body prefix is needed)
+  body p,
+  body ul,
+  body ol,
+  body li {
     text-align: left;
   }
 
-  .home-hero-tagline {
+  body .home-hero-tagline {
     text-align: center;
   }
 
