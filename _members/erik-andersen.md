@@ -18,20 +18,49 @@ links:
   github: AndersenLab
 years: ''
 cv: https://github.com/AndersenLab/cv/blob/master/Andersen_CV.pdf?raw=true
-training: []
-# training: one line per degree or position, e.g. "PhD, Biology, University X, 2020"
+training:
+- PhD, Biology, Massachusetts Institute of Technology, 2008
+- BS, Biological Sciences, with departmental honors, Stanford University, 2000
 # links you can add: linkedin (the part after linkedin.com/in/), orcid, github, email, website
 ---
 
 ## Biography
 
-Your bio goes here: two or three paragraphs on your path to the lab, what the lab studies, and what you enjoy outside it.
+Erik Andersen is a Professor and Vice Chair of the Department of Biology at Johns Hopkins University. The lab's research spans evolutionary genetics, quantitative genetics, molecular genetics, parasitology, and drug resistance.
+
+Erik earned a BS in Biological Sciences with departmental honors from Stanford University, studying *Drosophila* heart-tube formation with Matthew Scott. Erik then earned a PhD in Biology at MIT with H. Robert Horvitz, with a dissertation on how the synthetic Multivulva genes and their suppressors regulate opposing cell fates through chromatin remodeling, and trained as a postdoctoral fellow with Leonid Kruglyak at Princeton University.
+
+Erik started the lab at Northwestern University in 2013 and moved it to Johns Hopkins in 2023.
 
 ## Positions
 
-- Your current title, Department of Biology, Johns Hopkins University (add years)
-- Earlier positions (add)
+- Vice Chair, Department of Biology, Johns Hopkins University, 2025–present
+- Professor of Biology, Johns Hopkins University, 2023–present
+- Professor of Molecular Biosciences, and of Cell and Developmental Biology (Feinberg School of Medicine), Northwestern University, 2022–2023
+- Associate Professor of Molecular Biosciences, Northwestern University, 2019–2022, and of Cell and Developmental Biology (Feinberg School of Medicine), 2020–2022
+- Assistant Professor of Molecular Biosciences, Northwestern University, 2013–2019
+- Postdoctoral fellow with Leonid Kruglyak, Princeton University, 2008–2013
 
 ## Honors and awards
 
-- Add awards here, newest first.
+- Johns Hopkins Life Sciences Research Initiative High-Impact Individual Award, 2026
+- Johns Hopkins Discovery Award, 2026
+- Distinguished Teaching Award, Weinberg College of Arts and Sciences, Northwestern University, 2021
+- Human Frontier Science Program Research Grant, 2019–2022
+- National Science Foundation CAREER Award, 2018–2023
+- American Cancer Society Research Scholar, 2015–2019
+- March of Dimes Basil O'Connor Research Scholar, 2015–2017
+- Pew Scholar in the Biomedical Sciences, 2014–2018
+- Howard Hughes Medical Institute Postdoctoral Fellow, 2012–2013
+- National Cancer Institute Postdoctoral Fellow, 2011–2012
+- Ruth L. Kirschstein National Research Service Award, 2009–2011
+- Anna Fuller Cancer Graduate Research Fellowship, 2005–2006
+- Firestone Medal for Excellence in Undergraduate Research, Stanford University, 2000
+
+## Editorial boards
+
+- *Trends in Genetics*, 2015–present
+- *Journal of Nematology*, 2022–2024
+- *Gene*, 2020–2023
+- *BMC Genomics*, 2017–2020
+
