@@ -17,6 +17,32 @@
   plugin: sources.py
   file: sources.yaml
   image: images/papers/thumb_2026Jonathanmicropub.png
+- id: doi:10.1371/journal.pcbi.1014998
+  title: Multiscale learning and topological analysis across complex postures enable
+    robust nematode size quantification in pharmacological assays
+  authors:
+  - Zihao John Li
+  - Amanda O. Shaver
+  - Michael E. G. Sauria
+  - Jack Weinstein
+  - Maya M. Jones
+  - Nikita S. Jhaveri
+  - Katherine Stone
+  - Rachel Choo
+  - Colin Lilley
+  - Esha Sharma
+  - Rohan Shrishrimal
+  - Grayson Benson
+  - Ariel Shi
+  - Cecilia Soko
+  - Erik C. Andersen
+  publisher: PLOS Computational Biology
+  date: '2026-11-30'
+  link: https://doi.org/hcxj6p
+  orcid: 0000-0003-0229-9651
+  plugin: sources.py
+  file: sources.yaml
+  image: images/papers/thumb_2026LiPLoSCompBio.png
 - id: doi:10.64898/2026.11.17.767430
   title: "The\n                  <i>Caenorhabditis elegans</i>\n                 \
     \ pangenome elucidates hyper-divergent region gene content to reveal extensive\
@@ -74,6 +100,23 @@
   plugin: sources.py
   file: sources.yaml
   image: images/papers/thumb_2026LyubioRxiv.png
+- id: doi:10.64898/2026.11.03.764073
+  title: "Variation in the embryonic cell lineages of\n                  <i>Caenorhabditis\
+    \ elegans</i>\n                  natural populations"
+  authors:
+  - Charlotte Weymer
+  - Ryan L Johnson
+  - Jane Olivia Helou
+  - Eric J Deeds
+  - Erik C Andersen
+  - Pavak K Shah
+  publisher: openRxiv
+  date: '2026-11-05'
+  link: https://doi.org/hcw7rb
+  orcid: 0000-0003-0229-9651
+  plugin: sources.py
+  file: sources.yaml
+  image: images/papers/thumb_2026WeymerbioRxiv.png
 - id: doi:10.1093/g3journal/jkag189
   title: "Natural variation in\n                    <i>C. elegans</i>\n          \
     \          1-octanol olfactory avoidance behavior"
@@ -2508,47 +2551,6 @@
   plugin: sources.py
   file: sources.yaml
   image: images/papers/thumb_2001FurlongScience.png
-- id: doi:10.1371/journal.pcbi.1014998
-  title: Multiscale learning and topological analysis across complex postures enable
-    robust nematode size quantification in pharmacological assays
-  authors:
-  - Zihao John Li
-  - Amanda O. Shaver
-  - Michael E. G. Sauria
-  - Jack Weinstein
-  - Maya M. Jones
-  - Nikita S. Jhaveri
-  - Katherine Stone
-  - Rachel Choo
-  - Colin Lilley
-  - Esha Sharma
-  - Rohan Shrishrimal
-  - Grayson Benson
-  - Ariel Shi
-  - Cecilia Soko
-  - Erik C. Andersen
-  publisher: PLOS Computational Biology
-  date: '2026-11-30'
-  link: https://doi.org/hcxj6p
-  image: images/papers/thumb_2026LiPLoSCompBio.png
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.64898/2026.11.03.764073
-  title: "Variation in the embryonic cell lineages of\n                  <i>Caenorhabditis\
-    \ elegans</i>\n                  natural populations"
-  authors:
-  - Charlotte Weymer
-  - Ryan L Johnson
-  - Jane Olivia Helou
-  - Eric J Deeds
-  - Erik C Andersen
-  - Pavak K Shah
-  publisher: openRxiv
-  date: '2026-11-05'
-  link: https://doi.org/hcw7rb
-  image: images/papers/thumb_2026WeymerbioRxiv.png
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.7554/elife.40260
   title: Natural variation in C. elegans arsenic toxicity is explained by differences
     in branched chain amino acid metabolism
