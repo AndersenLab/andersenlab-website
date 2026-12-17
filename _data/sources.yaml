@@ -115,6 +115,7 @@
   image: images/papers/thumb_2022StevensGBE.png
 - id: doi:10.3791/63486
   image: images/papers/thumb_2022CrombieJoVE.png
+  title: A Highly Scalable Approach to Perform Ecological Surveys of Selfing <i>Caenorhabditis</i> Nematodes
 - id: doi:10.1038/s42003-022-03206-1
   image: images/papers/thumb_2022BarlowCommBio.png
 - id: doi:10.1111/mec.16400
@@ -167,6 +168,7 @@
   image: images/papers/thumb_2020EvansMicropub.png
 - id: doi:10.3791/61453
   image: images/papers/thumb_2020ShaverJoVE.png
+  title: Culture and Assay of Large-Scale Mixed-Stage <i>Caenorhabditis elegans</i> Populations
 - id: doi:10.1016/j.ijpddr.2020.08.003
   image: images/papers/thumb_2020DilksIJPDDR.png
 - id: doi:10.1371/journal.pgen.1008984
