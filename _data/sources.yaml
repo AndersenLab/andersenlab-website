@@ -13,6 +13,7 @@
   image: images/papers/thumb_2026WeymerbioRxiv.png
 - id: doi:10.64898/2026.09.22.753446
   image: images/papers/thumb_2026Wang2bioRxiv.png
+  publisher: "G3: Genes|Genomes|Genetics (accepted Dec 16, 2026)"
 - id: doi:10.1093/molbev/msag202
   image: images/papers/thumb_2026MoyaMBE.png
 - id: doi:10.1093/genetics/iyag196
@@ -51,6 +52,7 @@
   image: images/papers/thumb_2024ShaverTiPs.png
 - id: doi:10.1101/2024.06.09.598102
   image: images/papers/thumb_2024ClitesbioRxiv.png
+  publisher: "G3: Genes|Genomes|Genetics (accepted Dec 16, 2026)"
 - id: doi:10.1093/genetics/iyae136
   image: images/papers/thumb_2024CrombieGenetics.png
 - id: doi:10.17912/micropub.biology.001197
