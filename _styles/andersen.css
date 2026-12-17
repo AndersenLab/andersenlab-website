@@ -558,13 +558,13 @@ h2[id] {
 }
 
 @media (max-width: 640px) {
-  p,
-  ul,
-  ol,
-  li {
+  body p,
+  body ul,
+  body ol,
+  body li {
     text-align: left;
   }
-  .home-hero-tagline {
+  body .home-hero-tagline {
     text-align: center;
   }
   .home-hero {
