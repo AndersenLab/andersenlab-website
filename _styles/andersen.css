@@ -742,5 +742,64 @@ h2[id] {
     color: var(--dark-gray);
   }
 }
+.year-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 14px;
+  margin: 20px 0;
+}
+
+.year-links a {
+  font-weight: var(--semi-bold);
+}
+
+.album-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  margin: 20px 0 40px;
+}
+
+.album-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-decoration: none;
+}
+
+.album-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--rounded);
+}
+
+.album-card-title {
+  font-weight: var(--semi-bold);
+}
+
+.album-card-info,
+.album-date {
+  color: var(--dark-gray);
+  font-size: 0.9rem;
+}
+
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.album-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--rounded);
+}
 
 /*# sourceMappingURL=andersen.css.map */
