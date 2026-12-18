@@ -6,3 +6,5 @@ tags:
 ---
 
 Connor joins us after finishing his PhD with Mike Kent.
+
+Connor will focus on our new rodent ascarid model, *Heterakis spumosa*.
