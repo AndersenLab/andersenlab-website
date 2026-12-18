@@ -802,4 +802,54 @@ h2[id] {
   border-radius: var(--rounded);
 }
 
+.member-flags {
+  display: inline-flex;
+  gap: 4px;
+  vertical-align: middle;
+  margin-left: 6px;
+}
+
+.member-flags .flag {
+  width: 20px;
+  height: 15px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+
+.member-name .member-flags .flag {
+  width: 28px;
+  height: 21px;
+}
+
+.portrait-wrapper .member-flags {
+  display: flex;
+  justify-content: center;
+  margin: 4px 0 0;
+}
+
+.alumni-map {
+  width: 100%;
+  height: 460px;
+  border-radius: 8px;
+  margin: 10px 0;
+  z-index: 0;
+}
+
+.alumni-map-note {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.map-place {
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+.map-people {
+  margin: 0;
+  padding-left: 18px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
 /*# sourceMappingURL=andersen.css.map */

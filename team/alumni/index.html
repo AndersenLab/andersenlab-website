@@ -360,21 +360,21 @@
 <!-- include all js in scripts folder -->
 
 
-  <script src="/andersenlab-website/_scripts/anchors.js?v=1797627255"></script>
+  <script src="/andersenlab-website/_scripts/anchors.js?v=1797628378"></script>
 
-  <script src="/andersenlab-website/_scripts/dark-mode.js?v=1797627255"></script>
+  <script src="/andersenlab-website/_scripts/dark-mode.js?v=1797628378"></script>
 
-  <script src="/andersenlab-website/_scripts/fetch-tags.js?v=1797627255"></script>
+  <script src="/andersenlab-website/_scripts/fetch-tags.js?v=1797628378"></script>
 
-  <script src="/andersenlab-website/_scripts/search.js?v=1797627255"></script>
+  <script src="/andersenlab-website/_scripts/search.js?v=1797628378"></script>
 
-  <script src="/andersenlab-website/_scripts/site-search.js?v=1797627255"></script>
+  <script src="/andersenlab-website/_scripts/site-search.js?v=1797628378"></script>
 
-  <script src="/andersenlab-website/_scripts/table-wrap.js?v=1797627255"></script>
+  <script src="/andersenlab-website/_scripts/table-wrap.js?v=1797628378"></script>
 
-  <script src="/andersenlab-website/_scripts/tooltip.js?v=1797627255"></script>
+  <script src="/andersenlab-website/_scripts/tooltip.js?v=1797628378"></script>
 
-  <script src="/andersenlab-website/_scripts/topic-filter.js?v=1797627255"></script>
+  <script src="/andersenlab-website/_scripts/topic-filter.js?v=1797628378"></script>
 
 
 </head>
@@ -554,6 +554,47 @@
 <i class="icon fa-solid fa-user-graduate"></i>Lab alumni</h1>
 
 <p>Where the people who trained in the Andersen Lab are now.</p>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<h2 id="where-our-alumni-are-now">Where our alumni are now</h2>
+
+<link rel="stylesheet" href="/andersenlab-website/assets/leaflet/leaflet.css">
+
+<div id="alumni-map" class="alumni-map" role="region" aria-label="Map of where lab alumni are now"></div>
+<p class="alumni-map-note">The map shows 40 of the 69 alumni with a current position, placed by the city of their university, institute, or company. People at companies with many sites are listed in the tables below but not on the map.</p>
+<script src="/andersenlab-website/assets/leaflet/leaflet.js"></script>
+
+<script>
+  (function () {
+    var points = [{"lat": 43.0766, "lon": -89.4125, "n": 3, "html": "<p class='map-place'>Madison, Wisconsin</p><ul class='map-people'><li><strong>Sumit Sen</strong>: Graduate Student, University of Wisconsin–Madison</li><li><strong>Peter Finnegan</strong>: Graduate Student, University of Wisconsin–Madison</li><li><strong>Mostafa Zamanian</strong>: Associate Professor, University of Wisconsin–Madison</li></ul>"},{"lat": 42.9905, "lon": -89.5668, "n": 1, "html": "<p class='map-place'>Verona, Wisconsin</p><ul class='map-people'><li><strong>Skyler Stone</strong>: Technical Solutions Engineer, Epic Systems</li></ul>"},{"lat": 42.0565, "lon": -87.6753, "n": 4, "html": "<p class='map-place'>Evanston and Chicago, Illinois</p><ul class='map-people'><li><strong>Lizzie Trzupek</strong>: Technician, Wignall Lab, Northwestern University</li><li><strong>Emily Koury</strong>: Lab Manager, Wignall Lab</li><li><strong>Caroline Bond</strong>: IBiS Graduate Student, Meade Lab, Northwestern University</li><li><strong>Kimberly Collins</strong>: Clinical Researcher, Northwestern University</li></ul>"},{"lat": 41.8745, "lon": -87.669, "n": 2, "html": "<p class='map-place'>Chicago, Illinois</p><ul class='map-people'><li><strong>Jordan Vaughn</strong>: Library Assistant, Rush University Medical Center</li><li><strong>Claire Buchanan</strong>: Research and Development Scientist, Evozyne</li></ul>"},{"lat": 42.297, "lon": -87.8564, "n": 1, "html": "<p class='map-place'>North Chicago, Illinois</p><ul class='map-people'><li><strong>Karan Gowda</strong>: Medical Student, Rosalind Franklin University</li></ul>"},{"lat": 41.8586, "lon": -87.8336, "n": 1, "html": "<p class='map-place'>Maywood, Illinois</p><ul class='map-people'><li><strong>Isabella Miller</strong>: Medical Student, Loyola University of Chicago</li></ul>"},{"lat": 41.8189, "lon": -88.0207, "n": 1, "html": "<p class='map-place'>Downers Grove, Illinois</p><ul class='map-people'><li><strong>Karol Bisaga</strong>: DO Candidate, Chicago College of Osteopathic Medicine</li></ul>"},{"lat": 41.7183, "lon": -87.9817, "n": 1, "html": "<p class='map-place'>Lemont, Illinois</p><ul class='map-people'><li><strong>Stevie Hippleheuser</strong>: Senior Research Associate, Argonne National Laboratory</li></ul>"},{"lat": 41.897, "lon": -88.2131, "n": 1, "html": "<p class='map-place'>West Chicago, Illinois</p><ul class='map-people'><li><strong>Sarah Giuliani</strong>: Assistant Lab Manager, Ball Horticultural Company</li></ul>"},{"lat": 40.102, "lon": -88.2272, "n": 1, "html": "<p class='map-place'>Urbana-Champaign, Illinois</p><ul class='map-people'><li><strong>Shriram Bhat</strong>: Graduate Student, UIUC</li></ul>"},{"lat": 38.627, "lon": -90.1994, "n": 1, "html": "<p class='map-place'>St. Louis, Missouri</p><ul class='map-people'><li><strong>Kailyn Parham</strong>: Data Engineer, Delta Dental of Missouri</li></ul>"},{"lat": 44.974, "lon": -93.2277, "n": 1, "html": "<p class='map-place'>Minneapolis, Minnesota</p><ul class='map-people'><li><strong>Emily Jahn</strong>: MFA Student, University of Minnesota</li></ul>"},{"lat": 40.4444, "lon": -79.9608, "n": 1, "html": "<p class='map-place'>Pittsburgh, Pennsylvania</p><ul class='map-people'><li><strong>Ayeh Khorshidian</strong>: Technician, Mason Lab, University of Pittsburgh</li></ul>"},{"lat": 39.9522, "lon": -75.1932, "n": 1, "html": "<p class='map-place'>Philadelphia, Pennsylvania</p><ul class='map-people'><li><strong>Rachel Choo</strong>: Veterinary Student, University of Pennsylvania</li></ul>"},{"lat": 40.3431, "lon": -74.6551, "n": 1, "html": "<p class='map-place'>Princeton, New Jersey</p><ul class='map-people'><li><strong>Joey Galindo</strong>: Graduate Student, Princeton University</li></ul>"},{"lat": 40.8424, "lon": -73.9425, "n": 1, "html": "<p class='map-place'>New York, New York</p><ul class='map-people'><li><strong>Katie Introcaso</strong>: Masters Student, Columbia School of Public Health</li></ul>"},{"lat": 41.8268, "lon": -71.4025, "n": 1, "html": "<p class='map-place'>Providence, Rhode Island</p><ul class='map-people'><li><strong>Andrew Yang</strong>: Medical Student, Brown University</li></ul>"},{"lat": 42.3629, "lon": -71.0901, "n": 1, "html": "<p class='map-place'>Cambridge, Massachusetts</p><ul class='map-people'><li><strong>Kristen Laricchia</strong>: Data Scientist, Broad Institute</li></ul>"},{"lat": 35.994, "lon": -78.8986, "n": 1, "html": "<p class='map-place'>Durham, North Carolina</p><ul class='map-people'><li><strong>Kathryn Evans</strong>: Data Scientist, Precision Biosciences</li></ul>"},{"lat": 30.4419, "lon": -84.2985, "n": 1, "html": "<p class='map-place'>Tallahassee, Florida</p><ul class='map-people'><li><strong>Nicolas Moya</strong>: Postdoctoral Researcher, Webster Lab, Florida State University</li></ul>"},{"lat": 28.0645, "lon": -80.623, "n": 1, "html": "<p class='map-place'>Melbourne, Florida</p><ul class='map-people'><li><strong>Tim Crombie</strong>: Assistant Professor, Florida Institute of Technology</li></ul>"},{"lat": 25.7907, "lon": -80.212, "n": 1, "html": "<p class='map-place'>Miami, Florida</p><ul class='map-people'><li><strong>Selina Deiparine</strong>: Orthopaedic Surgery Resident Physician, University of Miami</li></ul>"},{"lat": 41.7452, "lon": -111.8097, "n": 1, "html": "<p class='map-place'>Logan, Utah</p><ul class='map-people'><li><strong>JB Collins</strong>: Assistant Professor, Utah State University</li></ul>"},{"lat": 47.6553, "lon": -122.3035, "n": 1, "html": "<p class='map-place'>Seattle, Washington</p><ul class='map-people'><li><strong>Sophia Gibson</strong>: Graduate Student, Genome Sciences, University of Washington</li></ul>"},{"lat": 34.0689, "lon": -118.4452, "n": 1, "html": "<p class='map-place'>Los Angeles, California</p><ul class='map-people'><li><strong>Stefan Zdraljevic</strong>: Postdoctoral Researcher, Kruglyak Lab, UCLA</li></ul>"},{"lat": 32.8801, "lon": -117.234, "n": 1, "html": "<p class='map-place'>La Jolla, California</p><ul class='map-people'><li><strong>Loraina Stinson</strong>: Lab Manager, Neal Lab, UCSD</li></ul>"},{"lat": 49.2606, "lon": -123.246, "n": 1, "html": "<p class='map-place'>Vancouver, Canada</p><ul class='map-people'><li><strong>Heechul (Ryan) Chung</strong>: Graduate Student, University of British Columbia</li></ul>"},{"lat": 45.5017, "lon": -73.6153, "n": 1, "html": "<p class='map-place'>Montréal, Canada</p><ul class='map-people'><li><strong>Sarah Bier</strong>: Postdoctoral Researcher, University of Montreal</li></ul>"},{"lat": 52.0797, "lon": 0.1866, "n": 1, "html": "<p class='map-place'>Hinxton, United Kingdom</p><ul class='map-people'><li><strong>Lewis Stevens</strong>: Postdoctoral Researcher, Blaxter Lab, Sanger Institute</li></ul>"},{"lat": 54.0104, "lon": -2.7877, "n": 1, "html": "<p class='map-place'>Lancaster, United Kingdom</p><ul class='map-people'><li><strong>Clay Dilks</strong>: Researcher, Lancaster University</li></ul>"},{"lat": 53.5587, "lon": -2.8706, "n": 1, "html": "<p class='map-place'>Ormskirk, United Kingdom</p><ul class='map-people'><li><strong>Alejandra Zarate Potes</strong>: Senior Lecturer, Edge Hill University</li></ul>"},{"lat": 48.8418, "lon": 2.344, "n": 1, "html": "<p class='map-place'>Paris, France</p><ul class='map-people'><li><strong>Gaotian Zhang</strong>: CNRS Fellow, Felix Lab, ENS Paris</li></ul>"},{"lat": 57.0158, "lon": 9.9789, "n": 1, "html": "<p class='map-place'>Aalborg, Denmark</p><ul class='map-people'><li><strong>Janneke Wit</strong>: Marie Curie Fellow, Aalborg University</li></ul>"},{"lat": 30.7333, "lon": 104.1458, "n": 1, "html": "<p class='map-place'>Chengdu, China</p><ul class='map-people'><li><strong>Ye Wang</strong>: Assistant Research Fellow, Chengdu Research Base of Giant Panda Breeding</li></ul>"}];
+    var map = L.map("alumni-map", { scrollWheelZoom: false, worldCopyJump: true });
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 12,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+    var lab = L.circleMarker([39.3289, -76.6205], { radius: 9, color: "#002d72", fillColor: "#68ace5", fillOpacity: 1, weight: 3 })
+      .bindPopup("<p class='map-place'>Andersen Lab, Johns Hopkins University, Baltimore</p>").addTo(map);
+    var bounds = [lab.getLatLng()];
+    points.forEach(function (p) {
+      var m = L.circleMarker([p.lat, p.lon], {
+        radius: 5 + Math.min(p.n, 4) * 2, color: "#ffffff", weight: 2, fillColor: "#1f3a93", fillOpacity: 0.85
+      }).bindPopup(p.html).addTo(map);
+      bounds.push(m.getLatLng());
+    });
+    map.fitBounds(bounds, { padding: [20, 20] });
+  })();
+</script>
   </section>
 
   
@@ -1624,7 +1665,7 @@
 
   
     <div class="last-updated">
-      Last updated December 16, 2026
+      Last updated December 18, 2026
     </div>
   
 
