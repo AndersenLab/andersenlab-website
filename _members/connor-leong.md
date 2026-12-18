@@ -5,7 +5,8 @@ image: images/team/ConnorLeong.jpg
 role: postdoc
 description: Postdoctoral Researcher
 aliases: []
-links: {}
+links:
+  orcid: 0009-0001-0053-3304
 cv: files/cv/Leong_CV_2026-12.pdf
 years: 2026 – now
 training:
