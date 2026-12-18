@@ -28,6 +28,11 @@ defaults:
       type: "members"
     values:
       layout: member
+  # markdown files in /_albums
+  - scope:
+      type: "albums"
+    values:
+      layout: album
   # markdown files in /_posts
   - scope:
       type: "posts"
@@ -42,6 +47,10 @@ collections:
   # generate page for each post
   posts:
     output: true
+  # generate page for each photo album
+  albums:
+    output: true
+    permalink: /blog/albums/:name/
 
 # jekyll plugins
 plugins:

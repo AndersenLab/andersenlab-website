@@ -2,6 +2,7 @@
 title: News
 nav:
   order: 7
+  overview: News
   tooltip: Lab news and press
 ---
 
@@ -13,6 +14,8 @@ nav:
 {% include search-box.html %}
 
 {% include tags.html tags=site.tags %}
+
+{% include year-links.html data=site.posts %}
 
 {% include search-info.html %}
 

@@ -5,7 +5,8 @@ image: images/team/MarcBorchert.jpg
 role: postdoc
 description: Postdoctoral Researcher
 aliases: []
-links: {}
+links:
+  orcid: 0009-0009-2215-6376
 years: 2026 – now
 training:
   - "PhD, Biochemistry, Free University Berlin, 2026"

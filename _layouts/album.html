@@ -1,0 +1,29 @@
+---
+layout: default
+---
+
+{% assign dir = "images/albums/" | append: page.folder | append: "/" %}
+
+{% include section.html %}
+
+<p class="album-back"><a href="{{ '/blog/albums/' | relative_url }}">All photo albums</a></p>
+
+<h1 class="center">{{ page.title }}</h1>
+
+<p class="center album-date">{{ page.date | date: "%B %-d, %Y" }} · {{ page.photos.size }} photo{% if page.photos.size != 1 %}s{% endif %}</p>
+
+{{ content }}
+
+<div class="album-grid">
+  {% for photo in page.photos %}
+    <a href="{{ dir | append: photo | relative_url }}" class="album-photo">
+      <img
+        src="{{ dir | append: 'thumbs/' | append: photo | relative_url }}"
+        alt="{{ page.title | xml_escape }}, photo {{ forloop.index }}"
+        loading="lazy"
+        width="360"
+        height="360"
+      >
+    </a>
+  {% endfor %}
+</div>

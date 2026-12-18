@@ -1,0 +1,5 @@
+{% comment %}Row of year jump links. Pass the items whose dates make the years.{% endcomment %}
+{% assign years = include.data | group_by_exp: "d", "d.date | date: '%Y'" | map: "name" | sort | reverse %}
+<nav class="year-links" aria-label="Jump to a year">
+  {% for year in years %}<a href="#{{ year }}">{{ year }}</a>{% endfor %}
+</nav>

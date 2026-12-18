@@ -5,7 +5,8 @@ image: images/team/JackieHellinga.jpg
 role: staff
 description: Research Technologist
 aliases: []
-links: {}
+links:
+  orcid: 0009-0004-7703-5516
 years: 2026 – now
 training: []
 # training: one line per degree or position, e.g. "PhD, Biology, University X, 2020"
