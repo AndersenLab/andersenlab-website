@@ -11,7 +11,7 @@ nav:
 
 {% include section.html %}
 
-{% include search-box.html %}
+{% include search-box.html placeholder="Search news by name or topic" %}
 
 {% include tags.html tags=site.tags %}
 

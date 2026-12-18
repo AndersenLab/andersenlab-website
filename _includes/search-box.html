@@ -3,7 +3,7 @@
     type="text"
     class="search-input"
     oninput="onSearchInput(this)"
-    placeholder="Search titles, authors, journals, or years"
+    placeholder="{{ include.placeholder | default: "Search titles, authors, journals, or years" }}"
   />
   <button
     disabled
