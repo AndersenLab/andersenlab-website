@@ -3,7 +3,7 @@ name: Amanda Shaver
 sort_name: shaver amanda
 image: images/team/amanda-shaver.jpg
 role: postdoc
-description: NIH Postdoctoral Fellow
+description: K99 Postdoctoral Fellow
 aliases:
 - AO Shaver
 links:
