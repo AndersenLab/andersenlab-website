@@ -32,11 +32,11 @@ We use nematode natural variation to find the genes and molecular mechanisms tha
 <div class="area-grid">
   <a class="area" href="{{ 'research/natural-variation/' | relative_url }}">
     <span class="area-icon">{% include art/area-qtl.svg %}</span>
-    <span class="area-title">Quantitative genetics of nematodes</span>
+    <span class="area-title">Quantitative genetics<br>of nematodes</span>
   </a>
   <a class="area" href="{{ 'research/genome-evolution/' | relative_url }}">
     <span class="area-icon">{% include art/area-genome.svg %}</span>
-    <span class="area-title">Genomics of natural populations</span>
+    <span class="area-title">Genomics<br>of natural populations</span>
   </a>
   <a class="area" href="{{ 'research/anthelmintic-resistance/' | relative_url }}">
     <span class="area-icon">{% include art/area-drug.svg %}</span>
@@ -44,7 +44,7 @@ We use nematode natural variation to find the genes and molecular mechanisms tha
   </a>
   <a class="area" href="{{ 'research/wild-sampling/' | relative_url }}">
     <span class="area-icon">{% include art/area-ecology.svg %}</span>
-    <span class="area-title">Ecology and evolution of nematodes</span>
+    <span class="area-title">Ecology and evolution<br>of nematodes</span>
   </a>
 </div>
 
