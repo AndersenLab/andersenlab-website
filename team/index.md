@@ -4,6 +4,7 @@ redirect_from:
 title: Team
 nav:
   order: 2
+  overview: Current team
   tooltip: About our team
 ---
 

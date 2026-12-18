@@ -52,6 +52,10 @@
       {% assign top_url = top.url | relative_url %}
       {% capture sub %}{% for kid in kids %}{% assign kid_parent = kid.nav.parent | relative_url %}{% if kid_parent == top_url %}<a href="{{ kid.url | relative_url | uri_escape }}">{{ kid.nav.title | default: kid.title | default: kid.name }}</a>{% endif %}{% endfor %}{% endcapture %}
       {% assign sub = sub | strip %}
+      {% if sub != "" %}
+        {% capture overview_label %}{{ top.nav.overview | default: top.nav.title | default: top.title }}{% endcapture %}
+        {% capture sub %}<a class="nav-sub-overview" href="{{ top_url | uri_escape }}">{{ overview_label | strip }}</a>{{ sub }}{% endcapture %}
+      {% endif %}
       <div class="nav-item{% if sub != "" %} has-sub{% endif %}">
         <a
           href="{{ top_url | uri_escape }}"

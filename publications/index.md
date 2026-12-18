@@ -4,6 +4,7 @@ redirect_from:
 title: Publications
 nav:
   order: 3
+  overview: All publications
   tooltip: Published works
 ---
 

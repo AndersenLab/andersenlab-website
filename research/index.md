@@ -4,6 +4,7 @@ redirect_from:
 title: Research
 nav:
   order: 1
+  overview: Research overview
   tooltip: Research themes
 ---
 

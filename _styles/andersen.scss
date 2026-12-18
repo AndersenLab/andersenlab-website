@@ -144,6 +144,13 @@
   white-space: nowrap;
 }
 
+.nav-sub a.nav-sub-overview {
+  font-weight: 600;
+  border-bottom: 1px solid var(--light-gray, #ddd);
+  margin-bottom: 4px;
+  padding-bottom: 8px;
+}
+
 .nav-sub a:hover {
   color: var(--primary);
   background: var(--background-alt);
@@ -178,6 +185,10 @@
 
   .nav-sub a {
     padding: 3px 5px;
+  }
+
+  .nav-sub a.nav-sub-overview {
+    display: none;
   }
 }
 
