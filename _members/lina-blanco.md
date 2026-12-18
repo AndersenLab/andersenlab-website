@@ -5,7 +5,8 @@ image: images/team/LinaBlanco.jpg
 role: phd
 description: Graduate Student
 aliases: []
-links: {}
+links:
+  orcid: 0009-0005-1198-1435
 years: 2026 – now
 training: []
 # training: one line per degree or position, e.g. "PhD, Biology, University X, 2020"

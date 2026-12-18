@@ -1,4 +1,5 @@
-# Andersen Lab addition: put genus and species names in italics on every page
+# Andersen Lab addition: put genus and species names, and Latin phrases like
+# in vivo and de novo, in italics on every page
 # (Erik, Dec 18, 2026). Runs after each HTML page is built, so it also covers
 # paper titles that come in from ORCID and anything added later. It only
 # touches text between tags, never attributes, and leaves text that is already
@@ -37,6 +38,10 @@ module Jekyll
     # Genus species, or G. species, or the genus alone; "sp." and "spp." stay roman
     NAME = /\b(?:(?:#{GENUS_RE})\s+(?:#{SPECIES_RE})\b|[A-Z]\.(?:\s|&nbsp;)?(?:#{SPECIES_RE})\b|(?:#{GENUS_RE})\b)/
 
+    # Latin phrases (Erik, Dec 18, 2026): italic wherever they appear, any case
+    SP = '(?:\\s|&nbsp;)+'
+    LATIN = /\b(?:in#{SP}(?:vivo|vitro|situ|silico|utero)|ex#{SP}(?:vivo|situ)|de#{SP}novo|a#{SP}priori|a#{SP}posteriori|per#{SP}se|ad#{SP}hoc|et#{SP}al\b\.?)(?:\b|(?<=\.))/i
+
     def self.italicize(html)
       depth = Hash.new(0)
       html.split(/(<!--.*?-->|<[^>]*>)/m).map do |part|
@@ -53,7 +58,7 @@ module Jekyll
         elsif depth.values.any?(&:positive?)
           part
         else
-          part.gsub(NAME) { |m| "<i>#{m}</i>" }
+          part.gsub(NAME) { |m| "<i>#{m}</i>" }.gsub(LATIN) { |m| "<i>#{m}</i>" }
         end
       end.join
     end

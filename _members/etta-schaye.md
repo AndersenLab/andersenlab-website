@@ -5,7 +5,8 @@ image: images/team/EttaSchaye2.jpg
 role: phd
 description: Graduate Student
 aliases: []
-links: {}
+links:
+  orcid: 0000-0003-1482-3916
 years: 2022 – now
 training: []
 # training: one line per degree or position, e.g. "PhD, Biology, University X, 2020"

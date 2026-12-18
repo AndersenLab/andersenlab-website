@@ -7,7 +7,8 @@ description: Associate Research Scientist
 aliases:
 - MEG Sauria
 - Michael E G Sauria
-links: {}
+links:
+  orcid: 0000-0001-5556-9446
 cv: files/cv/Sauria_CV_2026-12.pdf
 years: 2024 – now
 training:

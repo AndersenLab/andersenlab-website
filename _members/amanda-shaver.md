@@ -7,6 +7,7 @@ description: NIH Postdoctoral Fellow
 aliases:
 - AO Shaver
 links:
+  orcid: 0000-0002-2910-1505
   website: https://sites.google.com/view/amandashaver/home
 years: 2022 – now
 cv: files/cv/Shaver_CV_2026-12.pdf

@@ -7,7 +7,8 @@ description: Postdoctoral Researcher
 aliases:
 - ZJ Li
 - Zihao John Li
-links: {}
+links:
+  orcid: 0000-0003-4304-8322
 years: 2026 – now
 cv: files/cv/Li_CV_2026-12.pdf
 training:

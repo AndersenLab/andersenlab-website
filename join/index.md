@@ -35,7 +35,7 @@ Please email Erik a current CV, a short summary of your graduate research and fu
 
 Please apply to the Program in Cell, Molecular, Developmental Biology, and Biophysics (CMDB) at Johns Hopkins.
 
-First-year students rotate in labs each quarter. Rotation projects run about 10 weeks and can be tailored to your interests and skills. Please email Erik to talk about projects and plans.
+First-year students rotate in labs each quarter. Rotation projects run eight weeks and can be tailored to your interests and skills. Please email Erik to talk about projects and plans.
 
 ## Undergraduates {#undergrad}
 

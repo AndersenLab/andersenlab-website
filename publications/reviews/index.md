@@ -8,6 +8,8 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-book-open" %}Key reviews
 
+These reviews are a good place to learn more about our recent research directions.
+
 {% comment %}
 Erik's picks (Dec 18, 2026), shown in his order. To change them, edit the DOI
 list below: lowercased and starting with "doi:".

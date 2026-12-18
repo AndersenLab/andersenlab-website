@@ -7,7 +7,8 @@ description: Graduate Student
 aliases:
 - MM Jones
 - Maya Mastronardo
-links: {}
+links:
+  orcid: 0009-0008-9903-6252
 years: 2024 – now
 cv: files/cv/Jones_CV_2026-12.pdf
 training:

@@ -6,7 +6,8 @@ role: staff
 description: Associate Research Scientist
 aliases:
 - RE Tanny
-links: {}
+links:
+  orcid: 0000-0002-0611-3909
 years: ''
 cv: files/cv/Tanny_CV_2026-12.pdf
 training:
