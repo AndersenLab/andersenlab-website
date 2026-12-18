@@ -1,0 +1,15 @@
+{%- comment -%} List of talks and media from _data/media.yaml. include.limit shows only the newest N. {%- endcomment -%}
+{%- assign items = site.data.media | sort: "date" | reverse -%}
+{%- assign icons = "Article:fa-solid fa-newspaper,Video:fa-solid fa-video,Talk:fa-solid fa-person-chalkboard,Podcast:fa-solid fa-podcast,Interview:fa-solid fa-microphone" | split: "," -%}
+<ul class="media-list">
+{%- for m in items limit: include.limit -%}
+  {%- assign icon = "fa-solid fa-link" -%}
+  {%- for pair in icons -%}{%- assign kv = pair | split: ":" -%}{%- if kv[0] == m.kind -%}{%- assign icon = kv[1] -%}{%- endif -%}{%- endfor -%}
+  <li class="media-item">
+    <span class="media-kind">{% include icon.html icon=icon %}{{ m.kind }}</span>
+    <a class="media-title" href="{{ m.link }}">{{ m.title | replace: "C. elegans", "<em>C. elegans</em>" }}</a>
+    <span class="media-meta">{{ m.outlet }} · {{ m.date | date: "%B %Y" }}</span>
+    {%- if m.blurb -%}<span class="media-blurb">{{ m.blurb | replace: "C. elegans", "<em>C. elegans</em>" }}</span>{%- endif -%}
+  </li>
+{%- endfor -%}
+</ul>

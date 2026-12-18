@@ -1,0 +1,20 @@
+# Talks and media about the lab, newest first on the page (sorted by date).
+# To add one, copy an entry and fill in:
+#   title:  the headline or talk title
+#   outlet: where it appeared (magazine, podcast, meeting, YouTube channel)
+#   date:   YYYY-MM-DD (YYYY-MM-01 if only the month is known)
+#   kind:   Article, Video, Talk, Podcast, or Interview
+#   link:   the address of the item itself
+#   blurb:  optional, one sentence
+- title: "Why worms matter: the importance of nematode diversity for studying biology and evolution"
+  outlet: Futurum Careers
+  date: 2021-11-01
+  kind: Article
+  link: https://futurumcareers.com/why-worms-matter-the-importance-of-nematode-diversity-for-studying-biology-and-evolution
+  blurb: A feature for students on collecting wild C. elegans and why natural diversity matters for genetics, with an activity sheet.
+- title: "Why worms matter (animation)"
+  outlet: Futurum Careers
+  date: 2021-11-01
+  kind: Video
+  link: https://futurumcareers.com/Dr_Erik-Andersen-animation.mp4
+  blurb: A short animated video that goes with the Futurum article.

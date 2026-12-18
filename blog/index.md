@@ -23,6 +23,8 @@ nav:
 
 {% include section.html %}
 
-## In the press
+## Talks and media
 
-<p class="placeholder-note">Press coverage of the lab goes here: the outlet, the headline, the date, and a link.</p>
+{% include media-list.html limit=3 %}
+
+{% include button.html link="blog/media/" text="All talks and media" icon="fa-solid fa-arrow-right" flip=true %}

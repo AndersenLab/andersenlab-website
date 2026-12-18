@@ -917,3 +917,26 @@ h2[id] {
   max-height: 200px;
   overflow-y: auto;
 }
+
+// talks and media
+.media-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.media-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e3e6ee;
+}
+.media-kind {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #1f3a93;
+}
+.media-kind .icon { margin-right: 6px; }
+.media-title { font-weight: 600; }
+.media-meta, .media-blurb { font-size: 0.9rem; color: #555; }
