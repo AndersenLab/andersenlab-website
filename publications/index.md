@@ -15,7 +15,7 @@ nav:
 {% include search-box.html %}
 
 <div class="pub-links">
-  <a href="{{ 'publications/key/' | relative_url }}">10 key publications</a>
+  <a href="{{ 'publications/key/' | relative_url }}">Key publications</a>
   <a href="{{ 'publications/reviews/' | relative_url }}">Key reviews</a>
   <a href="{{ 'publications/collaborations/' | relative_url }}">Collaborations</a>
 </div>
