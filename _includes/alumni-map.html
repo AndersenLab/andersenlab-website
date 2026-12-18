@@ -1,0 +1,54 @@
+{%- comment -%}
+Map of where alumni are now. Places come from _data/alumni_places.yaml; each alumnus whose
+"now" contains a place's match string is listed at that place. Leaflet is served from assets/leaflet.
+{%- endcomment -%}
+{%- assign mapped = 0 -%}
+{%- capture points -%}
+[
+{%- assign first = true -%}
+{%- for p in site.data.alumni_places -%}
+  {%- assign people = "" -%}
+  {%- assign n = 0 -%}
+  {%- for a in site.data.alumni -%}
+    {%- assign hit = false -%}
+    {%- for m in p.match -%}{%- if a.now contains m -%}{%- assign hit = true -%}{%- endif -%}{%- endfor -%}
+    {%- if hit -%}
+      {%- capture line -%}<li><strong>{{ a.name | escape }}</strong>: {{ a.now | escape }}</li>{%- endcapture -%}
+      {%- assign people = people | append: line -%}
+      {%- assign n = n | plus: 1 -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if n > 0 -%}
+    {%- assign mapped = mapped | plus: n -%}
+    {%- unless first -%},{%- endunless -%}{%- assign first = false -%}
+    {"lat": {{ p.lat }}, "lon": {{ p.lon }}, "n": {{ n }}, "html": {{ "<p class='map-place'>" | append: p.place | append: "</p><ul class='map-people'>" | append: people | append: "</ul>" | jsonify }}}
+  {%- endif -%}
+{%- endfor -%}
+]
+{%- endcapture -%}
+{%- assign with_now = site.data.alumni | where_exp: "a", "a.now != ''" -%}
+
+<link rel="stylesheet" href="{{ 'assets/leaflet/leaflet.css' | relative_url }}">
+<div id="alumni-map" class="alumni-map" role="region" aria-label="Map of where lab alumni are now"></div>
+<p class="alumni-map-note">The map shows {{ mapped }} of the {{ with_now.size }} alumni with a current position, placed by the city of their university, institute, or company. People at companies with many sites are listed in the tables below but not on the map.</p>
+<script src="{{ 'assets/leaflet/leaflet.js' | relative_url }}"></script>
+<script>
+  (function () {
+    var points = {{ points }};
+    var map = L.map("alumni-map", { scrollWheelZoom: false, worldCopyJump: true });
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 12,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+    var lab = L.circleMarker([39.3289, -76.6205], { radius: 9, color: "#002d72", fillColor: "#68ace5", fillOpacity: 1, weight: 3 })
+      .bindPopup("<p class='map-place'>Andersen Lab, Johns Hopkins University, Baltimore</p>").addTo(map);
+    var bounds = [lab.getLatLng()];
+    points.forEach(function (p) {
+      var m = L.circleMarker([p.lat, p.lon], {
+        radius: 5 + Math.min(p.n, 4) * 2, color: "#ffffff", weight: 2, fillColor: "#1f3a93", fillOpacity: 0.85
+      }).bindPopup(p.html).addTo(map);
+      bounds.push(m.getLatLng());
+    });
+    map.fitBounds(bounds, { padding: [20, 20] });
+  })();
+</script>

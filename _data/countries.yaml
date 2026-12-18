@@ -1,0 +1,7 @@
+# Country names for the nationality flags on member pages.
+# Codes are ISO 3166-1 alpha-2, lower case. Each needs a matching images/flags/<code>.svg
+# (from the flag-icons project, MIT license, 4x3 set).
+us: United States
+de: Germany
+cn: China
+ca: Canada

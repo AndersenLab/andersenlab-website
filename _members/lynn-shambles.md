@@ -9,6 +9,7 @@ links:
   orcid: 0009-0009-9356-4764
 cv: files/cv/Shambles_CV_2026-12.pdf
 years: 2026 – now
+flags: [us]
 training:
   - "BS, Molecular and Cellular Biology, Johns Hopkins University, 2025"
 # training: one line per degree or position, e.g. "PhD, Biology, University X, 2020"

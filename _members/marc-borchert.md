@@ -9,6 +9,7 @@ links:
   orcid: 0009-0009-2215-6376
 cv: files/cv/Borchert_CV_2026-12.pdf
 years: 2026 – now
+flags: [de]
 training:
   - "PhD, Biochemistry, Free University Berlin, 2026"
   - "MS, Biology, Technical University of Braunschweig, 2019"

@@ -34,6 +34,7 @@
       <span class="portrait-name">
         {{ member.name }}
       </span>
+      {% include flags.html flags=member.flags %}
     {% endif %}
 
     {% if member.description or type %}

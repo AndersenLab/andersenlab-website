@@ -10,6 +10,7 @@ aliases:
 links:
   orcid: 0009-0008-9903-6252
 years: 2024 – now
+flags: [us]
 cv: files/cv/Jones_CV_2026-12.pdf
 training:
 - BS, Molecular Biology, Biochemistry, and Bioinformatics, Towson University, 2021

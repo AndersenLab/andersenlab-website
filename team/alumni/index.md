@@ -9,6 +9,12 @@ title: Alumni
 
 Where the people who trained in the Andersen Lab are now.
 
+{% include section.html %}
+
+## Where our alumni are now
+
+{% include alumni-map.html %}
+
 {% assign order = "Postdoctoral researchers,Graduate students,Masters and visiting students,Research staff,Visiting scientists,Undergraduates" | split: "," %}
 {% for g in order %}
 {% assign people = site.data.alumni | where: "group", g %}

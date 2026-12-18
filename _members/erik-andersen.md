@@ -17,6 +17,7 @@ links:
   orcid: 0000-0003-0229-9651
   github: AndersenLab
 years: ''
+flags: [us]
 cv: https://github.com/AndersenLab/cv/blob/master/Andersen_CV.pdf?raw=true
 email_button:
   text: Email Erik

@@ -9,6 +9,7 @@ aliases:
 links:
   orcid: 0009-0007-1373-183X
 years: 2024 – now
+flags: [us]
 cv: files/cv/OConnor_CV_2026-12.pdf
 training:
 - BS, Cellular and Organismal Physiology, University of Minnesota Twin Cities, 2023

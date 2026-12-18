@@ -1,0 +1,210 @@
+# Places for the alumni map on the Alumni page.
+# Each alumnus whose "now" (in alumni.yaml) contains one of the match strings is shown at that place.
+# Only places that are clear from "now" are listed. Companies with many sites, and entries with no
+# organization, are left off the map on purpose (they still appear in the alumni tables).
+- place: Madison, Wisconsin
+  label: University of Wisconsin–Madison
+  lat: 43.0766
+  lon: -89.4125
+  match:
+  - Wisconsin–Madison
+- place: Verona, Wisconsin
+  label: Epic Systems
+  lat: 42.9905
+  lon: -89.5668
+  match:
+  - Epic Systems
+- place: Evanston and Chicago, Illinois
+  label: Northwestern University
+  lat: 42.0565
+  lon: -87.6753
+  match:
+  - Northwestern University
+  - Wignall Lab
+- place: Chicago, Illinois
+  label: Chicago
+  lat: 41.8745
+  lon: -87.669
+  match:
+  - Rush University Medical Center
+  - Evozyne
+- place: North Chicago, Illinois
+  label: Rosalind Franklin University
+  lat: 42.297
+  lon: -87.8564
+  match:
+  - Rosalind Franklin University
+- place: Maywood, Illinois
+  label: Loyola University Chicago
+  lat: 41.8586
+  lon: -87.8336
+  match:
+  - Loyola University of Chicago
+- place: Downers Grove, Illinois
+  label: Chicago College of Osteopathic Medicine
+  lat: 41.8189
+  lon: -88.0207
+  match:
+  - Chicago College of Osteopathic Medicine
+- place: Lemont, Illinois
+  label: Argonne National Laboratory
+  lat: 41.7183
+  lon: -87.9817
+  match:
+  - Argonne National Laboratory
+- place: West Chicago, Illinois
+  label: Ball Horticultural Company
+  lat: 41.897
+  lon: -88.2131
+  match:
+  - Ball Horticultural Company
+- place: Urbana-Champaign, Illinois
+  label: University of Illinois
+  lat: 40.102
+  lon: -88.2272
+  match:
+  - UIUC
+- place: St. Louis, Missouri
+  label: Delta Dental of Missouri
+  lat: 38.627
+  lon: -90.1994
+  match:
+  - Delta Dental of Missouri
+- place: Minneapolis, Minnesota
+  label: University of Minnesota
+  lat: 44.974
+  lon: -93.2277
+  match:
+  - University of Minnesota
+- place: Pittsburgh, Pennsylvania
+  label: University of Pittsburgh
+  lat: 40.4444
+  lon: -79.9608
+  match:
+  - University of Pittsburgh
+- place: Philadelphia, Pennsylvania
+  label: University of Pennsylvania
+  lat: 39.9522
+  lon: -75.1932
+  match:
+  - University of Pennsylvania
+- place: Princeton, New Jersey
+  label: Princeton University
+  lat: 40.3431
+  lon: -74.6551
+  match:
+  - Princeton University
+- place: New York, New York
+  label: Columbia University
+  lat: 40.8424
+  lon: -73.9425
+  match:
+  - Columbia School of Public Health
+- place: Providence, Rhode Island
+  label: Brown University
+  lat: 41.8268
+  lon: -71.4025
+  match:
+  - Brown University
+- place: Cambridge, Massachusetts
+  label: Broad Institute
+  lat: 42.3629
+  lon: -71.0901
+  match:
+  - Broad Institute
+- place: Durham, North Carolina
+  label: Precision Biosciences
+  lat: 35.994
+  lon: -78.8986
+  match:
+  - Precision Biosciences
+- place: Tallahassee, Florida
+  label: Florida State University
+  lat: 30.4419
+  lon: -84.2985
+  match:
+  - Florida State University
+- place: Melbourne, Florida
+  label: Florida Institute of Technology
+  lat: 28.0645
+  lon: -80.623
+  match:
+  - Florida Institute of Technology
+- place: Miami, Florida
+  label: University of Miami
+  lat: 25.7907
+  lon: -80.212
+  match:
+  - University of Miami
+- place: Logan, Utah
+  label: Utah State University
+  lat: 41.7452
+  lon: -111.8097
+  match:
+  - Utah State University
+- place: Seattle, Washington
+  label: University of Washington
+  lat: 47.6553
+  lon: -122.3035
+  match:
+  - University of Washington
+- place: Los Angeles, California
+  label: UCLA
+  lat: 34.0689
+  lon: -118.4452
+  match:
+  - UCLA
+- place: La Jolla, California
+  label: UC San Diego
+  lat: 32.8801
+  lon: -117.234
+  match:
+  - UCSD
+- place: Vancouver, Canada
+  label: University of British Columbia
+  lat: 49.2606
+  lon: -123.246
+  match:
+  - University of British Columbia
+- place: Montréal, Canada
+  label: University of Montreal
+  lat: 45.5017
+  lon: -73.6153
+  match:
+  - University of Montreal
+- place: Hinxton, United Kingdom
+  label: Wellcome Sanger Institute
+  lat: 52.0797
+  lon: 0.1866
+  match:
+  - Sanger Institute
+- place: Lancaster, United Kingdom
+  label: Lancaster University
+  lat: 54.0104
+  lon: -2.7877
+  match:
+  - Lancaster University
+- place: Ormskirk, United Kingdom
+  label: Edge Hill University
+  lat: 53.5587
+  lon: -2.8706
+  match:
+  - Edge Hill University
+- place: Paris, France
+  label: École normale supérieure
+  lat: 48.8418
+  lon: 2.344
+  match:
+  - ENS Paris
+- place: Aalborg, Denmark
+  label: Aalborg University
+  lat: 57.0158
+  lon: 9.9789
+  match:
+  - Aalborg University
+- place: Chengdu, China
+  label: Chengdu Research Base of Giant Panda Breeding
+  lat: 30.7333
+  lon: 104.1458
+  match:
+  - Chengdu Research Base

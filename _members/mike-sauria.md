@@ -11,6 +11,7 @@ links:
   orcid: 0000-0001-5556-9446
 cv: files/cv/Sauria_CV_2026-12.pdf
 years: 2024 – now
+flags: [us]
 training:
   - "PhD, Population, Evolution, and Ecology, Emory University, 2014"
   - "MS, Forensic Science, Michigan State University, 2004"

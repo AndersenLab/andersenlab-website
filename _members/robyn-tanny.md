@@ -9,6 +9,7 @@ aliases:
 links:
   orcid: 0000-0002-0611-3909
 years: ''
+flags: [us]
 cv: files/cv/Tanny_CV_2026-12.pdf
 training:
 - PhD, Biology, Massachusetts Institute of Technology, 2006

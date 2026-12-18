@@ -10,6 +10,7 @@ aliases:
 links:
   orcid: 0000-0003-4304-8322
 years: 2026 – now
+flags: [cn]
 cv: files/cv/Li_CV_2026-12.pdf
 training:
   - "PhD, Bioengineering, University of Pennsylvania, 2023"

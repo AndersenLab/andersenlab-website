@@ -1,0 +1,10 @@
+{%- comment -%} Small nationality flags for a member. include.flags is a list of country codes. {%- endcomment -%}
+{%- if include.flags and include.flags.size > 0 -%}
+<span class="member-flags">
+  {%- for code in include.flags -%}
+    {%- assign c = code | downcase -%}
+    {%- assign country = site.data.countries[c] -%}{%- if country == nil -%}{%- assign country = c | upcase -%}{%- endif -%}
+    <img class="flag" src="{{ 'images/flags/' | append: c | append: '.svg' | relative_url }}" alt="{{ country }}" title="{{ country }}" width="20" height="15">
+  {%- endfor -%}
+</span>
+{%- endif -%}

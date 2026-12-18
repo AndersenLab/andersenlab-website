@@ -9,6 +9,7 @@ links:
   orcid: 0009-0001-0053-3304
 cv: files/cv/Leong_CV_2026-12.pdf
 years: 2026 – now
+flags: [us]
 training:
 - PhD, Comparative Health Sciences, Oregon State University, 2026
 - MS, Toxicology, Oregon State University, 2022

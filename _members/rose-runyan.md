@@ -8,6 +8,7 @@ aliases: []
 links:
   orcid: 0009-0003-2407-4274
 years: 2026 – now
+flags: [us]
 cv: files/cv/Runyan_CV_2026-12.pdf
 training:
 - BS, Biology, Wilson College, 2023

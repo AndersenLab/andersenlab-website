@@ -21,6 +21,7 @@ nav:
       <a class="home-button" href="#postdocs">Postdocs</a>
       <a class="home-button" href="#grad">Graduate students</a>
       <a class="home-button" href="#undergrad">Undergraduates</a>
+      <a class="home-button" href="{{ 'join/faq/' | relative_url }}">Common questions</a>
     </div>
   </div>
 </div>
@@ -51,4 +52,5 @@ Please email Erik at [erik.andersen@gmail.com](mailto:erik.andersen@gmail.com) a
 
 {% include section.html %}
 
+{% include button.html link="join/faq/" text="Common questions about joining" icon="fa-solid fa-circle-question" style="bare" %}
 {% include button.html link="contact" text="Contact us" icon="fa-solid fa-arrow-right" flip=true style="bare" %}
