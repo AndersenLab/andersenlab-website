@@ -8,6 +8,7 @@ aliases:
 - MEG Sauria
 - Michael E G Sauria
 links: {}
+cv: files/cv/Sauria_CV_2026-12.pdf
 years: 2024 – now
 training:
   - "PhD, Population, Evolution, and Ecology, Emory University, 2014"
