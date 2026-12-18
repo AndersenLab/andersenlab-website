@@ -193,7 +193,18 @@ def cite_with_manubot(_id):
     # run manubot
     try:
         commands = ["manubot", "cite", _id, "--log-level=WARNING"]
-        output = subprocess.Popen(commands, stdout=subprocess.PIPE).communicate()
+        # retry a lookup that hangs instead of stalling the whole run
+        for attempt in range(3):
+            process = subprocess.Popen(commands, stdout=subprocess.PIPE)
+            try:
+                output = process.communicate(timeout=90)
+                break
+            except subprocess.TimeoutExpired:
+                process.kill()
+                process.communicate()
+                log(f"Manubot timed out, attempt {attempt + 1} of 3", indent=3, level="WARNING")
+        else:
+            raise Exception("Manubot timed out")
     except Exception as e:
         log(e, indent=3)
         raise Exception("Manubot could not generate citation")
