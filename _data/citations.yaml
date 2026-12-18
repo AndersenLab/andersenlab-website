@@ -2595,3 +2595,40 @@
   image: images/papers/tile_10-17912-micropub-biology-001850.png
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.17504/protocols.io.e6nvwbb29vmk/v2
+  title: Embryo filtration for preparation of staged populations of Caenorhabditis
+    elegans embryos v2
+  authors:
+  - Nikita S. Jhaveri
+  - Maya M. Jones
+  - J. B. Collins
+  - Amanda O. Shaver
+  - Erik C. Andersen
+  publisher: Springer Science and Business Media LLC
+  date: '2026-11-23'
+  link: https://doi.org/hcx6t6
+  image: images/papers/tile_10-17504-protocols-io-e6nvwbb29vmk-v2.png
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.17504/protocols.io.5qpvoejydl4o/v1
+  title: High-throughput Larval Development Assay (HTLDA) v1
+  authors:
+  - Amanda Shaver
+  - Erik Andersen
+  publisher: Springer Science and Business Media LLC
+  date: '2026-05-19'
+  link: https://doi.org/hcx6t7
+  image: images/papers/tile_10-17504-protocols-io-5qpvoejydl4o-v1.png
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.17504/protocols.io.dm6gpq67jlzp/v1
+  title: High Molecular Weight DNA extraction from frozen nematodes (bulk) - Andersen
+    v1
+  authors:
+  - Manuela R. Kieninger
+  publisher: Springer Science and Business Media LLC
+  date: '2025-05-14'
+  link: https://doi.org/hcx6t8
+  image: images/papers/tile_10-17504-protocols-io-dm6gpq67jlzp-v1.png
+  plugin: sources.py
+  file: sources.yaml
