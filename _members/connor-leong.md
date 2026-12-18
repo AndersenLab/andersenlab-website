@@ -7,8 +7,12 @@ description: Postdoctoral Researcher
 aliases: []
 links: {}
 years: 2026 – now
-training: []
+training:
+- PhD, Comparative Health Sciences, Oregon State University, 2026
+- MS, Toxicology, Oregon State University, 2022
+- BS, Biology, Oregon State University, 2020
 # training: one line per degree or position, e.g. "PhD, Biology, University X, 2020"
 # links you can add: linkedin (the part after linkedin.com/in/), orcid, github, email, website
 ---
 
+Connor Leong is a postdoctoral researcher in the lab. Connor earned a BS in Biology, an MS in Toxicology, and a PhD in Comparative Health Sciences, all from Oregon State University. For the MS, Connor worked with Robyn Tanguay on the dietary toxicity of PFAS in zebrafish and built a non-invasive zebrafish cortisol assay. For the PhD, co-advised by Michael Kent and Thomas Sharpton, Connor developed a high-throughput zebrafish model of the intestinal nematode *Pseudocapillaria tomentosa* to find anthelmintic drug candidates, including metabolites from the gut microbiome, and also managed the labs' zebrafish facility. In the lab, Connor builds in vivo parasite infection models to study anthelmintic resistance.
