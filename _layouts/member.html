@@ -42,13 +42,22 @@ layout: default
 
 {{ content }}
 
-{% assign aliases = page.aliases | default: page.name | join: "," | split: "," | array_filter %}
+{% assign papers_phrase = page.name | member_papers_phrase %}
+{% assign paper_count = 0 %}
+{% for c in site.data.citations %}
+  {% unless c.id contains "protocols.io" %}
+    {% assign words = c.authors | member_papers %}
+    {% if words contains papers_phrase %}{% assign paper_count = paper_count | plus: 1 %}{% endif %}
+  {% endunless %}
+{% endfor %}
 {% capture search -%}
-  publications/?search={% for alias in aliases %}"{{ alias }}" {% endfor %}
+  publications/?search="{{ papers_phrase }}"
 {%- endcapture %}
 
 <p class="center">
+  {% if paper_count > 0 %}
   <a href="{{ search | relative_url | uri_escape }}">See {{ page.name }}'s papers</a>
   &nbsp;·&nbsp;
+  {% endif %}
   <a href="{{ '/team/' | relative_url }}">Back to the team</a>
 </p>
