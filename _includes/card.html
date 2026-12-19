@@ -5,7 +5,7 @@
       href="{{ include.link | relative_url | uri_escape }}"
     {% endif %}
     aria-label="{{ include.title | default: "card link" | regex_strip }}"
-    class="card-image"
+    class="card-image{% if include.art %} card-image-art{% endif %}"
   >
     {% if include.art %}
       <span class="area-icon card-art">{% include {{ include.art }} %}</span>

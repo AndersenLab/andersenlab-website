@@ -942,9 +942,16 @@ h2[id] {
 .media-meta, .media-blurb { font-size: 0.9rem; color: #555; }
 
 // home-page line-art icons on Research cards and theme pages
+.card-image-art {
+  display: block;
+  width: 100%;
+}
+
 .card-image .card-art {
   max-width: none;
+  width: 100%;
   aspect-ratio: 3 / 2;
+  border-radius: 0;
 }
 
 .card-image .card-art svg {
