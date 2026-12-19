@@ -940,3 +940,29 @@ h2[id] {
 .media-kind .icon { margin-right: 6px; }
 .media-title { font-weight: 600; }
 .media-meta, .media-blurb { font-size: 0.9rem; color: #555; }
+
+// home-page line-art icons on Research cards and theme pages
+.card-image .card-art {
+  max-width: none;
+  aspect-ratio: 3 / 2;
+}
+
+.card-image .card-art svg {
+  width: auto;
+  height: 78%;
+}
+
+.card:hover .card-art {
+  --area-bg: #{$lab-navy};
+  color: #fff;
+}
+
+.research-hero-art {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+
+.research-hero-art .area-icon {
+  max-width: 240px;
+}

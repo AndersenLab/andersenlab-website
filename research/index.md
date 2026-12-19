@@ -18,10 +18,10 @@ We use natural variation in *Caenorhabditis* nematodes to find the genes and mol
 
 In our anthelmintic resistance work, we find the genes and mechanisms behind benzimidazole and ivermectin resistance in *Caenorhabditis* species, then carry those findings into parasitic roundworms, where we are building the genetic and genomic tools needed to find resistance loci directly.
 
-{% include card.html image="images/research/worm_variation1.png" link="research/natural-variation/" title="Quantitative genetics of nematodes" subtitle="QTL and genome-wide mapping across wild strains" %}
-{% include card.html image="images/research/variant-calling.png" link="research/genome-evolution/" title="Genomics of natural populations" subtitle="Telomere-to-telomere genomes for selfing species" %}
-{% include card.html image="images/research/anthelmintics.jpg" link="research/anthelmintic-resistance/" title="Parasitology and drug resistance" subtitle="From C. elegans to parasitic nematodes" %}
-{% include card.html image="images/research/HawaiiSampling.jpg" link="research/wild-sampling/" title="Ecology and evolution of nematodes" subtitle="Collecting nematodes around the world" %}
+{% include card.html art="art/area-qtl.svg" link="research/natural-variation/" title="Quantitative genetics of nematodes" subtitle="Mapping and validating the loci that underlie trait variation" %}
+{% include card.html art="art/area-genome.svg" link="research/genome-evolution/" title="Genomics of natural populations" subtitle="Telomere-to-telomere genomes for selfing species" %}
+{% include card.html art="art/area-drug.svg" link="research/anthelmintic-resistance/" title="Parasitology and drug resistance" subtitle="From C. elegans to parasitic nematodes" %}
+{% include card.html art="art/area-ecology.svg" link="research/wild-sampling/" title="Ecology and evolution of nematodes" subtitle="Collecting nematodes around the world" %}
 
 {% include section.html %}
 

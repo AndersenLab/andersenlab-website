@@ -8,11 +8,13 @@ nav:
 
 # Quantitative genetics of nematodes
 
-<img class="research-hero-image" src="{{ 'images/research/worm_variation1.png' | relative_url }}" alt="Natural variation and gene-by-environment interactions">
+<div class="research-hero-art"><span class="area-icon">{% include art/area-qtl.svg %}</span></div>
 
-We measure how wild strains of *C. elegans*, *C. briggsae*, and *C. tropicalis* respond to chemicals and environments, scoring fecundity, growth, behavior, and feeding in high-throughput assays. We map the differences with genome-wide association (NemaScan) and linkage mapping, then validate causal genes. Measuring mRNAs, small RNAs, proteins, and metabolites across hundreds of wild strains helps us connect variants to organismal traits.
+We measure how wild strains of *C. elegans*, *C. briggsae*, and *C. tropicalis* respond to diverse environments (toxicants, drugs, bacterial foods, pathogens), scoring fecundity, growth, behaviors, and feeding in high-throughput assays. We map the differences using genome-wide association studies (NemaScan) and linkage mapping, then validate causal genes using genome editing.
 
-<p class="placeholder-note">A longer write-up of this project goes here: the questions we ask, what we have found so far, and where it is going.</p>
+Beyond organismal traits like toxicant responses, anthelmintic resistance, behaviors, and development, we measure the abundances of mRNAs, small RNAs, proteins, and metabolites across hundreds of wild *C. elegans*, *C. briggsae*, and *C. tropicalis* isolates. These molecular traits help us refine how organismal traits vary across populations and look for evolutionary trends, and we have shown that they act as statistical mediators that help us find the causal loci behind quantitative trait differences more rapidly.
+
+We also study how nematodes adjust their development to changing environments. When conditions are poor, *Caenorhabditis* nematodes enter an alternative developmental stage. Using new high-throughput assays, we found that natural populations differ in how readily they enter this stage, and, with the Schroeder lab at Cornell University, that nematodes produce varying amounts of the chemical cues that induce it.
 
 {% include section.html %}
 

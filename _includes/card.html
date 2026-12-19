@@ -7,12 +7,16 @@
     aria-label="{{ include.title | default: "card link" | regex_strip }}"
     class="card-image"
   >
+    {% if include.art %}
+      <span class="area-icon card-art">{% include {{ include.art }} %}</span>
+    {% else %}
     <img
       src="{{ include.image | relative_url | uri_escape }}"
       alt="{{ include.title | default: "card image" | regex_strip }}"
       loading="lazy"
       {% include fallback.html %}
     >
+    {% endif %}
   </a>
 
   <div class="card-text">
