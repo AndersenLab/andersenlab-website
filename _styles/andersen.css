@@ -886,4 +886,29 @@ h2[id] {
   color: #555;
 }
 
+.card-image .card-art {
+  max-width: none;
+  aspect-ratio: 3/2;
+}
+
+.card-image .card-art svg {
+  width: auto;
+  height: 78%;
+}
+
+.card:hover .card-art {
+  --area-bg: #1f3a7a;
+  color: #fff;
+}
+
+.research-hero-art {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+
+.research-hero-art .area-icon {
+  max-width: 240px;
+}
+
 /*# sourceMappingURL=andersen.css.map */
