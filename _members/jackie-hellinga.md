@@ -9,7 +9,7 @@ description: Research Technologist
 aliases: []
 links:
   orcid: 0009-0004-7703-5516
-years: 2026 – now
+years: 2027 – now
 flags: [ca]
 cv: files/cv/Hellinga_CV_2026-12.pdf
 training:
