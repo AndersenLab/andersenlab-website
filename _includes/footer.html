@@ -15,7 +15,7 @@
     </div>
   -->
 
-  {% if page.last_updated %}
+  {% if page.last_updated and page.collection != "posts" %}
     <div class="last-updated">
       Last updated {{ page.last_updated | date: "%B %-d, %Y" }}
     </div>
