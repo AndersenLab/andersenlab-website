@@ -886,9 +886,16 @@ h2[id] {
   color: #555;
 }
 
+.card-image-art {
+  display: block;
+  width: 100%;
+}
+
 .card-image .card-art {
   max-width: none;
+  width: 100%;
   aspect-ratio: 3/2;
+  border-radius: 0;
 }
 
 .card-image .card-art svg {
