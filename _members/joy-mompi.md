@@ -7,7 +7,8 @@ image: images/team/JoyMompi.jpg
 role: phd
 description: Graduate Student
 aliases: []
-links: {}
+links:
+  orcid: 0009-0005-7440-2541
 years: 2026 – now
 flags: [us]
 cv: files/cv/Mompi_CV_2026-12.pdf
