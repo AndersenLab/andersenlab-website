@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/john-li/
 name: John Li
 sort_name: li john
 image: images/team/JohnLi.jpg

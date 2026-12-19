@@ -1,6 +1,8 @@
 ---
+redirect_from:
+  - /team/erik-andersen/
 nav:
-  parent: /team/
+  parent: /people/
   order: 1
   title: Erik Andersen
 name: Erik Andersen

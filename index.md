@@ -21,7 +21,7 @@ We use nematode natural variation to find the genes and molecular mechanisms tha
 
 <div class="home-buttons">
   <a class="home-button primary" href="{{ 'research/' | relative_url }}">Learn more</a>
-  <a class="home-button" href="{{ 'team/' | relative_url }}">Meet the team</a>
+  <a class="home-button" href="{{ 'people/' | relative_url }}">Meet the lab</a>
   <a class="home-button" href="{{ 'join/' | relative_url }}">Join the lab</a>
 </div>
 

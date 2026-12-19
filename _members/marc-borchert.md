@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/marc-borchert/
 name: Marc Borchert
 sort_name: borchert marc
 image: images/team/MarcBorchert.jpg

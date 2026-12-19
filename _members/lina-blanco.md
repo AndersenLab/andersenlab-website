@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/lina-blanco/
 name: Lina Blanco
 sort_name: blanco lina
 image: images/team/LinaBlanco.jpg

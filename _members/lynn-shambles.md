@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/lynn-shambles/
 name: Lynn Shambles
 sort_name: shambles lynn
 image: images/team/LynnShambles.jpg

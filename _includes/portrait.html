@@ -34,7 +34,7 @@
       <span class="portrait-name">
         {{ member.name }}
       </span>
-      {% include flags.html flags=member.flags %}
+      {% unless include.style == "tiny" %}{% include flags.html flags=member.flags %}{% endunless %}
     {% endif %}
 
     {% if member.description or type %}

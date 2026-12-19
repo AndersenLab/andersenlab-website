@@ -1,16 +1,17 @@
 ---
 redirect_from:
   - /People/
-title: Team
+  - /team/
+title: People
 nav:
   order: 2
-  overview: Current team
-  tooltip: About our team
+  overview: Current members
+  tooltip: Who we are
 ---
 
 {% include section.html full=true background="images/campus/bascom-walk.jpg" dark=true %}
 
-# {% include icon.html icon="fa-solid fa-users" %}Team
+# {% include icon.html icon="fa-solid fa-users" %}People
 
 {% include section.html %}
 
@@ -23,7 +24,7 @@ nav:
 <div class="pi-block">
 {% include portrait.html lookup="erik-andersen" %}
 <div class="pi-buttons">
-{% include button.html link="team/erik-andersen/" text="Full bio" icon="fa-solid fa-arrow-right" flip=true %}
+{% include button.html link="people/erik-andersen/" text="Full bio" icon="fa-solid fa-arrow-right" flip=true %}
 {% include button.html link="https://github.com/AndersenLab/cv/blob/master/Andersen_CV.pdf?raw=true" text="CV" icon="fa-solid fa-file-lines" %}
 </div>
 </div>
@@ -53,4 +54,4 @@ nav:
 
 More than 45 people have trained in the lab and gone on to faculty positions, industry, medicine, and more.
 
-{% include button.html link="team/alumni/" text="Meet our alumni" icon="fa-solid fa-arrow-right" flip=true %}
+{% include button.html link="people/alumni/" text="Meet our alumni" icon="fa-solid fa-arrow-right" flip=true %}

@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/maya-jones/
 name: Maya Jones
 sort_name: jones maya
 image: images/team/MayaMastronardo.jpg

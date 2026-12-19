@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/mike-sauria/
 name: Mike Sauria
 sort_name: sauria mike
 image: images/team/MikeSauria.jpg

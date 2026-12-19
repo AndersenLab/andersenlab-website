@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/lance-oconnor/
 name: Lance O'Connor
 sort_name: oconnor lance
 image: images/team/LanceOConnor3.jpg

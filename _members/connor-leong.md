@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/connor-leong/
 name: Connor Leong
 sort_name: leong connor
 image: images/team/ConnorLeong.jpg

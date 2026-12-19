@@ -17,7 +17,6 @@ nav:
 <div class="pub-links">
   <a href="{{ 'publications/key/' | relative_url }}">Key publications</a>
   <a href="{{ 'publications/reviews/' | relative_url }}">Key reviews</a>
-  <a href="{{ 'publications/collaborations/' | relative_url }}">Collaborations</a>
 </div>
 
 {% capture topic_json %}{ {% for project in site.data.projects %}{% assign matches = site.data.citations | data_filter: project.filter %}"{{ project.slug }}": [{% for c in matches %}{{ c.id | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]{% unless forloop.last %},{% endunless %}{% endfor %} }{% endcapture %}

@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/robyn-tanny/
 name: Robyn Tanny
 sort_name: tanny robyn
 image: images/team/RobynTanny.jpg

@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/jackie-hellinga/
 name: Jackie Hellinga
 sort_name: hellinga jackie
 image: images/team/JackieHellinga.jpg

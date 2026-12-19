@@ -1,6 +1,8 @@
 ---
+redirect_from:
+  - /team/alumni/
 nav:
-  parent: /team/
+  parent: /people/
   order: 2
 title: Alumni
 ---
@@ -42,4 +44,4 @@ Where the people who trained in the Andersen Lab are now.
 
 {% include section.html %}
 
-{% include button.html link="team/" text="Back to the current team" icon="fa-solid fa-arrow-left" %}
+{% include button.html link="people/" text="Back to current members" icon="fa-solid fa-arrow-left" %}

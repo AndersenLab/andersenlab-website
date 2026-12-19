@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/amanda-shaver/
 name: Amanda Shaver
 sort_name: shaver amanda
 image: images/team/amanda-shaver.jpg

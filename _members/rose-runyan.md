@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /team/rose-runyan/
 name: Rose Runyan
 sort_name: runyan rose
 image: images/team/RoseRunyan.jpg
