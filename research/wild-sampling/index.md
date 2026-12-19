@@ -1,18 +1,18 @@
 ---
-title: Ecology and evolution of nematodes
+title: Ecology of nematodes
 nav:
   parent: /research/
   order: 4
-  title: Ecology and evolution of nematodes
+  title: Ecology of nematodes
 ---
 
-# Ecology and evolution of nematodes
+# Ecology of nematodes
 
-<img class="research-hero-image" src="{{ 'images/research/HawaiiSampling.jpg' | relative_url }}" alt="Wild sampling, ecology, and life history">
+<div class="research-hero-art"><span class="area-icon">{% include art/area-ecology.svg %}</span></div>
 
-We sample wild nematodes around the world, with a focus on the Hawaiian Islands, where we find the most genetically diverse strains. We also study how natural populations differ in entering the dauer stage and in producing the pheromone cue that triggers it, in collaboration with the Schroeder lab.
+We sample wild *Caenorhabditis* nematodes to learn where they live and what shapes their genetic diversity. Deep sampling across the Hawaiian Islands identified hundreds of new strains, a new species, *Caenorhabditis oiwi*, and evidence of shared ancestry between Hawaiian and non-Hawaiian *C. elegans*. Repeated sampling over three years showed that the typical Hawaiian *C. elegans* niche is moderately moist native forest at high elevations with cool temperatures, revealed seven genetically distinct groups across the islands, and found signatures of local adaptation in hyper-divergent regions. To support this work, we developed a highly scalable approach for ecological surveys of selfing *Caenorhabditis* nematodes and the easyFulcrum R package to process and analyze field sampling data.
 
-<p class="placeholder-note">A longer write-up of this project goes here: the questions we ask, what we have found so far, and where it is going.</p>
+We will continue long-term sampling in Hawaii. We also do field work locally in Baltimore, where we can readily find *C. briggsae*, and at sites across the Pacific, where the origins of *Caenorhabditis* are being investigated. Our goal is to identify aspects of the natural niche, including pathogens, temperature, and bacterial food.
 
 {% include section.html %}
 

@@ -12,5 +12,5 @@
   title: Parasitology and drug resistance
   filter: '!id.to_s.include?(''protocols.io'') && title.to_s =~ /anthelmintic|benzimidazole|bendazole|ivermectin|abamectin|emodepside|macrocyclic|monepantel|levamisole|praziquantel|cyprocide|nematicid|ben-1|glc-1|resistan|parasit|ascari|haemonchus|xenobiotic|toxic/i'
 - slug: wild-sampling
-  title: Ecology and evolution of nematodes
+  title: Ecology of nematodes
   filter: '!id.to_s.include?(''protocols.io'') && title.to_s =~ /hawai|wild|sampling|ecolog|dauer|pheromone|isolat|habitat|niche|population|life history|outcross|selfing|diversity|rainforest|domestication|isopod/i'

@@ -44,7 +44,7 @@ We use nematode natural variation to find the genes and molecular mechanisms tha
   </a>
   <a class="area" href="{{ 'research/wild-sampling/' | relative_url }}">
     <span class="area-icon">{% include art/area-ecology.svg %}</span>
-    <span class="area-title">Ecology and evolution<br>of nematodes</span>
+    <span class="area-title">Ecology<br>of nematodes</span>
   </a>
 </div>
 
