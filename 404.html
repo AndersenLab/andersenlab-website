@@ -306,21 +306,21 @@
 <!-- include all js in scripts folder -->
 
 
-  <script src="/andersenlab-website/_scripts/anchors.js?v=1797736967"></script>
+  <script src="/andersenlab-website/_scripts/anchors.js?v=1797737473"></script>
 
-  <script src="/andersenlab-website/_scripts/dark-mode.js?v=1797736967"></script>
+  <script src="/andersenlab-website/_scripts/dark-mode.js?v=1797737473"></script>
 
-  <script src="/andersenlab-website/_scripts/fetch-tags.js?v=1797736967"></script>
+  <script src="/andersenlab-website/_scripts/fetch-tags.js?v=1797737473"></script>
 
-  <script src="/andersenlab-website/_scripts/search.js?v=1797736967"></script>
+  <script src="/andersenlab-website/_scripts/search.js?v=1797737473"></script>
 
-  <script src="/andersenlab-website/_scripts/site-search.js?v=1797736967"></script>
+  <script src="/andersenlab-website/_scripts/site-search.js?v=1797737473"></script>
 
-  <script src="/andersenlab-website/_scripts/table-wrap.js?v=1797736967"></script>
+  <script src="/andersenlab-website/_scripts/table-wrap.js?v=1797737473"></script>
 
-  <script src="/andersenlab-website/_scripts/tooltip.js?v=1797736967"></script>
+  <script src="/andersenlab-website/_scripts/tooltip.js?v=1797737473"></script>
 
-  <script src="/andersenlab-website/_scripts/topic-filter.js?v=1797736967"></script>
+  <script src="/andersenlab-website/_scripts/topic-filter.js?v=1797737473"></script>
 
 
 </head>
@@ -507,6 +507,21 @@
     <i class="icon fa-solid fa-magnifying-glass"></i>
   </button>
 </form>
+
+<script>
+  (function () {
+    var host = window.location.hostname.replace(/^www\./, "");
+    if (host !== "andersenlab.org") return;
+    var path = window.location.pathname;
+    // old-site folders and other AndersenLab Pages sites
+    var oldFolders = /^\/\(pages|pub|Tools|feeds|assets|dry-guide|people\/[^\/]+\.\(jpe?g|png|gif))\(\/|\$)/;
+    // any file address (PDF, image, data file, old .html page)
+    var fileLike = /\.\(pdf|png|jpe?g|gif|zip|tsv|csv|txt|html?|xml|r|gz|docx?|pptx?|xlsx?)\$/i;
+    if \(oldFolders.test\(path) \|| fileLike.test\(path)) {
+      window.location.replace("https://andersenlab.github.io" + path + window.location.search + window.location.hash);
+    }
+  })();
+</script>
   </section>
 
 
@@ -523,7 +538,7 @@
 
   
     <div class="last-updated">
-      Last updated December 13, 2026
+      Last updated December 19, 2026
     </div>
   
 
