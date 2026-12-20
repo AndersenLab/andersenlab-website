@@ -1,0 +1,111 @@
+---
+# Fosmid browser: moved here from the old site (pages/fosmid.html in
+# AndersenLab/andersenlab.github.io) in Dec 2026, at the same address as before.
+# The chart and table come from the scripts listed at the bottom of this page.
+title: Fosmid browser
+permalink: /fosmid/
+redirect_from:
+  - /fosmids/
+---
+
+<h1>Fosmid browser</h1>
+
+<p>Search N2 and CB4856 fosmids by genomic interval, for example I:950000-1000000. Fosmids are available on request; please <a href="{{ 'contact/' | relative_url }}">contact Erik</a>.</p>
+
+{% include section.html %}
+
+<div class="legacy-browser">
+<style>
+  /* Styles for the NIL and fosmid browsers, carried over from the old site
+     (which used Bootstrap 3) and kept to this page only. */
+  .legacy-browser { text-align: left; }
+  .legacy-browser .help-block { color: #a94442; margin-left: 8px; }
+  .legacy-browser .btn { padding: 2px 8px; margin: 2px; border: 1px solid #ccc; border-radius: 4px; background: #fff; cursor: pointer; font: inherit; }
+  .legacy-browser .btn:hover { background: #edeff4; }
+  .legacy-browser input[type="text"] { padding: 4px 8px; border: 1px solid #ccc; border-radius: 4px; }
+  .legacy-browser form, .legacy-browser .form-group, .legacy-browser .controls { display: inline; }
+  .legacy-browser .pull-right { float: right; }
+  .legacy-browser .pull-left { float: left; clear: left; }
+  .legacy-browser .scroll { height: 400px; overflow-y: auto; overflow-x: hidden; }
+  .legacy-browser table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .legacy-browser th, .legacy-browser td { padding: 3px 6px; border-bottom: 1px solid #ddd; }
+  .legacy-browser tbody tr:nth-child(odd) { background: #f6f7f9; }
+  #ftable tr td:nth-child(3), #ftable tr td:nth-child(4),
+  #ftable tr th:nth-child(3), #ftable tr th:nth-child(4) { text-align: right; }
+  #ftable tr td:nth-child(5), #ftable tr th:nth-child(5) { text-align: center; }
+  /* d3 axis and brush, as on the old site */
+  .legacy-browser .axis path, .legacy-browser .axis line { fill: none; stroke: #000; shape-rendering: crispEdges; }
+  .legacy-browser .brush .extent { stroke: #fff; fill-opacity: .125; shape-rendering: crispEdges; }
+</style>
+
+<script>var LAB_BASE = "{{ site.baseurl }}";</script>
+
+<div class="row">
+  <div class="col-md-12">
+
+<!-- Generate fosmid file
+export(rbind(mutate(Search_N2fosmids2, strain = "N2"),mutate(Search_CBfosmids2, strain = "CB")) %>% ungroup() %>% dplyr::rename(chromosome = chr) %>% dplyr::arrange(strain, chromosome, start) %>% select(-newpos), "~/coding/git/andersenlab.github.io/files/fosmids.tsv", quote = F)
+-->
+
+
+<div class="pull-right"><a href="{{ 'files/fosmids.tsv' | relative_url }}">Download Full Fosmids Dataset</a></div>
+
+<form class="form-inline">
+  <div id="search_input" class="form-group">
+  <div class="controls">
+    <label for="fosmid-search">Search</label>
+    <input type="text" class="form-control error" id="fosmid-search" placeholder="II:1-100000" value = "I:950000-1000000">
+&nbsp;&nbsp;
+<input type="radio" name="strain" id="N2" value="N2" checked> <label for="N2">N2</label>&nbsp;&nbsp;
+<input type="radio" name="strain" id="CB4856" value="CB4856"> <label for="CB4856">CB4856</label>&nbsp;&nbsp;
+<input type="radio" name="strain" id="Both" value="Both"> <label for="Both">Both</label>
+&nbsp;&nbsp;
+<button type="button" class="btn btn-default btn-sm rounded" value="I"> I</button>
+<button type="button" class="btn btn-default btn-sm rounded" value="II"> II</button>
+<button type="button" class="btn btn-default btn-sm rounded" value="III"> III</button>
+<button type="button" class="btn btn-default btn-sm rounded" value="IV"> IV</button>
+<button type="button" class="btn btn-default btn-sm rounded" value="V"> V</button>
+<button type="button" class="btn btn-default btn-sm rounded" value="X"> X</button>
+<button type="button" class="btn btn-default btn-sm rounded" value="MtDNA"> MtDNA</button>
+
+
+  <span id="helpBlock" class="help-block">Interval End must be greater than interval start.</span>
+
+    </div>
+
+  </div>
+</form>
+<br />
+<br />
+<div class="scroll" style = "border: 1px solid black;">
+<canvas id="gene_glyph" height="480"></canvas>
+</div>
+<br /><br />
+
+
+
+
+
+
+<div id="ftable" style = "font-family: 'Courier New'; font-size:16px; text-transform:capitalize;">
+</div>
+<br/>
+<div class="pull-left"> Any questions or suggestions to: </div>
+<br/>
+<div class="pull-left"><a href="mailto:erik.andersen@gmail.com"> erik.andersen@gmail.com</a>
+</div>
+
+
+  
+
+<br />
+<br />
+<br />
+</div>
+</div>
+
+</div>
+<script src="{{ 'assets/legacy/jquery-1.11.1.min.js' | relative_url }}"></script>
+<script src="{{ 'assets/legacy/d3-v3.min.js' | relative_url }}"></script>
+<script src="{{ 'assets/legacy/scribl.min.js' | relative_url }}"></script>
+<script src="{{ 'assets/legacy/fosmid.js' | relative_url }}"></script>

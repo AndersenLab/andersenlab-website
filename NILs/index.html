@@ -1,0 +1,121 @@
+---
+# NIL browser: moved here from the old site (pages/nils.html in
+# AndersenLab/andersenlab.github.io) in Dec 2026, at the same address as before.
+# The chart and table come from the scripts listed at the bottom of this page.
+title: NIL browser
+permalink: /NILs/
+redirect_from:
+  - /nils/
+  - /NIL/
+---
+
+<h1>NIL browser</h1>
+
+<p>Search our near-isogenic lines (NILs) by genomic interval, for example II:2000000-9000000. NILs are available on request; please <a href="{{ 'contact/' | relative_url }}">contact Erik</a>.</p>
+
+{% include section.html %}
+
+<div class="legacy-browser">
+<style>
+  /* Styles for the NIL and fosmid browsers, carried over from the old site
+     (which used Bootstrap 3) and kept to this page only. */
+  .legacy-browser { text-align: left; }
+  .legacy-browser .help-block { color: #a94442; margin-left: 8px; }
+  .legacy-browser .btn { padding: 2px 8px; margin: 2px; border: 1px solid #ccc; border-radius: 4px; background: #fff; cursor: pointer; font: inherit; }
+  .legacy-browser .btn:hover { background: #edeff4; }
+  .legacy-browser input[type="text"] { padding: 4px 8px; border: 1px solid #ccc; border-radius: 4px; }
+  .legacy-browser form, .legacy-browser .form-group, .legacy-browser .controls { display: inline; }
+  .legacy-browser .pull-right { float: right; }
+  .legacy-browser .pull-left { float: left; clear: left; }
+  .legacy-browser .scroll { height: 400px; overflow-y: auto; overflow-x: hidden; }
+  .legacy-browser table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .legacy-browser th, .legacy-browser td { padding: 3px 6px; border-bottom: 1px solid #ddd; }
+  .legacy-browser tbody tr:nth-child(odd) { background: #f6f7f9; }
+  #ftable tr td:nth-child(3), #ftable tr td:nth-child(4),
+  #ftable tr th:nth-child(3), #ftable tr th:nth-child(4) { text-align: right; }
+  #ftable tr td:nth-child(5), #ftable tr th:nth-child(5) { text-align: center; }
+  /* d3 axis and brush, as on the old site */
+  .legacy-browser .axis path, .legacy-browser .axis line { fill: none; stroke: #000; shape-rendering: crispEdges; }
+  .legacy-browser .brush .extent { stroke: #fff; fill-opacity: .125; shape-rendering: crispEdges; }
+</style>
+
+<script>var LAB_BASE = "{{ site.baseurl }}";</script>
+
+<!-- ===================================== from Nils page ====================================================== -->
+ <div class="row" >
+	<div class="col-md-12">
+
+<!-- Generate nil file
+export(rbind(mutate(Search_N2nils2, strain = "N2"),mutate(Search_CBnils2, strain = "CB")) %>% ungroup() %>% dplyr::rename(chromosome = chr) %>% dplyr::arrange(strain, chromosome, start) %>% select(-newpos), "~/coding/git/andersenlab.github.io/_data/nils.tsv", quote = F)
+-->
+
+
+<div class="pull-right"><a href="https://docs.google.com/spreadsheets/u/0/d/1_qdw7FU-2HURpiB3LCevteGkZWZc3jVS4UOgNWWw2XA/export?format=tsv&id=1_qdw7FU-2HURpiB3LCevteGkZWZc3jVS4UOgNWWw2XA&gid=0"> Download full NILs dataset</a></div>
+
+<form class="form-inline">
+	<div id="search_input" class="form-group">
+		<div class="controls">
+			<label for="nils-search">Search</label>
+			<input type="text" class="form-control error" id="nils-search" placeholder="II:1-100000" value = "II:2000000-9000000" autocomplete="off"">
+			<button onclick ="zoom_in()" type="button" class="btn btn-default btn-sm rounded" value="+"> + </button>
+			<button onclick ="zoom_out()" type="button" class="btn btn-default btn-sm rounded" value="-"> - </button>
+			&nbsp;&nbsp;
+			<form id="strainForm" name="strainForm">
+			<input type="radio" name="strain" id="N2" value="N2"> <label for="N2">N2</label>&nbsp;&nbsp;
+			<input type="radio" name="strain" id="CB4856" value="CB4856"> <label for="CB4856">CB4856</label>&nbsp;&nbsp;
+			<input type="radio" name="strain" id="Both" value="Both" checked> <label for="Both">Both</label>
+			</form>
+			&nbsp;&nbsp;
+			<button type="button" class="chrom btn btn-default btn-sm rounded" value="I"> I</button>
+			<button type="button" class="chrom btn btn-default btn-sm rounded" value="II"> II</button>
+			<button type="button" class="chrom btn btn-default btn-sm rounded" value="III"> III</button>
+			<button type="button" class="chrom btn btn-default btn-sm rounded" value="IV"> IV</button>
+			<button type="button" class="chrom btn btn-default btn-sm rounded" value="V"> V</button>
+			<button type="button" class="chrom btn btn-default btn-sm rounded" value="X"> X</button>
+			<button type="button" class="chrom btn btn-default btn-sm rounded" value="MtDNA"> MtDNA</button>
+
+
+			<span id="helpBlock" class="help-block">Interval End must be greater than interval start.</span>
+			<span id="ZoomOutLimit" class="help-block"> Cannot zoom out further.</span>
+
+		</div>
+
+	</div>
+</form>
+<br />
+<br />
+<div id="containerA" style = "border: 1px solid black; background-color: white"></div>
+<div id="container" class="scroll" style = "border: 1px solid black;  cursor: pointer;">
+	<!-- <canvas id="gene_glyph" height="480"></canvas> -->
+</div>
+<br /><br />
+<button id = "revertButton">Revert</button>
+
+
+
+
+<div id="ftable" style = "font-family: 'Courier New';  font-size:16px; text-transform:capitalize;">
+</div>
+<br/>
+<div class="pull-right"> <a href="http://goo.gl/forms/i564axIB1J">Submit your own Strain!</a>
+</div>
+<div class="pull-left"> Any questions or suggestions to: </div>
+<br/>
+<div class="pull-left"><a href="mailto:erik.andersen@gmail.com"> erik.andersen@gmail.com</a>
+</div>
+<br>
+<div class="pull-left"> NILs Browser updated by: </div>
+<div class="pull-left"><a href="http://www.excelra.com"> Excelra Knowledge Solutions Pvt. Ltd.</a></div>
+	
+
+<br />
+<br />
+<br />
+</div>
+</div>
+<!-- ============================= from Nils page END ============================================================== -->
+
+</div>
+<script src="{{ 'assets/legacy/jquery-1.11.1.min.js' | relative_url }}"></script>
+<script src="{{ 'assets/legacy/d3-v3.min.js' | relative_url }}"></script>
+<script src="{{ 'assets/legacy/nils.js' | relative_url }}"></script>
