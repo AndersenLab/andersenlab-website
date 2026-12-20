@@ -1,4 +1,4 @@
-Visit **[andersenlab.org/andersenlab-website](http://andersenlab.org/andersenlab-website)** 🚀
+Visit **[andersenlab.org](https://andersenlab.org)** 🚀
 
 # Andersen Lab website
 
