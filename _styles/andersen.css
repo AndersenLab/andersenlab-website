@@ -89,6 +89,10 @@
   margin-top: 25px;
 }
 
+.alumni-table {
+  width: 100%;
+}
+
 .alumni-table td:nth-child(2) {
   white-space: nowrap;
 }
