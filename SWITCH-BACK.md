@@ -18,7 +18,7 @@ and never need to change for a switch in either direction.
 The old site is the repository
 [AndersenLab/andersenlab.github.io](https://github.com/AndersenLab/andersenlab.github.io).
 Nothing in it was deleted or edited for the launch. Its last content commit
-before the launch is `c5faa79` ("Update pubs_data.yaml") on `master`. When the
+before the launch is `c5faa790fe6b1eaeaee144538e5556f161793b9b` ("Update pubs_data.yaml", Dec 17, 2026) on `master`. When the
 custom domain is removed from it, GitHub may add one commit that deletes its
 `CNAME` file; putting the domain back re-creates that file.
 
