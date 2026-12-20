@@ -94,6 +94,12 @@
   margin-top: 25px;
 }
 
+// every alumni table spans the full page width, so short tables (such as
+// Visiting scientists) line up with the long ones (Erik, Dec 20, 2026)
+.alumni-table {
+  width: 100%;
+}
+
 .alumni-table td:nth-child(2) {
   white-space: nowrap;
 }
