@@ -37,13 +37,26 @@ jobs:
         id: pages
         uses: actions/configure-pages@v6
 
+      # Andersen Lab change (Dec 2026): if the repo has a CNAME file (the custom
+      # domain, andersenlab.org), build for that domain at its root right away.
+      # Without it, use the address GitHub Pages reports (for example
+      # andersenlab.github.io/andersenlab-website). See SWITCH-BACK.md.
       - name: Set root URL
         run: |
-          printf "\n\nurl: ${{ steps.pages.outputs.origin }}" >> _config.yaml
+          if [ -s CNAME ]; then
+            domain=$(head -n 1 CNAME | tr -d '[:space:]')
+            echo "SITE_URL=https://$domain" >> "$GITHUB_ENV"
+            echo "SITE_BASE=" >> "$GITHUB_ENV"
+            printf "\n\nurl: https://$domain" >> _config.yaml
+          else
+            echo "SITE_URL=${{ steps.pages.outputs.origin }}" >> "$GITHUB_ENV"
+            echo "SITE_BASE=${{ steps.pages.outputs.base_path || '' }}" >> "$GITHUB_ENV"
+            printf "\n\nurl: ${{ steps.pages.outputs.origin }}" >> _config.yaml
+          fi
 
       - name: Build live version of site
         run: |
-          JEKYLL_ENV=production bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path || '' }}"
+          JEKYLL_ENV=production bundle exec jekyll build --baseurl "$SITE_BASE"
 
       - name: Commit live site to Pages branch
         uses: JamesIves/github-pages-deploy-action@v4.8.0

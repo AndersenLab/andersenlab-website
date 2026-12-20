@@ -2,6 +2,12 @@
 layout: default
 ---
 
+{% comment %}
+  Template for one news post, filled from a file in _posts/. Shows the
+  title, the author and post date (the date in the file name), the post text,
+  and links to the previous and next posts.
+{% endcomment %}
+
 {% include section.html background=page.image %}
 
 <h1 class="center">{{ page.title }}</h1>

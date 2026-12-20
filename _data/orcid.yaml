@@ -1,1 +1,4 @@
+# ORCID iDs whose works are listed on the Publications page. The citations
+# step reads every work on these records on each commit and every Monday.
+# Add papers that are missing from ORCID, or thumbnails, in sources.yaml.
 - orcid: 0000-0003-0229-9651

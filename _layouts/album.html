@@ -2,6 +2,13 @@
 layout: default
 ---
 
+{% comment %}
+  Template for one photo album (/blog/albums/<name>/), filled from a file in
+  _albums/. Photos are read from images/albums/<folder>/ and the small
+  square previews from images/albums/<folder>/thumbs/, in the order of the
+  album file's photos list.
+{% endcomment %}
+
 {% assign dir = "images/albums/" | append: page.folder | append: "/" %}
 
 {% include section.html %}

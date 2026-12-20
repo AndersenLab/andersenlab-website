@@ -2,6 +2,14 @@
 layout: default
 ---
 
+{% comment %}
+  Template for one lab member's page (/people/<name>/), filled from that
+  person's file in _members/. Shows the photo, title (description), years in
+  the lab, flags, links (ORCID, LinkedIn, website), CV and Email buttons, the
+  training list, the bio (the text below the front matter), and a link to the
+  member's papers. Andersen Lab version of the template's member layout.
+{% endcomment %}
+
 {% assign type = site.data.types[page.role] %}
 
 <div class="member-profile">

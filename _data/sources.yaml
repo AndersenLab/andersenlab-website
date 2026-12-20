@@ -1,4 +1,13 @@
-# One entry per paper from the current site. image = thumbnail shown beside the paper.
+# Extra information for papers. The publications list comes from Erik's ORCID
+# record (_data/orcid.yaml); this file adds to it. Each entry needs an id:
+#   id:        the paper's DOI, written as doi:10.xxxx/yyyy (lower case)
+# and can have any of these:
+#   image:     thumbnail shown beside the paper, in images/papers/
+#   title:     use this title in place of the one the publisher sends
+#   authors:   use this author list in place of the publisher's
+#   publisher: use this journal name or note (for example "accepted")
+# A paper listed here that is not on ORCID is added to the site too.
+# Newest papers are at the top; order does not change the page.
 - id: doi:10.1371/journal.pcbi.1014998
   image: images/papers/thumb_2026LiPLoSCompBio.png
 - id: doi:10.64898/2026.11.17.767430

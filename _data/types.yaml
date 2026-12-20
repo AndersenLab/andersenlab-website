@@ -1,4 +1,7 @@
-# map general type to default/fallback icon, text, etc.
+# Roles for lab members (the role field in _members/ files) and the icon and
+# default title for each. The People page groups members by role in the order
+# set in people/index.md. A member's own description field overrides the
+# default title here (for example "K99 Postdoctoral Fellow").
 
 # team member roles
 

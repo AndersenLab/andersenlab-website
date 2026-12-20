@@ -1,3 +1,10 @@
+{%- comment -%}
+  Top bar: logo, subtitle, and menu. Menu items are the pages whose front
+  matter has a "nav" block (order sets the position). A page with
+  nav: parent: /research/ (or /people/, /publications/, /blog/) appears in that
+  item's drop-down instead; nav: overview names the first drop-down line.
+  Andersen Lab version: drop-downs and plain navy bar.
+{%- endcomment -%}
 {% assign image = page.header | default: site.header %}
 {% assign dark = page.header-dark | is_nil: site.header-dark | is_nil: true %}
 

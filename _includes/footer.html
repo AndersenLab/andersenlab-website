@@ -1,3 +1,8 @@
+{%- comment -%}
+  Footer on every page: "Last updated" date (from git history, see
+  _plugins/andersen.rb), the ORCID and GitHub icons from links: in
+  _config.yaml, the template credit, and the dark mode switch.
+{%- endcomment -%}
 {% assign image = page.footer | default: site.footer %}
 {% assign dark = page.footer-dark | is_nil: site.footer-dark | is_nil: true %}
 

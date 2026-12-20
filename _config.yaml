@@ -1,22 +1,27 @@
-# site properties and page defaults
-title: Andersen Lab
-subtitle: Johns Hopkins University
-show-title: false
-description: Natural variation, quantitative genetics, and anthelmintic resistance in Caenorhabditis nematodes.
-header: ""
-footer: ""
-timezone: America/New_York
-proofer: false
-member_pages: true
+# Main settings for the Andersen Lab website (see README.md for the big picture).
+# Changes here take effect on the next build, a few minutes after you commit.
+# The site's address (url and baseurl) is NOT set here: the build workflow
+# reads it from GitHub Pages, so it follows the custom domain in the CNAME file.
 
-# site social media and other links
+# site properties and page defaults
+title: Andersen Lab                  # name in the browser tab and search results
+subtitle: Johns Hopkins University   # shown beside the logo in the top bar
+show-title: false                    # false: the logo image already shows the name
+description: Natural variation, quantitative genetics, and anthelmintic resistance in Caenorhabditis nematodes.
+header: ""                           # no background picture behind the top bar (plain navy)
+footer: ""                           # no background picture behind the footer (plain navy)
+timezone: America/New_York           # used for post dates and "Last updated"
+proofer: false                       # skip the slow link checker during builds
+member_pages: true                   # give each person in _members/ a page of their own
+
+# site social media and other links (icons in the footer)
 links:
   orcid: 0000-0003-0229-9651
   github: AndersenLab
 
 ### jekyll settings
 
-# front matter defaults
+# front matter defaults: which layout (_layouts/) each kind of file uses
 defaults:
   # all markdown files
   - scope:
@@ -39,6 +44,7 @@ defaults:
     values:
       layout: post
 
+# collections: folders of similar files that each become a page
 collections:
   # generate page for each member
   members:
@@ -52,7 +58,8 @@ collections:
     output: true
     permalink: /blog/albums/:name/
 
-# jekyll plugins
+# jekyll plugins (installed from the Gemfile). Andersen Lab additions that
+# run during the build live in _plugins/ and need no entry here.
 plugins:
   - jekyll-spaceship
   - jekyll-sitemap
