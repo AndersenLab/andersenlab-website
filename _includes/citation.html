@@ -109,7 +109,7 @@
           PDF button: shown when the paper's entry in _data/sources.yaml has
           a pdf: field (a copy kept in files/papers/)
         {% endcomment %}
-        {% if citation.buttons.size > 0 or citation.pdf %}
+        {% if citation.buttons.size > 0 or citation.pdf or citation.pmc %}
           <div class="citation-buttons">
             {% if citation.pdf %}
               {%
@@ -118,6 +118,21 @@
                 text="PDF"
                 link=citation.pdf
                 tooltip="Download a PDF copy of this paper"
+                style="bare"
+              %}
+            {% endif %}
+            {% comment %}
+              PubMed Central button: shown when the paper's entry in
+              _data/sources.yaml has a pmc: field (for example PMC13838195)
+            {% endcomment %}
+            {% if citation.pmc %}
+              {% capture pmc_link %}https://pmc.ncbi.nlm.nih.gov/articles/{{ citation.pmc }}/{% endcapture %}
+              {%
+                include button.html
+                icon="fa-solid fa-book-open"
+                text="Free copy (PMC)"
+                link=pmc_link
+                tooltip="Read the free copy of this paper at PubMed Central"
                 style="bare"
               %}
             {% endif %}

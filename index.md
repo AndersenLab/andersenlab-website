@@ -67,7 +67,7 @@ We use nematode natural variation to find the genes and molecular mechanisms tha
 
 {% assign recent = site.data.citations | data_filter: "!id.to_s.include?('protocols.io')" | sort: "date" | reverse %}
 {% for d in recent limit: 5 %}
-  {% include citation.html id=d.id title=d.title authors=d.authors publisher=d.publisher date=d.date link=d.link pdf=d.pdf image=d.image buttons=d.buttons tags=d.tags description=d.description style="rich" %}
+  {% include citation.html id=d.id title=d.title authors=d.authors publisher=d.publisher date=d.date link=d.link pdf=d.pdf pmc=d.pmc image=d.image buttons=d.buttons tags=d.tags description=d.description style="rich" %}
 {% endfor %}
 
 <div class="home-buttons">

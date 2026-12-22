@@ -51,7 +51,7 @@ written by the workflows and are overwritten on the next build.
 | `_data/` | Lists that pages read: papers, alumni, software, media, protocols, and more (each file explains itself at the top) |
 | `images/` | Pictures: `team/` (portraits), `papers/` (paper thumbnails), `albums/`, `campus/`, `research/`, `funding/`, `flags/` |
 | `files/cv/` | Lab members' CVs (no home addresses, phone numbers, or personal email) |
-| `files/papers/` | PDF copies of papers whose license allows posting them (see "Add a paper's PDF") |
+| `files/papers/` | PDF copies of the lab's papers (see "Add a paper's PDF or free copy") |
 | `Protocols/` | Protocol PDFs, kept at the same addresses as on the old site |
 | `data/nils/`, `files/fosmids.tsv` | Data for the NIL and fosmid browsers |
 | `assets/legacy/` | Scripts the NIL and fosmid browsers need (jQuery 1, d3 v3, Scribl) |
@@ -90,41 +90,45 @@ paper. Other optional fields are explained at the top of `_data/sources.yaml`.
 - **Bold and underlined lab names** on papers come from the lab member files,
   the alumni list, and `_data/lab_names.yaml`.
 
-### Add a paper's PDF
+### Add a paper's PDF or free copy
 
-Each paper can show a **PDF** button that opens a copy kept in this repo. The
-biweekly publications check flags new papers; when one comes out, add its PDF
-like this:
+Every paper from the old lab site has a **PDF** button that opens a copy kept
+in `files/papers/` (copied from the old site's `publications/` folder in
+December 2026; the old repo was left unchanged). Erik chose to keep posting
+those, as the old site did.
 
-1. **Check that posting it is allowed.** Open the publisher's PDF and look on
-   the first page or the last page for the license. Post it when it says
-   *Creative Commons* (CC BY, CC BY-NC, CC BY-NC-ND, and so on), which is true
-   of PLOS, eLife, G3, microPublication Biology, Nature Communications, BMC,
-   and most bioRxiv preprints. If it says "All rights reserved", "under
-   exclusive licence", or names no license (most Genetics, Elsevier review,
-   Nature, Science, and Cell papers), don't post the publisher's PDF; leave the
-   paper without a PDF button. A bioRxiv preprint marked "All rights reserved.
-   No reuse allowed without permission" counts as not allowed too.
-2. **Add the file** to `files/papers/`, named like the others: year, first
-   author, journal, for example `2026LiPLoSCompBio.pdf`. Keep it under 100 MB
-   (GitHub refuses larger files); most papers are 1 to 5 MB.
-3. **Point the paper at it.** In `_data/sources.yaml`, add a `pdf:` line to the
-   paper's entry, or add an entry if it has none:
+**New papers** get a link to their free PubMed Central (PMC) copy instead of a
+hosted publisher PDF, because most journals' agreements don't allow posting
+the publisher's PDF publicly. The biweekly publications check flags new
+papers; when one comes out:
+
+1. **Find its PMC ID.** Search the title at PubMed; the record shows a PMCID
+   (for example PMC13838195) once a free copy is in PubMed Central. NIH-funded
+   papers usually appear there within a year of publication, often sooner.
+2. **Add it** to the paper's entry in `_data/sources.yaml`, or add an entry if
+   it has none:
 
    ```yaml
    - id: doi:10.1371/journal.pcbi.1014998
-     pdf: files/papers/2026LiPLoSCompBio.pdf
+     pmc: PMC13838195
      image: images/papers/thumb_2026LiPLoSCompBio.png
    ```
 
-4. Commit. The button appears on the Publications pages and the home page after
-   the next build (a few minutes).
+3. Commit. A **Free copy (PMC)** button appears on the Publications pages and
+   the home page after the next build (a few minutes).
 
-To take a PDF down, delete the `pdf:` line and the file.
+If a new paper has no PMC copy yet, leave it without a button and check again
+later. An openly licensed paper (the PDF says *Creative Commons*, as PLOS,
+eLife, G3, microPublication Biology, and bioRxiv papers usually do) can also
+get a hosted PDF: put the file in `files/papers/`, named like the others
+(year, first author, journal, under 100 MB), and add
+`pdf: files/papers/<name>.pdf` to its entry.
 
-The PDFs here were copied from the old site's `publications/` folder in
-December 2026 (the old repo was left unchanged). Papers whose license could not
-be confirmed were left without a PDF; the old site still has its copies.
+To take a button down, delete the `pmc:` or `pdf:` line (and the file, for a
+PDF).
+
+The PDFs take about 380 MB of the site's 1 GB GitHub Pages limit, so avoid
+adding large files.
 
 ### Add a lab member
 
