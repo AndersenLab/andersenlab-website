@@ -124,8 +124,7 @@
   pdf: files/papers/2026WeymerbioRxiv.pdf
   image: images/papers/thumb_2026WeymerbioRxiv.png
 - id: doi:10.1093/g3journal/jkag189
-  title: "Natural variation in\n                    <i>C. elegans</i>\n          \
-    \          1-octanol olfactory avoidance behavior"
+  title: Natural variation in <i>C. elegans</i> 1-octanol olfactory avoidance behavior
   authors:
   - Emily A Polk
   - Robyn E Tanny
@@ -134,7 +133,7 @@
   - Omer Gokcumen
   - Denise M Ferkey
   publisher: 'G3: Genes, Genomes, Genetics'
-  date: '2026-07-09'
+  date: '2026-10-07'
   link: https://doi.org/hcw7ng
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -259,8 +258,8 @@
   pdf: files/papers/2026MoyaMBE.pdf
   image: images/papers/thumb_2026MoyaMBE.png
 - id: doi:10.1093/genetics/iyag196
-  title: "Global genomic diversity of the selfing nematode\n                    <i>Caenorhabditis\
-    \ tropicalis</i>\n                    correlates with geography"
+  title: Global genomic diversity of the selfing nematode <i>Caenorhabditis tropicalis</i>
+    correlates with geography
   authors:
   - Bowen Wang
   - Nicolas D Moya
@@ -291,7 +290,7 @@
   - Christian Braendle
   - Erik C Andersen
   publisher: GENETICS
-  date: '2026-07-28'
+  date: '2026-10-07'
   link: https://doi.org/hcw7np
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -353,8 +352,8 @@
   pdf: files/papers/2026ShaverPLoSPathogens.pdf
   image: images/papers/thumb_2026ShaverPLoSPathogens.png
 - id: doi:10.1093/genetics/iyag085
-  title: "Evolution of the rate, molecular spectrum, and fitness effects of mutation\
-    \ under minimal selection in\n                    <i>Caenorhabditis elegans</i>"
+  title: Evolution of the rate, molecular spectrum, and fitness effects of mutation
+    under minimal selection in <i>Caenorhabditis elegans</i>
   authors:
   - Sayran Saber
   - Md Monjurul Islam Rifat
@@ -371,7 +370,7 @@
   - Juannan Zhou
   - Charles F Baer
   publisher: GENETICS
-  date: '2026-03-26'
+  date: '2026-05-06'
   link: https://doi.org/hct7mc
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -396,10 +395,10 @@
 - id: doi:10.17912/micropub.biology.002043
   title: Methods for single-pair Ascaridia galli genetic crosses
   authors:
-  - JB Collins
-  - Erik C Andersen
+  - J. B. Collins
+  - Erik C. Andersen
   publisher: microPublication Biology
-  date: '2026-03-17'
+  date: '2026-03-02'
   link: https://doi.org/hcw7nv
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -478,8 +477,7 @@
   pdf: files/papers/2026CrombieEST.pdf
   image: images/papers/thumb_2026CrombieEST.png
 - id: doi:10.1093/g3journal/jkaf243
-  title: "Wild strains reveal natural variation in\n                    <i>C. elegans</i>\n\
-    \                    avoidance behaviors"
+  title: Wild strains reveal natural variation in <i>C. elegans</i> avoidance behaviors
   authors:
   - Emily A Polk
   - Alber Aqil
@@ -489,7 +487,7 @@
   - Omer Gokcumen
   - Denise M Ferkey
   publisher: 'G3: Genes, Genomes, Genetics'
-  date: '2025-10-10'
+  date: '2025-12-10'
   link: https://doi.org/hcw7n3
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -669,7 +667,7 @@
   - Erik C. Andersen
   - Junho Lee
   publisher: Proceedings of the National Academy of Sciences
-  date: '2024-07-03'
+  date: '2024-07-09'
   link: https://doi.org/hcw7pg
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -747,8 +745,8 @@
   file: sources.yaml
   image: images/papers/thumb_2024IyuGenetics.png
 - id: doi:10.1126/sciadv.adk9481
-  title: "Genetic variants that modify neuroendocrine gene expression and foraging\
-    \ behavior of\n            <i>C. elegans</i>"
+  title: Genetic variants that modify neuroendocrine gene expression and foraging
+    behavior of <i>C. elegans</i>
   authors:
   - Harksun Lee
   - Sonia A. Boor
@@ -1144,9 +1142,8 @@
   pdf: files/papers/2022WidmayerToxicology.pdf
   image: images/papers/thumb_2022WidmayerToxicology.png
 - id: doi:10.1093/genetics/iyac093
-  title: "Interactions of\n                    <i>Caenorhabditis elegans</i>\n   \
-    \                 \u03B2-tubulins with the microtubule inhibitor and anthelmintic\
-    \ drug albendazole"
+  title: "Interactions of <i>Caenorhabditis elegans</i> \u03B2-tubulins with the microtubule\
+    \ inhibitor and anthelmintic drug albendazole"
   authors:
   - Linda M Pallotto
   - Clayton M Dilks
@@ -1158,7 +1155,7 @@
   - Erik C Andersen
   - Paul E Mains
   publisher: Genetics
-  date: '2022-06-22'
+  date: '2022-07-30'
   link: https://doi.org/hcw7p8
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -1251,12 +1248,12 @@
 - id: doi:10.17912/micropub.biology.000567
   title: An automated approach to quantify chemotaxis index in C. elegans
   authors:
-  - Timothy A Crombie
+  - Timothy A. Crombie
   - Chido Chikuturudzi
-  - Daniel E Cook
-  - Erik C Andersen
+  - Daniel E. Cook
+  - Erik C. Andersen
   publisher: microPublication Biology
-  date: '2022-05-26'
+  date: '2022-05-04'
   link: https://doi.org/hcw7qd
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -1391,9 +1388,8 @@
   pdf: files/papers/2022AndersenGenetics.pdf
   image: images/papers/thumb_2022AndersenGenetics.png
 - id: doi:10.1093/genetics/iyab166
-  title: "The distribution of mutational effects on fitness in\n                 \
-    \   <i>Caenorhabditis elegans</i>\n                    inferred from standing\
-    \ genetic variation"
+  title: The distribution of mutational effects on fitness in <i>Caenorhabditis elegans</i>
+    inferred from standing genetic variation
   authors:
   - Kimberly J Gilbert
   - Stefan Zdraljevic
@@ -1402,7 +1398,7 @@
   - Erik C Andersen
   - Charles F Baer
   publisher: Genetics
-  date: '2021-10-07'
+  date: '2022-01-04'
   link: https://doi.org/hcw7qj
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -1781,10 +1777,10 @@
   title: The cadmium-responsive gene, cdr-6, does not influence Caenorhabditis elegans
     responses to exogenous zinc
   authors:
-  - Kathryn S Evans
+  - Kathryn S. Evans
   - Erik C. Andersen
   publisher: microPublication Biology
-  date: '2020-09-14'
+  date: '2020-09-01'
   link: https://doi.org/hcw7qv
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -1809,9 +1805,8 @@
   pdf: files/papers/2020HuiminPLoSG.pdf
   image: images/papers/thumb_2020HuiminPLoSG.png
 - id: doi:10.1534/g3.120.401310
-  title: "The Gene\n                    <i>scb-1</i>\n                    Underlies\
-    \ Variation in\n                    <i>Caenorhabditis elegans</i>\n          \
-    \          Chemotherapeutic Responses"
+  title: The Gene <i>scb-1</i> Underlies Variation in <i>Caenorhabditis elegans</i>
+    Chemotherapeutic Responses
   authors:
   - Kathryn S Evans
   - Erik C Andersen
@@ -1895,7 +1890,7 @@
   - Daehan Lee
   - Briana C Rodriguez
   - Gaotian Zhang
-  - Joost van der Zwagg
+  - Joost Van Der Zwagg
   - Karin Kiontke
   - Erik C Andersen
   publisher: eLife
@@ -1907,9 +1902,8 @@
   pdf: files/papers/2019Crombieelife.pdf
   image: images/papers/thumb_2019Crombieelife.png
 - id: doi:10.1534/g3.119.400617
-  title: "Population Selection and Sequencing of\n                    <i>Caenorhabditis\
-    \ elegans</i>\n                    Wild Isolates Identifies a Region on Chromosome\
-    \ III Affecting Starvation Resistance"
+  title: Population Selection and Sequencing of <i>Caenorhabditis elegans</i> Wild
+    Isolates Identifies a Region on Chromosome III Affecting Starvation Resistance
   authors:
   - Amy K Webster
   - Anthony Hung
@@ -1931,8 +1925,8 @@
   pdf: files/papers/2019BaughG3.pdf
   image: images/papers/thumb_2019BaughG3.png
 - id: doi:10.1002/evl3.139
-  title: "Tightly linked antagonistic-effect loci underlie polygenic phenotypic variation\
-    \ in\n                    <i>C. elegans</i>"
+  title: Tightly linked antagonistic-effect loci underlie polygenic phenotypic variation
+    in <i>C. elegans</i>
   authors:
   - Max R. Bernstein
   - Stefan Zdraljevic
@@ -2009,10 +2003,7 @@
 - id: doi:10.1201/9781315100999-5
   title: The Caenorhabditis Genetics Center (CGC) and the Caenorhabditis elegans Natural
     Diversity Resource
-  authors:
-  - Aric L. Daul
-  - Erik C. Andersen
-  - Ann E. Rougvie
+  authors: []
   publisher: The Biological Resources of Model Organisms
   date: '2019-07-16'
   link: https://doi.org/hcw7q5
@@ -2021,8 +2012,8 @@
   file: sources.yaml
   image: images/papers/thumb_2019Daulchapter.png
 - id: doi:10.1101/gr.246082.118
-  title: "Long-read sequencing reveals intra-species tolerance of substantial structural\
-    \ variations and new subtelomere formation in\n                    <i>C. elegans</i>"
+  title: Long-read sequencing reveals intra-species tolerance of substantial structural
+    variations and new subtelomere formation in C. elegans
   authors:
   - Chuna Kim
   - Jun Kim
@@ -2052,7 +2043,7 @@
   - Mostafa Zamanian
   - Erik C Andersen
   publisher: Genetics
-  date: '2018-10-19'
+  date: '2018-12-01'
   link: https://doi.org/ghx3x5
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -2171,7 +2162,7 @@
   - Daniel E Cook
   - Erik C Andersen
   publisher: Bioinformatics
-  date: '2017-01-16'
+  date: '2017-05-15'
   link: https://doi.org/gbhm2d
   orcid: 0000-0003-0229-9651
   plugin: sources.py
@@ -2556,9 +2547,8 @@
   file: sources.yaml
   image: images/papers/thumb_2010RajNature.png
 - id: doi:10.1126/science.1166527
-  title: "A Polymorphism in\n                    <i>npr-1</i>\n                  \
-    \  Is a Behavioral Determinant of Pathogen Susceptibility in\n               \
-    \     <i>C. elegans</i>"
+  title: A Polymorphism in <i>npr-1</i> Is a Behavioral Determinant of Pathogen Susceptibility
+    in <i>C. elegans</i>
   authors:
   - Kirthi C. Reddy
   - Erik C. Andersen
@@ -2587,7 +2577,7 @@
   image: images/papers/thumb_2008AndersenGenetics.png
 - id: doi:10.1534/genetics.106.068148
   title: DPL-1 DP, LIN-35 Rb and EFL-1 E2F Act With the MCD-1 Zinc-Finger Protein
-    to Promote Programmed Cell Death in<i>Caenorhabditis elegans</i>
+    to Promote Programmed Cell Death in <i>Caenorhabditis elegans</i>
   authors:
   - Peter W Reddien
   - Erik C Andersen
@@ -2628,8 +2618,7 @@
   file: sources.yaml
   image: images/papers/thumb_2006AndersenDevelopment.png
 - id: doi:10.1126/science.1062660
-  title: "Patterns of Gene Expression During\n                    <i>Drosophila</i>\n\
-    \                    Mesoderm Development"
+  title: Patterns of Gene Expression During <i>Drosophila</i> Mesoderm Development
   authors:
   - Eileen E. M. Furlong
   - Erik C. Andersen
@@ -2685,6 +2674,7 @@
   publisher: microPublication Biology
   date: '2025-11-05'
   link: https://doi.org/hcxj6q
+  pdf: files/papers/2025PeakemicroPub.pdf
   image: images/papers/tile_10-17912-micropub-biology-001850.png
   plugin: sources.py
   file: sources.yaml
@@ -2716,11 +2706,10 @@
   file: sources.yaml
 - id: doi:10.17504/protocols.io.dm6gpq67jlzp/v1
   title: High Molecular Weight DNA extraction from frozen nematodes (bulk) - Andersen
-    v1
   authors:
-  - Manuela R. Kieninger
-  publisher: Springer Science and Business Media LLC
-  date: '2025-05-14'
+  - Manuela Kieninger
+  publisher: ''
+  date: '2025-06-19'
   link: https://doi.org/hcx6t8
   image: images/papers/tile_10-17504-protocols-io-dm6gpq67jlzp-v1.png
   plugin: sources.py
