@@ -397,6 +397,7 @@
 - id: doi:10.17504/protocols.io.x54v9bpepl3e/v1
   image: images/papers/tile_10-17504-protocols-io-x54v9bpepl3e-v1.png
 - id: doi:10.17912/micropub.biology.001850
+  pdf: files/papers/2025PeakemicroPub.pdf
   image: images/papers/tile_10-17912-micropub-biology-001850.png
 - id: doi:10.17504/protocols.io.e6nvwbb29vmk/v2
   image: images/papers/tile_10-17504-protocols-io-e6nvwbb29vmk-v2.png
