@@ -105,8 +105,22 @@
           </div>
         {% endif %}
 
-        {% if citation.buttons.size > 0 %}
+        {% comment %}
+          PDF button: shown when the paper's entry in _data/sources.yaml has
+          a pdf: field (a copy kept in files/papers/)
+        {% endcomment %}
+        {% if citation.buttons.size > 0 or citation.pdf %}
           <div class="citation-buttons">
+            {% if citation.pdf %}
+              {%
+                include button.html
+                icon="fa-solid fa-file-pdf"
+                text="PDF"
+                link=citation.pdf
+                tooltip="Download a PDF copy of this paper"
+                style="bare"
+              %}
+            {% endif %}
             {% for button in citation.buttons %}
               {%
                 include button.html
