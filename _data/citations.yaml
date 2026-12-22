@@ -16,6 +16,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026Jonathanmicropub.pdf
   image: images/papers/thumb_2026Jonathanmicropub.png
 - id: doi:10.1371/journal.pcbi.1014998
   title: Multiscale learning and topological analysis across complex postures enable
@@ -42,6 +43,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026LiPLoSCompBio.pdf
   image: images/papers/thumb_2026LiPLoSCompBio.png
 - id: doi:10.64898/2026.11.17.767430
   title: "The\n                  <i>Caenorhabditis elegans</i>\n                 \
@@ -64,6 +66,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026OConnorbioRxiv2.pdf
   image: images/papers/thumb_2026OConnorbioRxiv2.png
 - id: doi:10.17912/micropub.biology.002424
   title: Preparation of staged Caenorhabditis briggsae and Caenorhabditis tropicalis
@@ -79,6 +82,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026Jhaverimicropub.pdf
   image: images/papers/thumb_2026Jhaverimicropub.png
 - id: doi:10.64898/2026.11.05.764684
   title: "Tools for genetic mapping and gene identification in\n                 \
@@ -99,6 +103,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026LyubioRxiv.pdf
   image: images/papers/thumb_2026LyubioRxiv.png
 - id: doi:10.64898/2026.11.03.764073
   title: "Variation in the embryonic cell lineages of\n                  <i>Caenorhabditis\
@@ -116,6 +121,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026WeymerbioRxiv.pdf
   image: images/papers/thumb_2026WeymerbioRxiv.png
 - id: doi:10.1093/g3journal/jkag189
   title: "Natural variation in\n                    <i>C. elegans</i>\n          \
@@ -133,6 +139,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026PolkG3.pdf
   image: images/papers/thumb_2026PolkG3.png
 - id: doi:10.64898/2026.09.22.753446
   title: "Selfing-aware demographic inference highlights local population structure\
@@ -150,6 +157,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026Wang2bioRxiv.pdf
   image: images/papers/thumb_2026Wang2bioRxiv.png
 - id: doi:10.17504/protocols.io.eq2ly4xzplx9/v2
   title: High-throughput Behavioral Assay (HTBA) v2
@@ -196,6 +204,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026OConnorG3.pdf
   image: images/papers/thumb_2026OConnorG3.png
 - id: doi:10.1093/molbev/msag202
   title: "Population structure and punctuated genomic hyper-diversity in\n       \
@@ -247,6 +256,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026MoyaMBE.pdf
   image: images/papers/thumb_2026MoyaMBE.png
 - id: doi:10.1093/genetics/iyag196
   title: "Global genomic diversity of the selfing nematode\n                    <i>Caenorhabditis\
@@ -302,6 +312,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026BlevinsbioRxiv.pdf
   image: images/papers/thumb_2026BlevinsbioRxiv.png
 - id: doi:10.17912/micropub.biology.002151
   title: Searching for vertically transmitted endosymbionts in over 4,000 wild strains
@@ -318,6 +329,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026OConnormicroPub.pdf
   image: images/papers/thumb_2026OConnormicroPub.png
 - id: doi:10.1371/journal.ppat.1014306
   title: Evaluating beta-tubulin variants as predictors of benzimidazole resistance
@@ -338,6 +350,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026ShaverPLoSPathogens.pdf
   image: images/papers/thumb_2026ShaverPLoSPathogens.png
 - id: doi:10.1093/genetics/iyag085
   title: "Evolution of the rate, molecular spectrum, and fitness effects of mutation\
@@ -391,6 +404,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026CollinsMicroPub.pdf
   image: images/papers/thumb_2026CollinsMicroPub.png
 - id: doi:10.1093/toxsci/kfag019
   title: "Natural variation suggests candidate genes underlying\n                \
@@ -461,6 +475,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2026CrombieEST.pdf
   image: images/papers/thumb_2026CrombieEST.png
 - id: doi:10.1093/g3journal/jkaf243
   title: "Wild strains reveal natural variation in\n                    <i>C. elegans</i>\n\
@@ -479,6 +494,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2025PolkG3.pdf
   image: images/papers/thumb_2025PolkG3.png
 - id: doi:10.1016/j.psj.2025.105808
   title: A small-scale survey of fenbendazole resistance in Ascaridia galli and Heterakis
@@ -501,6 +517,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2025CollinsPS.pdf
   image: images/papers/thumb_2025CollinsPS.png
 - id: doi:10.1371/journal.pone.0318143
   title: Development of a size-separation technique to isolate Caenorhabditis elegans
@@ -516,6 +533,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2025JhaveriPLoSONE.pdf
   image: images/papers/thumb_2025JhaveriPLoSONE.png
 - id: doi:10.1016/j.tig.2024.11.005
   title: The long and short of hyperdivergent regions
@@ -543,6 +561,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2025JhaveriMicroPub.pdf
   image: images/papers/thumb_2025JhaveriMicroPub.png
 - id: doi:10.1371/journal.ppat.1012602
   title: Naturally occurring variation in a cytochrome P450 modifies thiabendazole
@@ -568,6 +587,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2025CollinsPLoSPathogens.pdf
   image: images/papers/thumb_2025CollinsPLoSPathogens.png
 - id: doi:10.1016/j.pt.2024.10.020
   title: Integrating metabolomics into the diagnosis and investigation of anthelmintic
@@ -616,6 +636,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2024ZhangScienceAdvances.pdf
   image: images/papers/thumb_2024ZhangScienceAdvances.png
 - id: doi:10.17912/micropub.biology.001197
   title: Lack of correlation between parasite burden and key weight metrics in poultry
@@ -634,6 +655,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2024CollinsMicropub.pdf
   image: images/papers/thumb_2024CollinsMicropub.png
 - id: doi:10.1073/pnas.2320796121
   title: Glial expression of a steroidogenic enzyme underlies natural variation in
@@ -652,6 +674,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2024YangPNAS.pdf
   image: images/papers/thumb_2024YangPNAS.png
 - id: doi:10.1016/j.ijpddr.2024.100556
   title: Quantitative tests of albendazole resistance in Caenorhabditis elegans beta-tubulin
@@ -676,6 +699,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2024CollinsIJPDDR.pdf
   image: images/papers/thumb_2024CollinsIJPDDR.png
 - id: doi:10.1038/s41467-024-49738-4
   title: Cyprocide selectively kills nematodes via cytochrome P450 bioactivation
@@ -705,6 +729,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2024KnoxNatureCommunications.pdf
   image: images/papers/thumb_2024KnoxNatureCommunications.png
 - id: doi:10.1093/genetics/iyae064
   title: Gene duplication and evolutionary plasticity of <i>lin-12/Notch</i> gene
@@ -741,6 +766,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2024LeeScienceAdvances.pdf
   image: images/papers/thumb_2024LeeScienceAdvances.png
 - id: doi:10.1101/2024.06.09.598102
   title: "Natural variation in protein kinase D modifies alcohol sensitivity in\n\
@@ -760,6 +786,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2024ClitesbioRxiv.pdf
   image: images/papers/thumb_2024ClitesbioRxiv.png
 - id: doi:10.1371/journal.ppat.1012245
   title: Quantifying the fitness effects of resistance alleles with and without anthelmintic
@@ -783,6 +810,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2024ShaverPLoSPathogens.pdf
   image: images/papers/thumb_2024ShaverPLoSPathogens.png
 - id: doi:10.1016/bs.apar.2023.12.002
   title: 'Getting around the roundworms: Identifying knowledge gaps and research priorities
@@ -837,6 +865,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2023CrombieNAR.pdf
   image: images/papers/thumb_2023CrombieNAR.png
 - id: doi:10.1186/s12864-023-09582-0
   title: Novel and improved Caenorhabditis briggsae gene models generated by community
@@ -859,6 +888,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2023MoyaBMCGenomics.pdf
   image: images/papers/thumb_2023MoyaBMCGenomics.png
 - id: doi:10.1371/journal.pone.0286473
   title: Praziquantel inhibits Caenorhabditis elegans development and species-wide
@@ -877,6 +907,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2023WitPLoSONE.pdf
   image: images/papers/thumb_2023WitPLoSONE.png
 - id: doi:10.1073/pnas.2221150120
   title: "Natural genetic variation in the pheromone production of\n             \
@@ -900,6 +931,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2023LeePNAS.pdf
   image: images/papers/thumb_2023LeePNAS.png
 - id: doi:10.1093/molbev/msad067
   title: Interplay Between Polymorphic Short Tandem Repeats and Gene Expression Variation
@@ -913,6 +945,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2023ZhangMBE.pdf
   image: images/papers/thumb_2023ZhangMBE.png
 - id: doi:10.1371/journal.ppat.1011285
   title: Variation in anthelmintic responses are driven by genetic differences among
@@ -931,6 +964,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2023ShaverPLoSPathogens.pdf
   image: images/papers/thumb_2023ShaverPLoSPathogens.png
 - id: doi:10.1371/journal.ppat.1011146
   title: "Molecular evidence of widespread benzimidazole drug resistance in Ancylostoma\
@@ -955,6 +989,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2023VenkatesanPLoSPathogens.pdf
   image: images/papers/thumb_2023VenkatesanPLoSPathogens.png
 - id: doi:10.1371/journal.pone.0278424
   title: Different structural variant prediction tools yield considerably different
@@ -970,6 +1005,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022LesackPLoSONE.pdf
   image: images/papers/thumb_2022LesackPLoSONE.png
 - id: doi:10.1016/j.ijpara.2022.10.005
   title: The turkey ascarid, Ascaridia dissimilis, as a model genetic system
@@ -982,6 +1018,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022CollinsIJP.pdf
   image: images/papers/thumb_2022CollinsIJP.png
 - id: doi:10.1016/j.ijpddr.2022.10.004
   title: Benzimidazoles cause lethality by inhibiting the function of Caenorhabditis
@@ -996,6 +1033,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022GibsonIJPDDR.pdf
   image: images/papers/thumb_2022GibsonIJPDDR.png
 - id: doi:10.3389/fmolb.2022.930204
   title: An anchored experimental design and meta-analysis approach to address batch
@@ -1020,6 +1058,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022ShaverFrontiers.pdf
   image: images/papers/thumb_2022ShaverFrontiers.png
 - id: doi:10.17912/micropub.biology.000662
   title: Characterization of larval growth in C. elegans cuticle mutants
@@ -1034,6 +1073,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022NyaangamicroPub.pdf
   image: images/papers/thumb_2022NyaangamicroPub.png
 - id: doi:10.1101/gr.277067.122
   title: "Natural variation in\n                    <i>C. elegans</i>\n          \
@@ -1048,6 +1088,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022ZhangGenomeResearch.pdf
   image: images/papers/thumb_2022ZhangGenomeResearch.png
 - id: doi:10.1093/g3journal/jkac207
   title: Linkage mapping reveals loci that underlie differences in <i>Caenorhabditis
@@ -1061,6 +1102,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022NyaangaG3.pdf
   image: images/papers/thumb_2022NyaangaG3.png
 - id: doi:10.1016/j.ijpara.2022.07.004
   title: Genomic signatures of selection associated with benzimidazole drug treatments
@@ -1099,6 +1141,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022WidmayerToxicology.pdf
   image: images/papers/thumb_2022WidmayerToxicology.png
 - id: doi:10.1093/genetics/iyac093
   title: "Interactions of\n                    <i>Caenorhabditis elegans</i>\n   \
@@ -1162,6 +1205,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022WidmayerG3.pdf
   image: images/papers/thumb_2022WidmayerG3.png
 - id: doi:10.7554/elife.80204
   title: Using population selection and sequencing to characterize natural variation
@@ -1185,6 +1229,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022WebstereLife.pdf
   image: images/papers/thumb_2022WebstereLife.png
 - id: doi:10.1038/s41467-022-31208-4
   title: The impact of species-wide gene expression variation on Caenorhabditis elegans
@@ -1201,6 +1246,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022ZhangNatureCommunications.pdf
   image: images/papers/thumb_2022ZhangNatureCommunications.png
 - id: doi:10.17912/micropub.biology.000567
   title: An automated approach to quantify chemotaxis index in C. elegans
@@ -1215,6 +1261,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022CrombiemicroPub.pdf
   image: images/papers/thumb_2022CrombiemicroPub.png
 - id: doi:10.1016/j.cdev.2022.203780
   title: Changes in body shape implicate cuticle stretch in C. elegans growth control
@@ -1260,6 +1307,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022StevensGBE.pdf
   image: images/papers/thumb_2022StevensGBE.png
 - id: doi:10.1038/s42003-022-03206-1
   title: Megapixel camera arrays enable high-resolution animal tracking in multiwell
@@ -1282,6 +1330,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022BarlowCommBio.pdf
   image: images/papers/thumb_2022BarlowCommBio.png
 - id: doi:10.3791/63486
   title: A Highly Scalable Approach to Perform Ecological Surveys of Selfing <i>Caenorhabditis</i>
@@ -1325,6 +1374,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022CrombieMolEcol.pdf
   image: images/papers/thumb_2022CrombieMolEcol.png
 - id: doi:10.1093/genetics/iyab156
   title: "Natural genetic variation as a tool for discovery in\n                 \
@@ -1338,6 +1388,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2022AndersenGenetics.pdf
   image: images/papers/thumb_2022AndersenGenetics.png
 - id: doi:10.1093/genetics/iyab166
   title: "The distribution of mutational effects on fitness in\n                 \
@@ -1371,6 +1422,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2021DilksIJPDDR.pdf
   image: images/papers/thumb_2021DilksIJPDDR.png
 - id: doi:10.1101/2021.10.18.464905
   title: "High-throughput imaging of\n                  <i>Caenorhabditis elegans</i>\n\
@@ -1415,6 +1467,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2021CrombiePLoSONE.pdf
   image: images/papers/thumb_2021CrombiePLoSONE.png
 - id: doi:10.1101/gr.275372.121
   title: "Mutability of mononucleotide repeats, not oxidative stress, explains the\
@@ -1436,6 +1489,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2021RajaeiGenomeResearch.pdf
   image: images/papers/thumb_2021RajaeiGenomeResearch.png
 - id: doi:10.1371/journal.pone.0252000
   title: 'easyXpress: An R package to analyze and visualize high-throughput C. elegans
@@ -1451,6 +1505,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2021NyaangaPLoSONE.pdf
   image: images/papers/thumb_2021NyaangaPLoSONE.png
 - id: doi:10.1080/00219266.2019.1703784
   title: An escape-room inspired game for genetics review
@@ -1477,6 +1532,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2021ZhangG3.pdf
   image: images/papers/thumb_2021ZhangG3.png
 - id: doi:10.1016/j.ijpddr.2021.04.001
   title: Natural variation in Caenorhabditis elegans responses to the anthelmintic
@@ -1492,6 +1548,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2021WitIJPDDR.pdf
   image: images/papers/thumb_2021WitIJPDDR.png
 - id: doi:10.1016/j.tig.2021.06.005
   title: 'From QTL to gene: C. elegans facilitates discoveries of the genetic mechanisms
@@ -1523,6 +1580,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2021Gibsonmicropub.pdf
   image: images/papers/thumb_2021Gibsonmicropub.png
 - id: doi:10.1021/acs.analchem.1c01294
   title: Long-Term Metabolomics Reference Material
@@ -1605,6 +1663,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2021EvansPLoSPathogens.pdf
   image: images/papers/thumb_2021EvansPLoSPathogens.png
 - id: doi:10.1016/j.pt.2020.11.008
   title: Complementary Approaches with Free-living and Parasitic Nematodes to Understanding
@@ -1640,6 +1699,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2021HartmanToxin.pdf
   image: images/papers/thumb_2021HartmanToxin.png
 - id: doi:10.7554/elife.62587
   title: Selfing is the safest sex for Caenorhabditis tropicalis
@@ -1664,6 +1724,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2021Nobleelife.pdf
   image: images/papers/thumb_2021Nobleelife.png
 - id: doi:10.1016/j.ijpddr.2020.08.003
   title: Quantitative benzimidazole resistance and fitness effects of parasitic nematode
@@ -1681,6 +1742,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2020DilksIJPDDR.pdf
   image: images/papers/thumb_2020DilksIJPDDR.png
 - id: doi:10.1371/journal.pgen.1008986
   title: Natural variation in the sequestosome-related gene, sqst-5, underlies zinc
@@ -1698,6 +1760,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2020EvansPLoSGenetics.pdf
   image: images/papers/thumb_2020EvansPLoSGenetics.png
 - id: doi:10.1016/j.ijpddr.2020.09.005
   title: "Caenorhabditis elegans in anthelmintic research \u2013 Old model, new perspectives"
@@ -1726,6 +1789,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2020EvansMicropub.pdf
   image: images/papers/thumb_2020EvansMicropub.png
 - id: doi:10.1371/journal.pgen.1008984
   title: Natural variation in a glucuronosyltransferase modulates propionate sensitivity
@@ -1742,6 +1806,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2020HuiminPLoSG.pdf
   image: images/papers/thumb_2020HuiminPLoSG.png
 - id: doi:10.1534/g3.120.401310
   title: "The Gene\n                    <i>scb-1</i>\n                    Underlies\
@@ -1756,6 +1821,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2020EvansG3.pdf
   image: images/papers/thumb_2020EvansG3.png
 - id: doi:10.1371/journal.pone.0235000
   title: The nematode Caenorhabditis elegans and the terrestrial isopod Porcellio
@@ -1770,6 +1836,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2020ArcherPLoSONE.pdf
   image: images/papers/thumb_2020ArcherPLoSONE.png
 - id: doi:10.1371/journal.pgen.1008606
   title: "A\_spontaneous complex structural variant in rcan-1 increases exploratory\
@@ -1792,6 +1859,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2020ZhaoPLoSGenetics.pdf
   image: images/papers/thumb_2020ZhaoPLoSGenetics.png
 - id: doi:10.1016/j.gene.2020.144367
   title: Effects of telomerase overexpression in the model organism Caenorhabditis
@@ -1836,6 +1904,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2019Crombieelife.pdf
   image: images/papers/thumb_2019Crombieelife.png
 - id: doi:10.1534/g3.119.400617
   title: "Population Selection and Sequencing of\n                    <i>Caenorhabditis\
@@ -1859,6 +1928,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2019BaughG3.pdf
   image: images/papers/thumb_2019BaughG3.png
 - id: doi:10.1002/evl3.139
   title: "Tightly linked antagonistic-effect loci underlie polygenic phenotypic variation\
@@ -1874,6 +1944,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2019BernsteinEvolution_Letters.pdf
   image: images/papers/thumb_2019BernsteinEvolution_Letters.png
 - id: doi:10.1534/genetics.119.302462
   title: Natural Variation and Genetic Determinants of <i>Caenorhabditis elegans</i>
@@ -1933,6 +2004,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2019BradyGenetics.pdf
   image: images/papers/thumb_2019BradyGenetics.png
 - id: doi:10.1201/9781315100999-5
   title: The Caenorhabditis Genetics Center (CGC) and the Caenorhabditis elegans Natural
@@ -1965,6 +2037,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2019Kim.pdf
   image: images/papers/thumb_2019Kim.png
 - id: doi:10.1534/genetics.118.301311
   title: Shared Genomic Regions Underlie Natural Variation in Diverse Toxin Responses
@@ -1984,6 +2057,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2018EvansBradyGenetics.pdf
   image: images/papers/thumb_2018EvansBradyGenetics.png
 - id: doi:10.1371/journal.ppat.1007226
   title: Extreme allelic heterogeneity at a Caenorhabditis elegans beta-tubulin locus
@@ -2001,6 +2075,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2018HahnelZdraljevicPLOSPathogens.pdf
   image: images/papers/thumb_2018HahnelZdraljevicPLOSPathogens.png
 - id: doi:10.1371/journal.pntd.0006368
   title: Discovery of genomic intervals that underlie nematode responses to benzimidazoles
@@ -2018,6 +2093,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2018ZamanianPLoSNTD.pdf
   image: images/papers/thumb_2018ZamanianPLoSNTD.png
 - id: doi:10.1016/j.gde.2017.08.002
   title: Natural diversity facilitates the discovery of conserved chemotherapeutic
@@ -2031,6 +2107,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2017ZdraljevicReview.pdf
   image: images/papers/thumb_2017ZdraljevicReview.png
 - id: doi:10.1093/molbev/msx155
   title: Natural Variation in the Distribution and Abundance of Transposable Elements
@@ -2046,6 +2123,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2017Laricchia.pdf
   image: images/papers/thumb_2017Laricchia.png
 - id: doi:10.1038/s41467-017-00386-x
   title: The genetic basis of natural variation in a phoretic behavior
@@ -2067,6 +2145,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2017LeeNict.pdf
   image: images/papers/thumb_2017LeeNict.png
 - id: doi:10.1371/journal.pgen.1006891
   title: Natural variation in a single amino acid substitution underlies physiological
@@ -2084,6 +2163,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2017Zdraljevic.pdf
   image: images/papers/thumb_2017Zdraljevic.png
 - id: doi:10.1093/bioinformatics/btx011
   title: 'VCF-kit: assorted utilities for the variant call format'
@@ -2096,6 +2176,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2017Cook_vcfkit.pdf
   image: images/papers/thumb_2017Cook_vcfkit.png
 - id: doi:10.1016/j.cell.2017.03.046
   title: "Bacterial Metabolism Affects the C.\_elegans Response to Cancer Chemotherapeutics"
@@ -2129,6 +2210,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2016EvansG3.pdf
   image: images/papers/thumb_2016EvansG3.png
 - id: doi:10.1093/nar/gkw893
   title: "CeNDR, the\n                    <i>Caenorhabditis elegans</i>\n        \
@@ -2144,6 +2226,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2016CookOxford.pdf
   image: images/papers/thumb_2016CookOxford.png
 - id: doi:10.1371/journal.pone.0167613
   title: Copper Oxide Nanoparticles Impact Several Toxicological Endpoints and Cause
@@ -2161,6 +2244,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2016MashockPLOSONE.pdf
   image: images/papers/thumb_2016MashockPLOSONE.png
 - id: doi:10.1534/genetics.115.185736
   title: "Mutation Is a Sufficient and Robust Predictor of Genetic Variation for Mitotic\
@@ -2196,6 +2280,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2016LargePLOS.pdf
   image: images/papers/thumb_2016LargePLOS.png
 - id: doi:10.1534/genetics.116.191148
   title: "The Genetic Basis of Natural Variation in\n                    <i>Caenorhabditis\
@@ -2235,6 +2320,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2016ZamanianFEBS.pdf
   image: images/papers/thumb_2016ZamanianFEBS.png
 - id: doi:10.1371/journal.ppat.1004583
   title: A Wild C. Elegans Strain Has Enhanced Epithelial Immunity to a Natural Microsporidian
@@ -2250,6 +2336,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2015PLOSPATHOG.pdf
   image: images/papers/thumb_2015PLOSPATHOG.png
 - id: doi:10.1534/g3.115.017178
   title: "A Powerful New Quantitative Genetics Platform, Combining\n             \
@@ -2270,6 +2357,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2015AndersenG3.pdf
   image: images/papers/thumb_2015AndersenG3.png
 - id: doi:10.1534/genetics.115.175950
   title: "Remarkably Divergent Regions Punctuate the Genome Assembly of the\n    \
@@ -2368,6 +2456,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2014PLOSGenetics.pdf
   image: images/papers/thumb_2014PLOSGenetics.png
 - id: doi:10.1371/journal.pone.0111090
   title: 'COPASutils: An R Package for Reading, Processing, and Visualizing Data from
@@ -2381,6 +2470,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2014journal.pone.0111090.pdf
   image: images/papers/thumb_2014journal.pone.0111090.png
 - id: doi:10.1186/1471-2148-13-10
   title: Species richness, distribution and genetic diversity of Caenorhabditis nematodes
@@ -2400,6 +2490,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2013FelixBMC-EvolBio.pdf
   image: images/papers/thumb_2013FelixBMC-EvolBio.png
 - id: doi:10.1038/ng.1050
   title: Chromosome-scale selective sweeps shape Caenorhabditis elegans genomic diversity
@@ -2448,6 +2539,7 @@
   orcid: 0000-0003-0229-9651
   plugin: sources.py
   file: sources.yaml
+  pdf: files/papers/2010BesslerPLoS-Genet.pdf
   image: images/papers/thumb_2010BesslerPLoS-Genet.png
 - id: doi:10.1038/nature08781
   title: Variability in gene expression underlies incomplete penetrance
@@ -2568,6 +2660,7 @@
   publisher: eLife
   date: '2019-04-08'
   link: https://doi.org/ghxx6r
+  pdf: files/papers/2019ZdraljeviceLife.pdf
   image: images/papers/thumb_2019ZdraljeviceLife.png
   plugin: sources.py
   file: sources.yaml
