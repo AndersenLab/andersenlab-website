@@ -1,6 +1,7 @@
 ---
 title: "Congratulations to Lance, Robyn, and Nikita!"
 author: erik-andersen
+date: 2026-12-23 12:00:00 -0500
 tags:
   - news
 ---
