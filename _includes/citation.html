@@ -30,7 +30,10 @@
 <div class="citation" data-search="{{ author_list | join: ', ' | append: erik_alias | append: '; ' | append: member_words | xml_escape }}">
     {% if include.style == "rich" %}
       {% assign citation_pub = citation.publisher | default: "" | downcase %}
-      {% if citation_pub contains "rxiv" %}
+      {% comment %} kind: in _data/sources.yaml overrides the symbol {% endcomment %}
+      {% if citation.kind == "paper" or citation.kind == "preprint" %}
+        {% assign citation_kind = citation.kind %}
+      {% elsif citation_pub contains "rxiv" %}
         {% assign citation_kind = "preprint" %}
       {% else %}
         {% assign citation_kind = "paper" %}

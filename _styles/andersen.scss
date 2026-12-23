@@ -979,3 +979,8 @@ h2[id] {
 .research-hero-art .area-icon {
   max-width: 240px;
 }
+
+/* journal names in citations are italic */
+.citation-publisher {
+  font-style: italic;
+}
