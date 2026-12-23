@@ -186,7 +186,9 @@ open a pull request, which builds a preview before it goes live.
 authors by first name (current members and alumni, not Erik) and links to the
 paper (the preprint until the journal version is out). When Erik is not the
 last author, call it their *collaborative* paper ("Name and Name's
-collaborative paper on ..."). Erik approves the text before it is posted.
+collaborative paper on ..."). Date the post (the file name) to the day the
+paper was accepted, not the day it is posted. Erik approves the text before it
+is posted.
 For example:
 
 ```markdown
