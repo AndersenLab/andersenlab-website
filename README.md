@@ -189,14 +189,14 @@ before it is posted. For example:
 
 ```markdown
 ---
-title: "Congratulations to Robyn and Mike!"
+title: "Congratulations to Name and Name!"
 author: erik-andersen
 tags:
   - news
 ---
 
-Robyn and Mike's paper on selfing-aware demographic inference in Hawaiian
-*C. elegans* was accepted at *G3*. [Read the preprint](https://doi.org/10.64898/2026.09.22.753446).
+Name and Name's paper on <topic> was accepted at *Journal*.
+[Read the preprint](https://doi.org/<the paper's DOI>).
 ```
 
 ### Add a photo album
