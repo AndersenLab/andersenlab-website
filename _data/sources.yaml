@@ -14,6 +14,13 @@
 #              new papers whose publisher PDF can't be posted
 # A paper listed here that is not on ORCID is added to the site too.
 # Newest papers are at the top; order does not change the page.
+- id: doi:10.64898/2026.11.05.764684
+  pdf: files/papers/2026LyubioRxiv.pdf
+  image: images/papers/thumb_2026LyubioRxiv.png
+  publisher: "G3: Genes|Genomes|Genetics (accepted Dec 23, 2026)"
+  # listed under its acceptance date so it shows at the top; remove this
+  # date line once the G3 version is on ORCID and replaces this preprint
+  date: 2026-12-23
 - id: doi:10.1371/journal.pcbi.1014998
   pdf: files/papers/2026LiPLoSCompBio.pdf
   image: images/papers/thumb_2026LiPLoSCompBio.png
@@ -26,9 +33,6 @@
 - id: doi:10.17912/micropub.biology.002424
   pdf: files/papers/2026Jhaverimicropub.pdf
   image: images/papers/thumb_2026Jhaverimicropub.png
-- id: doi:10.64898/2026.11.05.764684
-  pdf: files/papers/2026LyubioRxiv.pdf
-  image: images/papers/thumb_2026LyubioRxiv.png
 - id: doi:10.64898/2026.11.03.764073
   pdf: files/papers/2026WeymerbioRxiv.pdf
   image: images/papers/thumb_2026WeymerbioRxiv.png
