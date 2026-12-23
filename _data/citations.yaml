@@ -153,7 +153,7 @@
   - Konrad Lohse
   - Erik C. Andersen
   - Matthew Hartfield
-  publisher: 'G3: Genes|Genomes|Genetics (accepted Dec 16, 2026)'
+  publisher: openRxiv
   date: '2026-09-24'
   link: https://doi.org/hcw7nh
   orcid: 0000-0003-0229-9651
@@ -161,6 +161,8 @@
   file: sources.yaml
   pdf: files/papers/2026Wang2bioRxiv.pdf
   image: images/papers/thumb_2026Wang2bioRxiv.png
+  kind: paper
+  description: Accepted at *G3* on Dec. 16, 2026
 - id: doi:10.17504/protocols.io.eq2ly4xzplx9/v2
   title: High-throughput Behavioral Assay (HTBA) v2
   authors:
@@ -790,7 +792,7 @@
   - Bhuvan V. Kanna
   - Erik C. Andersen
   - Jonathan T. Pierce
-  publisher: 'G3: Genes|Genomes|Genetics (accepted Dec 16, 2026)'
+  publisher: openRxiv
   date: '2024-06-09'
   link: https://doi.org/hcw7pn
   orcid: 0000-0003-0229-9651
@@ -798,6 +800,8 @@
   file: sources.yaml
   pdf: files/papers/2024ClitesbioRxiv.pdf
   image: images/papers/thumb_2024ClitesbioRxiv.png
+  kind: paper
+  description: Accepted at *G3* on Dec. 16, 2026
 - id: doi:10.1371/journal.ppat.1012245
   title: Quantifying the fitness effects of resistance alleles with and without anthelmintic
     selection pressure using Caenorhabditis elegans
