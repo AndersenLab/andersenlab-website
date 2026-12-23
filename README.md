@@ -184,8 +184,10 @@ open a pull request, which builds a preview before it goes live.
 
 **When a paper is accepted,** post a News item that congratulates the lab
 authors by first name (current members and alumni, not Erik) and links to the
-paper (the preprint until the journal version is out). Erik approves the text
-before it is posted. For example:
+paper (the preprint until the journal version is out). When Erik is not the
+last author, call it their *collaborative* paper ("Name and Name's
+collaborative paper on ..."). Erik approves the text before it is posted.
+For example:
 
 ```markdown
 ---
