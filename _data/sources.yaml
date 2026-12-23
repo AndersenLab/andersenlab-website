@@ -46,7 +46,8 @@
 - id: doi:10.64898/2026.09.22.753446
   pdf: files/papers/2026Wang2bioRxiv.pdf
   image: images/papers/thumb_2026Wang2bioRxiv.png
-  publisher: "G3: Genes|Genomes|Genetics (accepted Dec 16, 2026)"
+  kind: paper
+  description: "Accepted at *G3* on Dec. 16, 2026"
 - id: doi:10.1093/molbev/msag202
   pdf: files/papers/2026MoyaMBE.pdf
   image: images/papers/thumb_2026MoyaMBE.png
@@ -104,7 +105,8 @@
 - id: doi:10.1101/2024.06.09.598102
   pdf: files/papers/2024ClitesbioRxiv.pdf
   image: images/papers/thumb_2024ClitesbioRxiv.png
-  publisher: "G3: Genes|Genomes|Genetics (accepted Dec 16, 2026)"
+  kind: paper
+  description: "Accepted at *G3* on Dec. 16, 2026"
 - id: doi:10.1093/genetics/iyae136
   pdf: files/papers/2024CrombieGenetics.pdf
   image: images/papers/thumb_2024CrombieGenetics.png
