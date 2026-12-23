@@ -182,6 +182,23 @@ Marc starts in the lab as a new postdoc.
 Lab members with access to this repository can post directly. Anyone else can
 open a pull request, which builds a preview before it goes live.
 
+**When a paper is accepted,** post a News item that congratulates the lab
+authors by first name (current members and alumni, not Erik) and links to the
+paper (the preprint until the journal version is out). Erik approves the text
+before it is posted. For example:
+
+```markdown
+---
+title: "Congratulations to Robyn and Mike!"
+author: erik-andersen
+tags:
+  - news
+---
+
+Robyn and Mike's paper on selfing-aware demographic inference in Hawaiian
+*C. elegans* was accepted at *G3*. [Read the preprint](https://doi.org/10.64898/2026.09.22.753446).
+```
+
 ### Add a photo album
 
 Put resized photos (about 1400 pixels on the long side) in
