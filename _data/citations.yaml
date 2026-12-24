@@ -2692,6 +2692,23 @@
   file: sources.yaml
   pdf: files/papers/2001FurlongScience.pdf
   image: images/papers/thumb_2001FurlongScience.png
+- id: doi:10.64898/2026.12.15.774300
+  manual: true
+  title: Subtherapeutic fenbendazole treatment rapidly selects for the F200Y variant
+    of the isotype-1 beta-tubulin gene in <i>Haemonchus contortus</i>
+  authors:
+  - Etta S. Schaye
+  - Robyn E. Tanny
+  - Elizabeth Redman
+  - John S. Gilleard
+  - Lucas Sicalo Gianechini
+  - Erik C. Andersen
+  publisher: bioRxiv
+  date: '2026-12-23'
+  link: https://www.biorxiv.org/content/10.64898/2026.12.15.774300v1
+  pdf: https://www.biorxiv.org/content/10.64898/2026.12.15.774300v1.full.pdf
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.7554/elife.40260
   title: Natural variation in C. elegans arsenic toxicity is explained by differences
     in branched chain amino acid metabolism
