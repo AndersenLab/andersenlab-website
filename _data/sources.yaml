@@ -14,12 +14,15 @@
 #              publisher's date
 #   pdf:       a copy of the paper kept in files/papers/, shown as a PDF
 #              button (papers from the old lab site, and openly licensed
-#              papers; see README, "Add a paper's PDF")
+#              papers; see README, "Add a paper's PDF"), or the web address
+#              of a free PDF elsewhere, such as a bioRxiv preprint's PDF
 #   pmc:       the paper's PubMed Central ID (for example PMC13838195), shown
 #              as a "Free copy" button linking to PubMed Central; use this for
 #              new papers whose publisher PDF can't be posted
 # A paper listed here that is not on ORCID is added to the site too.
 # Newest papers are at the top; order does not change the page.
+- id: doi:10.64898/2026.12.15.774300
+  pdf: https://www.biorxiv.org/content/10.64898/2026.12.15.774300v1.full.pdf
 - id: doi:10.64898/2026.11.05.764684
   pdf: files/papers/2026LyubioRxiv.pdf
   image: images/papers/thumb_2026LyubioRxiv.png

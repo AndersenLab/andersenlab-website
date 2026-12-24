@@ -124,6 +124,10 @@ get a hosted PDF: put the file in `files/papers/`, named like the others
 (year, first author, journal, under 100 MB), and add
 `pdf: files/papers/<name>.pdf` to its entry.
 
+**New bioRxiv preprints** have no PMC copy, so point `pdf:` at bioRxiv's own
+PDF (the preprint page's address with `.full.pdf` added), for example
+`pdf: https://www.biorxiv.org/content/10.64898/2026.12.15.774300v1.full.pdf`.
+
 To take a button down, delete the `pmc:` or `pdf:` line (and the file, for a
 PDF).
 
