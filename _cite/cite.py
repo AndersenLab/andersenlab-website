@@ -136,8 +136,10 @@ for index, source in enumerate(sources):
     # source id
     _id = get_safe(source, "id", "").strip()
 
-    # manubot doesn't work without an id
-    if _id:
+    # manubot doesn't work without an id; manual: true (in _data/sources.yaml)
+    # skips it, for a new paper whose DOI isn't registered yet, and uses the
+    # title, authors, publisher, date, and link written in the entry instead
+    if _id and not get_safe(source, "manual", False):
         log("Using Manubot to generate citation", indent=1)
 
         try:

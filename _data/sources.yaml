@@ -12,6 +12,8 @@
 #              default, journals with "rxiv" in the name show as preprints)
 #   date:      list the paper under this date (YYYY-MM-DD) instead of the
 #              publisher's date
+#   manual:    true to skip looking the DOI up (for a DOI not registered
+#              yet); then give title, authors, publisher, date, and link
 #   pdf:       a copy of the paper kept in files/papers/, shown as a PDF
 #              button (papers from the old lab site, and openly licensed
 #              papers; see README, "Add a paper's PDF"), or the web address
@@ -22,6 +24,21 @@
 # A paper listed here that is not on ORCID is added to the site too.
 # Newest papers are at the top; order does not change the page.
 - id: doi:10.64898/2026.12.15.774300
+  # DOI not registered yet (Dec 24), so the details are written here; once
+  # https://doi.org/10.64898/2026.12.15.774300 works, these lines from
+  # manual: down to link: can be deleted
+  manual: true
+  title: "Subtherapeutic fenbendazole treatment rapidly selects for the F200Y variant of the isotype-1 beta-tubulin gene in <i>Haemonchus contortus</i>"
+  authors:
+    - Etta S. Schaye
+    - Robyn E. Tanny
+    - Elizabeth Redman
+    - John S. Gilleard
+    - Lucas Sicalo Gianechini
+    - Erik C. Andersen
+  publisher: bioRxiv
+  date: 2026-12-23
+  link: https://www.biorxiv.org/content/10.64898/2026.12.15.774300v1
   pdf: https://www.biorxiv.org/content/10.64898/2026.12.15.774300v1.full.pdf
 - id: doi:10.64898/2026.11.05.764684
   pdf: files/papers/2026LyubioRxiv.pdf
